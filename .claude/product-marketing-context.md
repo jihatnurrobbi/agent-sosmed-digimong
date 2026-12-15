@@ -1,13 +1,19 @@
 # Product Marketing Context — digimong.id
 
-> File ini secara otomatis melengkapi skill `coreyhaines31/marketingskills` (`social`, `copywriting`, `copy-editing`, `content-strategy`, `marketing-psychology`, `competitor-profiling`, `video`) dengan konteks bisnis resmi `digimong.id`.
+> File ini secara otomatis melengkapi seluruh skill di `.claude/skills/` (`digimong-visual-direction`, `social`, `copywriting`, `copy-editing`, `content-strategy`, `marketing-psychology`, `competitor-profiling`, `video`) dengan konteks bisnis & guardrails resmi `digimong.id`.
 
-- **Brand:** `digimong.id` (huruf kecil), studio web independen (*founder-led* oleh Jihat Nur Robbi / JNR), berbasis Batam, Kepulauan Riau, melayani 100% online seluruh Indonesia.
+- **Brand:** `digimong.id` (selalu huruf kecil), studio web independen (*founder-led*), melayani 100% online seluruh Indonesia.
+- **Privasi Sosmed Ketat (`DEC-019`):** **DILARANG keras** mencantumkan nama pribadi founder maupun nama kota/domisili di bio IG/FB, caption, slide Feed, atau script Reels! Tampil hangat atas nama `digimong.id` dengan sudut pandang `"saya"` & `"Anda"`.
 - **Core Promise:** `"Website yang kerja, bukan cuma pajangan."`
 - **Audience:** Pebisnis rintisan, pemilik brand, hingga pengambil keputusan perusahaan (B2B & retail: logistik, jasa teknis, kuliner, fashion, layanan profesional), plus pemilik bisnis/staf/pemula yang ingin belajar merakit web app & otomasi kerja Google Sheets + AI.
-- **Active Offers (Desember 2026):**
+- **Active Offers (Desember 2026 — rujuk `brand/proof-bank.md` untuk fakta live):**
   1. Jasa Website & Web App Custom: Landing page (mulai Rp750 rb), Landing page siap iklan (mulai Rp1,25 jt — Meta Pixel & GA4), Company profile (mulai Rp2 jt), Toko online (mulai Rp3 jt), Web app & sistem khusus (diskusi dulu), Perawatan bulanan (mulai Rp150 rb/bln).
-  2. E-Course AI & Produk Digital: Kelas "Bangun Web App & Otomasi Hitungan Menit" (Google Sheets + AI, DigimongBot & DigimongPrompt) + template & source code (checkout otomatis DOKU).
-- **Non-Negotiable Guardrails:** Baca penuh `brand/brand-bible.md` — selalu pakai sudut pandang `"saya"` & `"Anda"`, dilarang foto diri founder, pisahkan tegas narasi AI (hanya untuk E-Course/Produk Digital, bukan jualan jasa web), zero produk lama (akun premium AI, SMM, lisensi, iPaymu), zero klaim kosong & zero label "Populer".
+  2. E-Course AI & Produk Digital (`/produk`): Kelas "Bangun Web App & Otomasi Hitungan Menit" (Rp199.000, Google Sheets + AI, DigimongBot & DigimongPrompt, checkout otomatis DOKU).
+- **Non-Negotiable Guardrails (`DEC-003`, `DEC-015`, `DEC-028`–`DEC-032`):**
+  - Baca penuh `AGENTS.md`, `memory/DECISIONS.md`, `brand/brand-bible.md`, & `brand/feed-design-bible.md` (v4).
+  - **Gate #1 (`DEC-028`):** Default WAJIB berhenti di `brief_review` untuk review founder sebelum men-generate gambar/video (kecuali founder memerintahkan *"langsung sampai selesai semua"*).
+  - **Pemisahan Narasi AI (`DEC-003`):** Jasa Website = 0% bahas AI & 0% tech stack; narasi AI hanya untuk E-Course `/produk`.
+  - **Zero Produk Lama, Zero Menghayal & Zero Lebay (`DEC-015`):** Zero akun premium AI, SMM, lisensi, iPaymu, label "Populer", angka/testimoni fiktif, atau hiperbola (*"dijamin laris"*, *"auto closing"*).
+  - **Visual Ultra-Minimalist v4 (`DEC-029`–`DEC-032`):** Zero foto wajah founder; Logo resmi `digimong.id` posisi `L1` (kiri atas, titik Kunyit `#f4b400`); 1 objek Pinterest Visual Metaphor (0% AI slop); slide konten ≤10–12 kata tanpa menghilangkan beat penting script; Slide CTA `A1`/`A2` HANYA 4 elemen bersih (Logo, 1 Headline 4–6 kata, WA `0878-9407-2115`, `www.digimong.id`); Font WAJIB selaras `Bricolage Grotesque ExtraBold` + `Plus Jakarta Sans` lintas seluruh slide (dukung `Full AI ImageGen` & `Adaptive Hybrid`).
 - **Competitor Benchmarks:** `gosocial.co.id` & `rankpillar.com`.
-- **Official Links:** `https://www.digimong.id` | IG `@digimong.id` | WA `6287894072115`.
+- **Official Contacts:** `www.digimong.id` | IG `@digimong.id` | WA `0878-9407-2115` (`6287894072115`, info jam `08.00–22.00 WIB` hanya di Caption, bukan di visual!).

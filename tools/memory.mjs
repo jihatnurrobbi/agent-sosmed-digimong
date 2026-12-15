@@ -78,10 +78,15 @@ function cmdBoot() {
     console.log(lines.slice(-5).join('\n') || '(Kosong)');
   }
   console.log('\n--- Mandatory Files for Full Context ---');
-  console.log('- brand/brand-bible.md');
-  console.log('- brand/content-pillars.md');
+  console.log('- AGENTS.md');
   console.log('- memory/DECISIONS.md');
   console.log('- memory/CONTENT-MEMORY.md');
+  console.log('- brand/brand-bible.md');
+  console.log('- brand/proof-bank.md');
+  console.log('- brand/content-pillars.md');
+  console.log('- brand/script-playbook.md');
+  console.log('- brand/feed-design-bible.md');
+  console.log('- .agents/skills/digimong-visual-direction/SKILL.md');
 }
 
 function cmdLog(args) {

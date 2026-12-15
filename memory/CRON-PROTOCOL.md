@@ -13,7 +13,7 @@ Setiap cron run selalu dimulai dalam kondisi "ingatan kosong" (fresh session). K
      - Update `memory/STATE.md` bagian "Menunggu Approval Founder".
    - **Tipe B — Scheduled Publisher Cron** *(misal: tiap 30 menit atau jam tayang tetap)*:
      - Cek `calendar/queue.json` khusus item yang **berstatus `approved`** dan `scheduledAt <= now` dan belum dipublikasikan.
-     - **HARD STOP:** Abaikan semua item dengan status `idea`, `draft`, atau `in_review`!
+     - **HARD STOP:** Abaikan semua item dengan status `idea`, `brief_review`, `draft`, atau `in_review`!
      - Jalankan publish via adapter aktif (Metricool MCP atau Meta Graph API), ubah status item ke `published` (atau `failed` beserta pesan errornya), simpan post URL/ID.
    - **Tipe C — Weekly Insights & Learning Cron** *(misal: setiap Minggu 20:00 WIB)*:
      - Tarik metrik performa konten 7 hari terakhir (reach, saves, shares, comments, clicks) via Metricool MCP / Meta Graph API.

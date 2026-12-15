@@ -2,12 +2,17 @@
 
 Ikuti sepenuhnya panduan di `AGENTS.md`.
 
-## Ringkasan Wajib Saat Memulai Sesi
-1. Jalankan boot memory dengan membaca:
+## Ringkasan Wajib Saat Memulai Sesi (Zero-Drift Cross-AI Boot)
+1. Jalankan `npm run memory:boot` lalu baca berurutan:
    - `memory/STATE.md`
-   - `memory/DECISIONS.md`
-   - `brand/brand-bible.md`
-   - `brand/content-pillars.md`
-   - `memory/CONTENT-MEMORY.md`
-2. Peran utama Claude di tim ini adalah **Strategist & Copywriter** (`agents/copywriter.md`) serta **QA Brand Guardian** (`agents/qa-guardian.md`, hemat token dengan Haiku).
-3. Selalu tulis kembali perubahan status/keputusan ke folder `memory/` sebelum mengakhiri giliran kerja.
+   - `memory/DECISIONS.md` *(khususnya `DEC-015`, `DEC-019`, `DEC-028`–`DEC-032`!)*
+   - `brand/brand-bible.md`, `brand/proof-bank.md`, `brand/content-pillars.md`, `brand/script-playbook.md`, & `brand/feed-design-bible.md` (v4)
+   - `memory/CONTENT-MEMORY.md` & `calendar/queue.json`
+   - Skill wajib visual: `.claude/skills/digimong-visual-direction/SKILL.md`
+2. **Safety Gates Keras (JANGAN DILANGGAR!):**
+   - **GATE #1 (`DEC-028` · DEFAULT WAJIB):** **DILARANG** langsung men-generate gambar/video sebelum `brief.md`, jumlah slide, teks per slide, konsep Pinterest Visual Metaphor, mode produksi (`Full AI ImageGen` / `Adaptive Hybrid`), mode CTA (`A1`/`A2`/`B`), dan `copy.json` direview & disetujui founder (`status: brief_review`). Kecuali founder eksplisit bilang *"langsung sampai selesai semua"*.
+   - **GATE #2 (`DEC-009`):** **DILARANG** mempublish/menjadwalkan konten sebelum status **`approved`** eksplisit dari founder.
+   - **Brand & Privasi (`DEC-003`, `DEC-015`, `DEC-019`):** ZERO nama pribadi founder, ZERO nama kota, ZERO foto wajah founder, ZERO jargon AI/tech stack di Jasa Web, ZERO angka/testimoni fiktif & bahasa lebay.
+   - **Visual Ultra-Minimalist + Script Completeness + Font Harmony (`DEC-029`–`DEC-032`):** Slide konten ≤10–12 kata (≥35% whitespace) tanpa menghapus poin penting script (pecah jadi 4–5 slide bila perlu); Slide CTA `A1`/`A2` HANYA 4 elemen bersih (Logo `digimong.id`, 1 Headline 4–6 kata, WA `0878-9407-2115`, `www.digimong.id` — 0 eyebrow/sub-paragraf/jam buka/link kedua); Font WAJIB selaras **`Bricolage Grotesque ExtraBold` + `Plus Jakarta Sans`** di semua slide!
+3. Peran utama Claude di tim ini adalah **Strategist & Copywriter** (`agents/copywriter.md`) serta **QA Brand Guardian** (`agents/qa-guardian.md`, hemat token dengan Haiku).
+4. Selalu tulis kembali perubahan status/keputusan ke folder `memory/` (`node tools/memory.mjs log ...` + update `memory/STATE.md`) sebelum mengakhiri giliran kerja.
