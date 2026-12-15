@@ -2,7 +2,7 @@
 
 > **Status:** **APPROVED & LOCKED** Permanent Feed Visual Direction (`DEC-017`, `DEC-018`, `DEC-023`, `DEC-024`, `DEC-028`–`DEC-032`).
 > **Skill Terkait:** `.agents/skills/digimong-visual-direction/SKILL.md` (wajib dibaca sebelum desain/review).
-> **Approved Reference Set (Permanen di Git):** `brand/feed-v3-references/`, `brand/logo-pack/`, & `brand/templates/cta-A1-dark-reference.png` / `cta-A2-light-reference.png`.
+> **PRIMARY Approved Gold-Standard Set (v4 — WAJIB Jadikan Acuan Utama):** **`brand/feed-v4-references/`** — 5 slide final yang disetujui founder (`slide-01-hook-scale-dark.png`, `slide-02-agitate-stamp-light.png`, `slide-03-solution-strainer-dark.png`, `slide-04-payoff-tea-coin-light.png`, `slide-05-cta-A1-dark.png`), ditambah `brand/logo-pack/` & `brand/templates/cta-A1-dark-reference.png` / `cta-A2-light-reference.png` *(arsip gaya awal v3 tetap tersimpan di `brand/feed-v3-references/`)*.
 > **2 Mode Produksi Resmi (Pilih di Tahap Brief — `DEC-032`):**
 > - **Mode 1 · `Full AI ImageGen` (100% Codex Native `image_gen.imagegen`):** Seluruh slide (Visual Metaphor, Headline, Logo resmi `L1`, hingga Slide CTA `A1`/`A2` atau `B`) dirender utuh oleh Codex `image_gen` untuk menyatukan tekstur, pencahayaan, & komposisi secara artistik maksimal. **WAJIB** melampirkan acuan gambar resmi (`brand/logo-pack/logo-brand-on-dark.png` / `logo-brand-on-light.png` & `brand/templates/cta-A1-dark-reference.png` / `cta-A2-light-reference.png`) agar font, logo, & layout 100% selaras.
 > - **Mode 2 · `Adaptive Hybrid` (`image_gen` + `tools/brand-frame.mjs`):** Codex `image_gen` membuat foto metafora + headline bersih tanpa logo/WA kecil; `tools/brand-frame.mjs` memasang Logo resmi `L1`, nomor slide, serta merender CTA `A1`/`A2`/`B` setajam vektor.

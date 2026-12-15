@@ -9,6 +9,7 @@ Ikuti sepenuhnya panduan di `AGENTS.md`.
    - `brand/brand-bible.md`, `brand/proof-bank.md`, `brand/content-pillars.md`, `brand/script-playbook.md`, & `brand/feed-design-bible.md` (v4)
    - `memory/CONTENT-MEMORY.md` & `calendar/queue.json`
    - Skill wajib visual: `.claude/skills/digimong-visual-direction/SKILL.md`
+   - Contoh hasil gold-standard v4 (APPROVED): `brand/feed-v4-references/` (5 slide `1080×1350`: gelap Selat, terang Kertas, & Dedicated CTA `A1` Ultra-Clean) + `brand/templates/cta-A2-light-reference.png`
 2. **Safety Gates Keras (JANGAN DILANGGAR!):**
    - **GATE #1 (`DEC-028` · DEFAULT WAJIB):** **DILARANG** langsung men-generate gambar/video sebelum `brief.md`, jumlah slide, teks per slide, konsep Pinterest Visual Metaphor, mode produksi (`Full AI ImageGen` / `Adaptive Hybrid`), mode CTA (`A1`/`A2`/`B`), dan `copy.json` direview & disetujui founder (`status: brief_review`). Kecuali founder eksplisit bilang *"langsung sampai selesai semua"*.
    - **GATE #2 (`DEC-009`):** **DILARANG** mempublish/menjadwalkan konten sebelum status **`approved`** eksplisit dari founder.

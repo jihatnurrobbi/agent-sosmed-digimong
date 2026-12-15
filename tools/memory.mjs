@@ -86,6 +86,7 @@ function cmdBoot() {
   console.log('- brand/content-pillars.md');
   console.log('- brand/script-playbook.md');
   console.log('- brand/feed-design-bible.md');
+  console.log('- brand/feed-v4-references/ (5 approved gold-standard PNG benchmarks)');
   console.log('- .agents/skills/digimong-visual-direction/SKILL.md');
 }
 

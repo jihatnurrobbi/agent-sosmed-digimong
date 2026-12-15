@@ -1,6 +1,6 @@
 # Global State — digimong.id Social Media Team
 
-> **Last Updated:** 2026-12-15 16:33 WIB
+> **Last Updated:** 2026-12-15 16:36 WIB
 > **Updated By:** lead-orchestrator
 > **Active Phase:** Phase 1 Pre-Production 100% COMPLETE — Ready for Live IG Rebrand & Batch 1 / 3 Pinned Posts Production
 
@@ -9,7 +9,7 @@
   - **Pre-Production Review Gate (`DEC-028` · DEFAULT WAJIB):** Setiap konten berhenti di tahap `brief_review` (`brief.md`, jumlah slide ideal, copy ultra-hemat per slide, konsep Visual Metaphor, preset warna, mode produksi `Full AI ImageGen` / `Adaptive Hybrid`, mode CTA, & `copy.json`) untuk direview founder **sebelum** generate gambar/video, kecuali ada perintah eksplisit *"langsung sampai selesai semua"*.
   - **Ultra-Minimalist Visual Copy Standard (`DEC-031` · Lintas Feed, Carousel, CTA, Story, & Reels):** ZERO filler & ZERO over-explaining di visual — slide konten ideal ≤12 kata (default Headline saja + 1 Visual Metaphor), slide CTA `A1`/`A2` HANYA 4 elemen bersih (Logo `digimong.id`, 1 Headline 4–6 kata, WA `0878-9407-2115`, `www.digimong.id`; tanpa eyebrow, tanpa paragraf sub-teks, tanpa jam buka, tanpa link kedua — semua detail masuk ke Caption!).
   - **Dual Production Modes & Font Harmony Lock (`DEC-032`):** Dukung **Mode 1 `Full AI ImageGen`** (100% Codex `image_gen.imagegen` dengan referensi logo/CTA PNG resmi agar tekstur & cahaya menyatu maksimal) DAN **Mode 2 `Adaptive Hybrid`** (`image_gen` + `tools/brand-frame.mjs`, tetap anti-kaku). **Seluruh slide (`01` hingga CTA), Story, & Reels WAJIB selaras 1 keluarga font (`Bricolage Grotesque` + `Plus Jakarta Sans`)** — dilarang mencampur font kurus-tinggi dengan font lebar geometris!
-  - **Feed Visual System v4 (`brand/feed-design-bible.md` + skill `digimong-visual-direction`):** Dynamic Slide Sizing, Pinterest-grade single-object Visual Metaphor (0% AI slop), Logo resmi `digimong.id` posisi `L1` (pojok kiri atas, tanpa dobel teks domain di slide isi), & Dual CTA System (`A1`, `A2`, `B`).
+  - **Feed Visual System v4 (`brand/feed-design-bible.md` + skill `digimong-visual-direction` + acuan hasil approved di `brand/feed-v4-references/`):** Dynamic Slide Sizing, Pinterest-grade single-object Visual Metaphor (0% AI slop), Logo resmi `digimong.id` posisi `L1` (pojok kiri atas, tanpa dobel teks domain di slide isi), & Dual CTA System (`A1`, `A2`, `B`).
 - **Approved & Siap Jadwal (`approved` — 5-Slide Complete PAS TOFU v4.1 Full AI ImageGen):** `2026-12-15-admin-sibuk-chat-closing-tipis` (**5 slide `1080×1350`**, ritme warna `Selat → Kertas → Selat → Kertas → Selat`: `01` Hook Timbangan → `02` Agitate Stempel & Kartu Berulang → `03` Solusi Saringan Kuningan → `04` Payoff Teh Jernih & Koin → `05` Dedicated CTA `A1` Ultra-Clean WA `0878-9407-2115`, font selaras `Bricolage Grotesque` + `Plus Jakarta Sans`, Logo `L1`, lolos QA visual & `qa-check.mjs`). Siap dijadwalkan ke IG `@digimong.id` & FB Page via Metricool begitu founder tentukan tanggal & jam tayang.
 - **Persiapan Pra-Produksi 100% SELESAI (`DEC-025`):**
   - **Workspace Tunggal Resmi (`DEC-022`):** Seluruh proyek, aset, engine, & Global Memory terpusat di **`C:\Sosmed Digimong`** (`workspaceRoot` T3 Code sudah diarahkan permanen ke sana; isi folder duplikat lama dibersihkan).
