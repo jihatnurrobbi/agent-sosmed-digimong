@@ -66,6 +66,15 @@
       "status": "draft",
       "scheduledAt": null,
       "assetsDir": "tmp/feed-color-presets"
+    },
+    {
+      "slug": "2026-12-15-admin-sibuk-chat-closing-tipis",
+      "title": "Chat ramai. Closing tipis. (5-Slide Complete PAS TOFU v4.1)",
+      "platform": "instagram+facebook",
+      "format": "carousel",
+      "status": "approved",
+      "scheduledAt": null,
+      "assetsDir": "content/2026-12-15-admin-sibuk-chat-closing-tipis/assets"
     }
   ]
 }

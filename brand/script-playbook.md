@@ -67,7 +67,7 @@ Carousel adalah mesin **Consideration, Authority, & Saves** (audiens aktif mengg
 | **D. Demo Walkthrough** | 5–8 slide | **S1:** Hasil jadinya dulu → **S2:** Masalah manual yang digantikan → **S3:** Peta 3–4 langkah → **S4–6:** Cuplikan langkah nyata → **S7:** Hasil akhir + CTA | Demo simulasi HP `digimong.id`, walkthrough E-Course Google Sheets + AI / `DigimongBot` |
 | **E. Rant Callout (Fairness Pivot)** | 5–7 slide | **S1:** Opini tegas praktisi → **S2–4:** Bukti spesifik kenapa praktik lama keliru → **S5:** *Fairness pivot* (jelaskan apa yang justru didukung) → **S6:** Penutup berwibawa + CTA | Opini soal website terlalu banyak animasi berat, atau mitos "UMKM belum butuh website" |
 
-> **Aturan Keras Carousel:** Slide 1 harus kuat berdiri sendiri di feed; 1 ide per slide (maks. 25–35 kata); konsisten layout antar slide isi; dilarang menambah slide filler demi menggenapkan angka!
+> **Aturan Keras Carousel (`DEC-029` + `DEC-030`):** Slide 1 harus kuat berdiri sendiri di feed dengan **maks. 2 blok teks** (Kicker+Headline SAJA *atau* Headline+1 baris singkat SAJA — dilarang menumpuk 3 blok teks!); **1 ide per slide (maks. 12–18 kata di visual)** agar minimal 30–35% kanvas lega; hitung jumlah slide secara dinamis mengikuti kepadatan materi (jangan memaksakan materi panjang ke 2 slide); dan tentukan **Mode CTA** secara eksplisit (**Mode A: Dedicated CTA Slide `A1`/`A2`** untuk Single+CTA maupun Carousel, atau **Mode B: Integrated Pill Bar** bila copy atas super hemat). Detail panjang masuk ke caption!
 
 ---
 

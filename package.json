@@ -9,6 +9,8 @@
     "memory:log": "node tools/memory.mjs log",
     "memory:sync-check": "node tools/memory.mjs sync-check",
     "content:new": "node tools/scaffold-content.mjs",
+    "brand:stamp": "node tools/brand-frame.mjs stamp",
+    "brand:cta": "node tools/brand-frame.mjs cta",
     "render:carousel": "node tools/render-carousel.mjs",
     "render:reel": "node tools/render-reel-pro.mjs",
     "render:reel:lite": "node tools/render-reel.mjs",

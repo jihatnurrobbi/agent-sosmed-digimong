@@ -1,83 +1,150 @@
-# Feed Design Bible v3 — `digimong.id` (Editorial Photo-Conceptual & Anti-Template System)
+# Feed Design Bible v4 — `digimong.id` (Editorial Minimalist, Pinterest Visual Metaphor & Dual CTA System)
 
-> **Status:** **APPROVED & LOCKED** Permanent Feed Visual Direction (`DEC-017` + `DEC-018`) — diadaptasi dari gaya editorial konseptual modern (fotografi nyata + benda fisik + depth layering + tipografi bold editorial), **100% dalam palet warna `digimong.id`**.
-> **Approved Reference Set (Permanen di Git):** `brand/feed-v3-references/` — 8 acuan lengkap: `single-01-editorial-depth.png`, `carousel-01-cover-architecture.png`, `carousel-02-tactile-metaphor.png`, `carousel-03-seamless-photo-fade.png`, `preset-2a-white-text-only.png`, `preset-2b-black-text-only.png`, `preset-3-kunyit-text-only.png`, `preset-4-selat-text-only.png`.
-> **Mesin Produksi Utama:** **Codex Native `image_gen.imagegen`** (ChatGPT Plus, 0% coding HTML/CSS) — rasio **4:5 portrait** (`~1122×1402 px`).
-
----
-
-## 0A. Aturan Emas Kreativitas Visual: **Hook-Driven Visual Metaphor (`DEC-024`)**
-
-**JANGAN lari dari kekuatan utama 5 referensi founder (`@ternakuang.id`) — yaitu kreativitas pemilihan objek/foto yang langsung menerjemahkan HOOK secara cerdas:**
-- **ANTI-KLise HP/Laptop Melulu:** Meskipun bisnis kita adalah jasa website, **JANGAN setiap postingan hanya menampilkan foto HP atau laptop di meja!** Pakai foto HP/mockup hanya saat memang sedang menunjukkan *simulasi/tampilan layar nyata*.
-- **Wajib Cari Visual Metaphor / Adegan Nyata yang Nempel ke Hook:**
-  - Hook *"Iklan jalan tapi budget bocor sebelum chat"* → **Corong/gelas retak meneteskan air/koin**, atau **pintu masuk toko megah yang langsung buntu**.
-  - Hook *"Website cuma jadi brosur sepi"* → **Papan nama toko rapi yang tertutup tirai/lampu padam**, atau **tumpukan brosur kertas berdebu di sudut meja**.
-  - Hook *"Klien B2B ngecek nama bisnis Anda di Google"* → **Kaca pembesar menyorot kartu nama kosong**, atau **pintu kantor kaca modern bercahaya kuning hangat**.
-  - Hook *"Alur 3 detik yang bikin orang langsung paham"* → **Kompas kuningan / papan penunjuk arah terang di persimpangan gelap**, atau **timbangan logam brushed steel** (brosur tebal vs solusi ringkas).
-  - Hook *"Otomasi manual jadi otomatis (khusus E-Course AI)"* → **Tumpukan kertas kerja menggunung vs 1 saklar kuning bersih**, atau **jam dinding vs tombol cepat**.
-- **Copywriting & Visual 1 Kesatuan:** Headline (2–6 kata tajam) + objek/adegan metafora di foto harus saling melengkapi sehingga penonton langsung paham maksudnya dalam **<2 detik** tanpa perlu membaca paragraf panjang!
+> **Status:** **APPROVED & LOCKED** Permanent Feed Visual Direction (`DEC-017`, `DEC-018`, `DEC-023`, `DEC-024`, `DEC-028`–`DEC-032`).
+> **Skill Terkait:** `.agents/skills/digimong-visual-direction/SKILL.md` (wajib dibaca sebelum desain/review).
+> **Approved Reference Set (Permanen di Git):** `brand/feed-v3-references/`, `brand/logo-pack/`, & `brand/templates/cta-A1-dark-reference.png` / `cta-A2-light-reference.png`.
+> **2 Mode Produksi Resmi (Pilih di Tahap Brief — `DEC-032`):**
+> - **Mode 1 · `Full AI ImageGen` (100% Codex Native `image_gen.imagegen`):** Seluruh slide (Visual Metaphor, Headline, Logo resmi `L1`, hingga Slide CTA `A1`/`A2` atau `B`) dirender utuh oleh Codex `image_gen` untuk menyatukan tekstur, pencahayaan, & komposisi secara artistik maksimal. **WAJIB** melampirkan acuan gambar resmi (`brand/logo-pack/logo-brand-on-dark.png` / `logo-brand-on-light.png` & `brand/templates/cta-A1-dark-reference.png` / `cta-A2-light-reference.png`) agar font, logo, & layout 100% selaras.
+> - **Mode 2 · `Adaptive Hybrid` (`image_gen` + `tools/brand-frame.mjs`):** Codex `image_gen` membuat foto metafora + headline bersih tanpa logo/WA kecil; `tools/brand-frame.mjs` memasang Logo resmi `L1`, nomor slide, serta merender CTA `A1`/`A2`/`B` setajam vektor.
+> - **ATURAN ANTI-KAKU (WAJIB):** Template HTML adalah alat bantu presisi, **bukan penjara kaku** — adaptasikan layout secara kreatif bila komposisi foto menuntutnya!
+> - **FONT HARMONY LOCK (`DEC-032` — WAJIB):** Seluruh slide dalam 1 postingan & lintas grid **WAJIB selaras 1 keluarga tipografi**: **Headline & Logo = `Bricolage Grotesque` (Bold/ExtraBold 800, proporsi geometris hangat, tracking rapat)** dan **Secondary/URL = `Plus Jakarta Sans`**. DILARANG mencampur headline kurus-tinggi (*ultra-condensed*) dengan slide CTA ber-font lebar geometris!
 
 ---
 
-## 0. Hierarki Desain Wajib (Aturan 1–2–3–4 — Mudah Dibaca dalam <2 Detik)
+## 0. Mandatory Pre-Production Gate (`DEC-028`)
 
-Sekreatif apa pun fotonya, **hierarki baca wajib tetap tegas dan tidak pernah berebut perhatian**:
-1. **Level 1 · Kicker / Strip Pembuka (Opsional, 3–6 kata):** Strip tipis **Kunyit (`#f4b400`)** atau 1 baris kecil pengantar konteks.
-2. **Level 2 · Headline Dominan (*Eye Anchor*, 2–6 kata):** Tipografi display condensed/extra-bold paling besar & paling kontras di kanvas. Jika memakai *subject-over-text depth*, objek hanya boleh menyentuh/menutupi maksimal **10–15% pinggiran huruf** agar 100% kata tetap langsung terbaca tanpa mikir.
-3. **Level 3 · Subline Pendukung (Maks. 1–2 baris pendek):** Penjelasan lugas atau angka fakta jujur (`proof-bank.md`), ukuran sedang dengan ruang napas lega di atas/bawahnya.
-4. **Level 4 · 1 Subjek Fotografi Dominan + Navigasi/Signature Halus:** Fokus pada **1 objek/adegan utama** (jangan menumpuk banyak properti), nomor slide mungil `02`/`03` di pojok kanan atas (carousel), dan signature halus `digimong.id` / `www.digimong.id` di pojok bawah.
-
----
-
-## 1. Filosofi Visual Utama (Anti-Kaku & Anti-Template)
-
-Feed `digimong.id` **TIDAK BOLEH terlihat seperti template Canva/PowerPoint berkotak-kotak yang kaku**. Sebaliknya, setiap postingan harus terasa seperti **sampul majalah / poster editorial konseptual** yang memadukan dunia nyata dengan tipografi tajam:
-
-1. **Fotografi Realistik & Objek Fisik Nyata (Bukan 3D Kartun Kaku Melulu):**
-   - Gunakan adegan & benda nyata sesuai topik: tangan memegang HP di meja kafe, layar laptop/browser nyata, pintu toko fisik, cermin/metafora benda, balok logam/kertas faktur, meja kerja, atau foto dokumentasi situasi bisnis.
-   - **Integrasi Warna Brand Organik:** Selipkan warna **Kunyit (`#f4b400`)** atau **Selat (`#0d2b30`)** ke elemen fisik di dalam foto (mis. lakban/stiker kuning, cahaya lampu pintu kuning hangat, permukaan meja petrol gelap, atau garis aksen tipis).
-   - **Tetap Patuh `DEC-002`:** 0% foto wajah founder — gunakan crop tangan, objek fisik, ruang kerja, atau sudut perspektif kamera.
-2. **Depth Layering (`Subject-over-Text`):**
-   - Headline super tegas (condensed/extra-bold display) boleh **berada sebagian di belakang objek foto utama** (di belakang tangan, tepi HP, bingkai, atau benda metafora) untuk menciptakan kedalaman poster yang langsung menghentikan scroll.
-3. **Bebas dari Masthead Kaku & Kotak Kartu Berat:**
-   - Tidak wajib memasang header garis panjang + logo besar di setiap slide.
-   - Identitas `digimong.id` hadir lewat **aksen warna Kunyit (`#f4b400`)** (strip label/highlight tipis atau underline garis tegas di bawah headline), **palette Selat (`#0d2b30`) / Kertas (`#f5f6f3`)**, serta signature minimalis halus `digimong.id` / `www.digimong.id` (dan nomor kecil `02`, `03` di pojok kanan atas untuk slide isi carousel).
-4. **Slide Isi Carousel: Seamless Photo Fade & Teks Super Hemat:**
-   - Pada slide isi (`02`, `03`, dst.), padukan **foto nyata / objek metafora / adegan galeri** yang meluruh mulus (*seamless fade*) ke kanvas terang **Kertas (`#f5f6f3`)** atau gelap **Selat (`#0d2b30`)**.
-   - **Maksimal 1 headline punchy (2–5 kata) + 1–2 baris kalimat pendek per slide** — biar mata langsung menangkap intinya dalam 2 detik, bukan membaca dinding teks!
+Sebelum satu pun slide di-generate:
+1. Susun `brief.md`, rincian jumlah slide ideal, copy per slide (sudah lolos Anti-Crowding Budget), konsep **Visual Metaphor**, preset warna, pilihan **Mode CTA (`A1` / `A2` / `B`)**, dan `copy.json`.
+2. **BERHENTI & MINTA REVIEW FOUNDER TERLEBIH DAHULU.**
+3. Baru jalankan `image_gen` + `brand-frame.mjs` setelah founder memberi persetujuan (kecuali founder sejak awal memerintahkan eksplisit *"langsung sampai selesai semua"*).
 
 ---
 
-## 2. 4 Preset Komposisi Warna Teks (Di-Keep + Opsi Lebih Simpel — `DEC-023`)
+## 1. Aturan Anti-Crowding, Whitespace & Dynamic Slide Sizing (`DEC-029`)
 
-Desain v3 sebelumnya (`brand/feed-v3-references/`) **tetap dipertahankan**, dan sekarang dilengkapi **4 preset warna teks** agar ritme grid `@digimong.id` lebih simpel, dewasa, dan tidak melulu memakai teks dua warna:
+Masalah terbesar desain sosmed yang terasa "ramai/penuh" adalah menumpuk terlalu banyak blok teks di atas foto. Aturan keras berikut berlaku untuk **setiap slide 4:5 (`1080×1350 px`)**:
+
+### A. Budget Elemen & Teks — **ULTRA-MINIMALIST RULE (`DEC-031`)**
+> **Hukum Emas:** Jika sebuah teks/info masih bisa dipindah ke **Caption**, **HAPUS dari visual!** Visual harus selega, setenang, dan sesimpel poster studio papan atas — **ZERO filler, ZERO over-explaining**.
+
+| Jenis Slide | Elemen Teks yang Diizinkan | Batas Kata | DILARANG KERAS |
+| :--- | :--- | :--- | :--- |
+| **Slide 01 (Cover / Hook)** | **Default terbaik:** **1 Headline raksasa (`2–5 kata`) SAJA** + 1 Visual Metaphor.<br>*(Opsional: Kicker super singkat `2 kata` di atas Headline, TANPA subline — ATAU 1 micro-line `≤6 kata` di bawah Headline, TANPA kicker).* | Total **≤8 kata** di visual | Menumpuk Kicker + Headline + Subline; kalimat penjelas panjang; badge/label filler! |
+| **Slide Isi (`02`..`N-1`)** | **1 Headline pendek (`2–4 kata`)** + opsional **maks. 1 baris super singkat (`≤8 kata`)** HANYA bila headline belum cukup jelas. | Total **≤12 kata** di visual | Kicker/eyebrow di atas headline, paragraf >1 baris, bullet bertumpuk, disclaimer! |
+| **Slide CTA Khusus (`A1`/`A2`)** | **HANYA 4 elemen bersih total (≥55% negative space):**<br>1. Logo `digimong.id` (kiri atas)<br>2. **1 Headline ajakan singkat (`4–6 kata`)**<br>3. **1 Kontak WhatsApp `0878-9407-2115`**<br>4. **`www.digimong.id`** (kaki bawah) | Headline **≤7 kata** saja | **ZERO** eyebrow/kicker (*"DISKUSI AWAL GRATIS"*), **ZERO** paragraf sub-teks (*"tanpa kewajiban..."*), **ZERO** jam operasional (*"08.00–22.00 WIB"*), **ZERO** link kedua (*"Simulasi HP →"*)! |
+
+### B. Negative Space (Whitespace) & Pacing Dinamis
+- **Minimal 30–35% kanvas harus bernapas (ruang kosong tenang)** — baik berupa dinding studio gelap Selat `#0d2b30`, studio terang Kertas `#f5f6f3`, atau area latar lembut yang tidak diganggu teks/properti.
+- **Content-First Slide Sizing:** Jangan pernah memaksakan materi 3–4 poin masuk ke 2 slide hanya karena kebiasaan. Hitung jumlah slide jujur (**1 ide utama = 1 slide**):
+  - **Single Post + CTA:** **2 slide** (`01` Hook/Insight murni → `02` Dedicated CTA `A1`/`A2`).
+  - **Problem → Solution + CTA:** **3–4 slide** (`01` Hook Masalah → `02` Akar Masalah/Kontras *(opsional)* → `03` Solusi Metafora → `04` Dedicated CTA).
+  - **Edukasi / Bedah Website / Checklist:** **5–8 slide** (termasuk 1 Slide CTA di akhir).
+  - Jika user meminta jumlah slide terlalu sedikit untuk materi yang panjang, **usulkan penambahan slide atau pemangkasan copy** saat tahap Pre-Production Review!
+
+---
+
+## 2. Pinterest-Grade Visual Metaphor & Anti-AI-Slop (`DEC-024` + `DEC-029`)
+
+Setiap slide konten harus terasa seperti **poster editorial majalah / kurasi desain Pinterest kelas atas**, bukan poster promosi UMKM biasa dan **0% AI slop**:
+
+1. **Single-Object Conceptual Metaphor (1 Objek = 1 Gagasan Kuat):**
+   - Tampilkan **1 objek/adegan fisik utama** yang langsung menerjemahkan Hook dalam **<2 detik** (*Aha! moment*).
+   - **Hindari properti bertumpuk ramai** (mis. baki penuh kertas berantakan + sticky note terbang + lampu besar + banyak benda kecil sekaligus). Lebih kuat **1 benda bermakna dengan pencahayaan dramatis**!
+   - **Contoh Metafora Pinterest-Grade untuk `digimong.id`:**
+     - *Chat ramai, closing tipis:* 1 baki tipis / 1 lonceng meja berdebu vs 1 saringan teh logam presisi mengalirkan tetesan emas jernih ke gelas kaca tunggal di latar bersih.
+     - *Iklan bocor sebelum chat:* 1 gelas/corong kaca retak meneteskan koin atau cahaya kuning di atas batu gelap.
+     - *Website cuma pajangan:* 1 pintu kaca toko modern yang lampunya padam di sebelah celah cahaya kuning hangat.
+     - *Klien B2B cek bisnis di Google:* 1 kaca pembesar logam di atas 1 kartu nama putih kosong di meja batu gelap.
+     - *Link bio 7 tombol bikin bingung:* 1 tiang penunjuk arah dengan banyak panah saling silang vs 1 garis kuning lurus bersih.
+     - *Katalog PDF 15 MB ribet:* 1 bundel map tebal terikat tali berat di timbangan logam melawan 1 kartu akses tipis bersih.
+     - *Otomasi manual jadi otomatis (khusus E-Course AI):* 1 saklar kuningan minimalis menyala tenang di dinding batu gelap.
+2. **Anti-Klise HP/Laptop:** Jangan berulang-ulang memakai foto HP/laptop di meja kecuali memang sedang memperlihatkan simulasi layar nyata.
+3. **ZERO AI Slop:** Dilarang keras memakai efek neon/cyan-magenta glow, partikel melayang, hologram futuristik, robot/otak bercahaya, 3D kartun plastik generik, atau efek gradasi norak. Gunakan fotografi natural/editorial, cahaya jendela diagonal, tekstur kertas/batu/kayu nyata, dan subtle film grain.
+4. **Tetap Patuh `DEC-002` & `DEC-019`:** 0% foto wajah founder, 0% nama pribadi founder, 0% nama kota.
+
+---
+
+## 3. Posisi Resmi Logo (`digimong.id`) & Domain — Layout `L1` (`DEC-029`)
+
+Logo resmi adalah **Pure Typographic Wordmark `digimong.id`** (`Bricolage Grotesque 800`, tracking `-0.055em`, huruf kecil semua, titik `.` warna Kunyit `#f4b400`, tanpa ikon kotak `d.` — referensi [logo-brand-on-dark.svg](file:///C:/Sosmed%20Digimong/brand/logo-pack/logo-brand-on-dark.svg) & [logo-brand-on-light.svg](file:///C:/Sosmed%20Digimong/brand/logo-pack/logo-brand-on-light.svg)).
+
+- **Standar Resmi Slide Konten (`L1 · Top-Left Anchor`):**
+  - **Pojok Kiri Atas (`x: 68px, y: 56px` pada kanvas `1080×1350`):** Logo resmi `digimong.id` ukuran tenang & berwibawa (~`38–42px`, lebar ~16–20% kanvas — kontras putih+titik Kunyit di latar gelap, atau Selat+titik Kunyit di latar terang).
+  - **Pojok Kanan Atas (`x: right 68px, y: 60px`):** Nomor slide mungil `01`, `02`, `03` (khusus carousel, `Plus Jakarta Sans 700`, `22px`, opacity `0.65`).
+  - **Pojok Bawah:** **Dibiarkan bersih & lapang** untuk foto metafora! Untuk slide carousel (selain slide terakhir), boleh beri petunjuk geser ultra-halus `GESER →` di kanan bawah (`20px`, Kunyit atau Selat).
+  - **Zero Redundansi Domain:** Karena logo `digimong.id` **sudah sekaligus alamat web**, **JANGAN** menaruh teks `www.digimong.id` kedua kalinya di slide isi. Alamat lengkap `www.digimong.id` tampil kuat & elegan di **Slide CTA** (atau di Integrated CTA Pill saat Mode B dipakai).
+- **Adaptasi Bebas Jika Diperlukan:** Jika area kiri atas terisi objek penting (misal lampu gantung atau detail foto tinggi), geser logo secara sadar ke pojok kanan atas atau kiri bawah dengan kontras yang bersih — jangan pernah menabrak objek utama!
+
+---
+
+## 4. Dual CTA System — Semua Gaya Tersimpan (`DEC-030`)
+
+Setiap brief konten wajib memilih **Mode CTA** sesuai kebutuhan posting (bisa berubah-ubah sesuai arahan founder):
+
+### Mode A — Dedicated CTA Slide (Terpisah · Default Utama · Ultra-Minimalist `DEC-031`)
+Dipakai untuk **Single Post + CTA** (otomatis menjadi 2 slide: Slide 01 murni Hook/Visual tanpa nomor HP → Slide 02 CTA Khusus) maupun **Multi-Slide Carousel** (Slide terakhir khusus CTA). **HANYA 4 elemen bersih** (≥55% negative space — **0 eyebrow, 0 sub-paragraf, 0 jam buka, 0 link kedua**), dengan **2 varian warna** yang dirotasi otomatis agar kontras dengan slide sebelumnya:
+
+1. **`A1 · Dedicated Dark Selat Studio Card`** (`brand/templates/cta-A1-dark-reference.png` — *cocok setelah slide terang Kertas*)
+   - Kanvas gelap **Selat (`#0d2b30`)** lega dengan Logo `digimong.id` kiri atas, **1 Headline ajakan singkat** (4–6 kata, mis. *"Mau alur chat bisnis lebih rapi?"*), **1 Tombol Pill Kunyit (`#f4b400`)** berisi ikon WA + **`0878-9407-2115` →**, dan **`www.digimong.id`** tenang di bawah.
+
+2. **`A2 · Dedicated Light Kertas Split Card`** (`brand/templates/cta-A2-light-reference.png` — *cocok setelah slide gelap Selat*)
+   - Kanvas terang **Kertas (`#f5f6f3`)** bersih dengan Logo `digimong.id` kiri atas, **1 Headline ajakan singkat** (4–6 kata), dan **1 Kartu Blok Selat (`#0d2b30`)** di bawah berisi **`0878-9407-2115`** + garis tipis + **`www.digimong.id`** *(opsional QR nyata via `--qr-src`; dilarang QR palsu!)*.
+
+### Mode B — Integrated CTA on Image (`B · Floating Pill Bar`)
+Dipakai **hanya jika founder menginginkan CTA langsung di slide gambar** (tanpa slide CTA terpisah):
+- Di kaki bawah gambar (`bottom: 52px`, `left/right: 68px`), pasang **1 kapsul ramping Selat (`#0d2b30`)** berisi **chip Kunyit (`#f4b400`)** dengan ikon WA + **`0878-9407-2115`** di kiri dan **`www.digimong.id`** rapi di kanan.
+- **Syarat Mutlak Mode B:** Area teks atas WAJIB ultra-singkat (Headline saja atau maks. ≤8 kata) dan area bawah foto bersih agar tidak penuh!
+
+> **Catatan Kontak & Info Tambahan (`DEC-031`):** Di visual HANYA tampilkan nomor **`0878-9407-2115`** dan **`www.digimong.id`**. Info tambahan seperti jam respons (`08.00–22.00 WIB`), *"diskusi awal gratis tanpa kewajiban pesan"*, atau link simulasi HP **ditulis di Caption saja**, bukan di gambar!
+
+---
+
+## 5. 4 Preset Komposisi Warna Teks (`DEC-023` — Tetap Aktif)
 
 | Preset | Warna Teks Headline | Peran Warna Brand (`Kunyit #f4b400` & `Selat #0d2b30`) | Kapan Paling Pas Dipakai |
 | :--- | :--- | :--- | :--- |
-| **Preset 1 · Two-Tone Editorial *(Existing — Keep)*** | Kombinasi 2 warna (`Kunyit` + `Selat`, atau `Putih` + `Kunyit`) | Menyorot 1–2 kata kunci utama langsung di headline | Cover utama, slide perbandingan/klimaks, CTA penutup |
-| **Preset 2 · Pure Monochrome Text *(Putih saja / Hitam saja)*** | **100% Putih (`#f5f6f3`) saja** *(di foto gelap)* **ATAU 100% Hitam (`#10191b`) saja** *(di latar terang)* | **BUKAN di teks headline!** Warna Kunyit & Selat hadir di **objek/properti nyata dalam foto** (layar HP, cahaya lampu, buku, meja, pakaian/benda) atau 1 garis/strip aksen tipis | Foto editorial kuat & dramatis agar teks tidak berebut perhatian dengan foto |
-| **Preset 3 · All-Kunyit Text *(Kuning saja)*** | **100% Kunyit (`#f4b400`) saja** | Latar foto gelap moody (`Selat` / charcoal) menjadi kanvas kontras tinggi bagi teks kuning solid | Hook singkat 2–4 kata, quote tajam, statement berani |
-| **Preset 4 · All-Selat Text *(Hijau Selat saja)*** | **100% Hijau Petrol / Selat (`#0d2b30`) saja** | Latar studio terang (`Kertas #f5f6f3` / *seamless photo fade*) + aksen Kunyit tipis di objek foto/garis | Slide isi edukasi, checklist, penjelasan B2B yang tenang & berwibawa |
-
-> **Aturan Rotasi Grid:** Jangan pakai 1 preset terus-menerus berturut-turut. Selang-selingkan Preset 2 (Putih/Hitam murni) bersama Preset 1, 3, dan 4 agar feed terlihat jauh lebih simpel, mahal, dan tidak cepat membosankan.
+| **Preset 1 · Two-Tone Editorial** | Kombinasi 2 warna (`Kunyit` + `Selat`, atau `Putih` + `Kunyit`) | Menyorot 1–2 kata kunci langsung di headline | Cover utama, slide solusi/klimaks |
+| **Preset 2 · Pure Monochrome Text** | **100% Putih (`#f5f6f3`)** *(di foto gelap)* **ATAU 100% Hitam (`#10191b`)** *(di latar terang)* | Warna Kunyit & Selat hadir di **objek/properti foto** atau strip aksen tipis | Foto editorial dramatis agar teks tidak berebut perhatian |
+| **Preset 3 · All-Kunyit Text** | **100% Kunyit (`#f4b400`)** | Latar foto gelap moody Selat/charcoal berkontras tinggi | Hook singkat 2–4 kata, statement tegas |
+| **Preset 4 · All-Selat Text** | **100% Hijau Petrol / Selat (`#0d2b30`)** | Latar terang Kertas `#f5f6f3` + aksen Kunyit di objek foto | Slide isi edukasi B2B yang tenang & berwibawa |
 
 ---
 
-## 3. Variasi Gaya Komposisi (Rotasi Agar Feed Hidup & Tidak Monoton)
+## 6. Standar Penyelarasan Font & Panduan 2 Mode Produksi (`DEC-032`)
 
-| # | Gaya Komposisi | Karakter Visual | Contoh Penerapan untuk `digimong.id` |
-| :--- | :--- | :--- | :--- |
-| **A** | **Dark Moody Photo + Subject-Over-Text** | Foto real close-up gelap (Selat/charcoal) + headline besar putih di belakang/samping objek + 1 strip/garis Kunyit `#f4b400` | Cover hook masalah (*iklan bocor*, *website sepi chat*, *klien B2B cek Google*) |
-| **B** | **Conceptual Flat-Lay / Real Hands + Brand Prop** | Foto atas/studio terang (Kertas) dengan tangan nyata & properti fisik beraksen Kunyit + huruf besar sebagian tertutup lengan/objek | Edukasi toko online, alur order, alur kerja 4 tahap, perbandingan cara lama vs rapi |
-| **C** | **Tactile Realism Object Metaphor** | Benda fisik realistik (logam, timbangan, kaca, bingkai galeri, brosur kertas sungguhan) di atas tekstur studio diagonal | Myth-busting, perbandingan *Before–After*, transparansi paket |
-| **D** | **Seamless Photo Fade (Slide Isi Carousel)** | Foto nyata/suasana bisnis di bawah yang memudar halus ke latar Kertas/Selat di atas + judul besar 2 warna + 1–2 baris fakta | Slide isi `02`–`05` pada Carousel edukasi & bedah website |
-| **E** | **Action / Motion Blur Editorial** | Foto aksi berenergi dengan *motion blur* + teks besar di belakang subjek + garis aksen Kunyit | Hook kecepatan buka di HP, respons cepat, atau efisiensi otomasi AI (khusus E-Course) |
+### A. Font Harmony Lock (WAJIB Lintas Semua Slide & Format)
+- **Display / Headline & Logo Wordmark:** **`Bricolage Grotesque` (Bold / ExtraBold 800)** — proporsi geometris hangat & tegas, tracking rapat (`-0.035em` sampai `-0.055em`), **konsisten dari Slide 01 sampai Slide CTA**.
+- **Secondary / Micro-line / URL:** **`Plus Jakarta Sans` (Medium / SemiBold / Bold)**.
+- **Aturan Prompt Codex `image_gen.imagegen`:**
+  - **SELALU** deskripsikan font headline secara konsisten: *"bold geometric display sans-serif matching Bricolage Grotesque ExtraBold (clean thick rounded-grotesque strokes, tight tracking, matching the visual character of the digimong.id logo and reference image)"*.
+  - **DILARANG** mencampur font *tall ultra-condensed* di Slide 01/02 lalu font lebar *Bricolage Grotesque* di Slide CTA — seluruh slide dalam 1 carousel wajib terasa lahir dari 1 sistem tipografi yang utuh!
+
+### B. Mode 1 — `Full AI ImageGen` (100% Codex `image_gen.imagegen`)
+- Gunakan saat menginginkan hasil visual paling artistik, menyatu penuh dengan pencahayaan/tekstur foto, termasuk saat Slide CTA juga ingin terasa organis (tetap Ultra-Minimalist `DEC-031`, hanya 4 elemen bersih!).
+- **Wajib sertakan referensi visual ke Codex:**
+  - `brand/logo-pack/logo-brand-on-dark.png` (latar gelap) atau `brand/logo-pack/logo-brand-on-light.png` (latar terang) sebagai acuan bentuk persis logo `digimong.id` + titik Kunyit `#f4b400`.
+  - `brand/templates/cta-A1-dark-reference.png` atau `brand/templates/cta-A2-light-reference.png` sebagai acuan gaya huruf `Bricolage Grotesque` & proporsi ruang kosong.
+- Setelah generate, **wajib QA inspeksi visual super ketat** pada: keselarasan font antar slide, bentuk logo & titik Kunyit, ejaan Bahasa Indonesia, dan ketepatan angka `0878-9407-2115` serta `www.digimong.id`. Jika logo/angka sedikit meleset, regenerate atau koreksi presisi via `brand:stamp`.
+
+### C. Mode 2 — `Adaptive Hybrid` (`image_gen` + `tools/brand-frame.mjs`)
+1. **Prompt Codex `image_gen.imagegen` (Raw Editorial Artwork):**
+   - Minta **rasio 4:5 (`1080×1350`)**, font headline selaras **`Bricolage Grotesque ExtraBold`**, **ruang kosong aman di atas (`top ~120px`)** untuk Logo `L1`, dan **JANGAN** menyuruh AI menggambar logo `digimong.id`, nomor slide, atau nomor WA kecil.
+2. **Stempel Presisi & Render CTA (`tools/brand-frame.mjs`):**
+   ```bash
+   # Pasang Logo L1 + nomor slide + opsional swipe cue / Mode B pill di atas hasil AI PNG
+   npm run brand:stamp -- --in content/<slug>/assets/raw-01.png --out content/<slug>/assets/slide-01.png --theme dark --slide 01 --swipe
+
+   # Render Dedicated CTA End-Card Ultra-Minimalist (A1 Dark atau A2 Light — ZERO eyebrow/lead/jam buka!)
+   npm run brand:cta -- --style A1 --out content/<slug>/assets/slide-03.png --headline "Mau alur chat bisnis lebih rapi?"
+   ```
+3. **Aturan Anti-Kaku:** Jika komposisi foto AI menuntut posisi logo/CTA berbeda, gunakan parameter fleksibel (`--logo-pos`, `--logo-x`, `--logo-y`, `--scrim`) atau buat layout adaptif khusus.
 
 ---
 
-## 3. Aturan QA Wajib untuk Hasil Codex `image_gen.imagegen`
-1. **Ejaan Bahasa Indonesia 100% Akurat:** Wajib inspeksi visual tiap PNG (tidak ada huruf cacat/typo di headline, domain `digimong.id`, angka harga, atau label).
-2. **Anti-Menghayal & Anti-Lebay (`DEC-015`):** Seluruh angka, fitur, dan contoh wajib merujuk `brand/proof-bank.md`.
-3. **Pemisahan Narasi AI (`DEC-003`):** Konten Jasa Website = 0% bahas AI/coding; konten E-Course AI = khusus ke `/produk`.
-4. **Rasio Konsisten:** Portrait 4:5 (`1122×1402 px` / `1080×1350 px`).
+## 7. Checklist QA Visual Wajib Sebelum Diserahkan ke Founder
+1. **Ultra-Minimalist & Anti-Crowding (`DEC-031`):** Slide konten ≤12 kata (≥35% whitespace); Slide CTA hanya 4 elemen bersih (≥55% whitespace; zero eyebrow/sub-paragraf/jam buka/link kedua).
+2. **Font Harmony (`DEC-032`):** Seluruh slide (`01` hingga CTA) memakai karakter huruf yang selaras penuh (`Bricolage Grotesque` + `Plus Jakarta Sans`), tanpa bentrok font antar slide.
+3. **Logo & Branding:** Wordmark resmi `digimong.id` (`Bricolage Grotesque 800` + titik Kunyit `#f4b400`) tajam, kontras terbaca, dan tidak dobel dengan `www.digimong.id` di slide isi.
+4. **Ejaan & Angka 100% Akurat:** Tidak ada typo Bahasa Indonesia, nomor WA tepat **`0878-9407-2115`**, domain tepat **`www.digimong.id`**.
+5. **Pinterest Metaphor & Zero AI Slop:** 1 objek metafora bermakna, natural, zero neon/glow/kartun murahan, zero foto wajah founder.
+6. **Guardrail Bisnis (`DEC-003`, `DEC-015`, `DEC-019`):** Zero AI/tech stack di Jasa Web, zero klaim palsu/lebay, zero nama pribadi founder & zero nama kota.

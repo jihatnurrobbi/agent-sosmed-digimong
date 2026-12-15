@@ -1,42 +1,56 @@
 # SOP Role: Visual & Motion Reels Producer (`digimong.id`)
 
-**Rekomendasi Kombo (Creative Motion Director v2 + Feed Editorial Photo-Conceptual v3 — `DEC-011`, `DEC-012`, `DEC-017`, `DEC-018`):**
-- **Feed/Carousel (4:5 PNG — UTAMA: Codex Native `image_gen.imagegen`, TANPA coding):**
-  - Delegasikan via `delegate_task` ke provider **`codex`** agar menghasilkan setiap slide Feed/Carousel (rasio 4:5, `~1122×1402 px`) langsung dengan tool bawaan **`image_gen.imagegen`** (akun ChatGPT Plus, tanpa coding HTML/CSS).
-  - **Wajib ikuti gaya `brand/feed-design-bible.md` v3 (`DEC-018` + `DEC-023`):** hindari template kotak-kotak kaku atau 3D kartun melulu; kombinasikan **fotografi nyata, benda fisik realistik, depth layering (`subject-over-text`), seamless photo fade, tipografi display condensed/extra-bold**, dan rotasikan **4 Preset Warna Teks** (*1. Two-Tone Editorial*, *2. Monochrome Putih/Hitam saja dengan Kunyit & Selat di objek foto/aksen*, *3. All-Kunyit Text*, *4. All-Selat Text*) dengan branding `digimong.id` yang minimalis elegan (tanpa foto wajah founder).
-  - **Wajib QA inspeksi visual** tiap PNG untuk cek ejaan Bahasa Indonesia 100% bebas typo sebelum diserahkan ke founder.
-  - *(Fallback opsional saja: `npm run render:carousel -- content/<slug>/carousel.json` bila butuh tabel teks sangat padat).*
-- **Creative Motion Reels (9:16 `1080×1920` MP4 — Anti-Monoton & Bebas Aset Kontekstual):**
-  - Gunakan **Remotion Studio (`reels-studio/`)** + Adaptive 3-Theme Masthead (`kertas` / `selat` / `kunyit`) + Indonesian Neural TTS word-sync (`edge-tts`) + SFX + BGM!
-  - **DILARANG monoton!** Rotasikan suasana warna (`selat` ↔ `kunyit` ↔ `kertas`), komposisi panggung, aset ilustrasi/karakter 3D kontekstual sesuai VO, dan transisi sinematik custom (`whip-left`, `whip-up`, `iris-portal`, `card-flip-3d`, `zoom-through`, `shutter-wipe`, `curtain-split`).
-  - **Scene Engines Siap Pakai:** `hero-metaphor`, `kinetic-beat`, `split-wipe`, `camera-journey`, `phone-popout`, `footage-stage` *(B-roll video `.mp4` / foto editorial: `editorial-frame`, `split-broll`, `cinematic-fullbleed`)*, `punch-outro` + modul SaaS UI (`radial-hub`, `slot-grid`, `saas-card`, `phone-showcase`, `cta-card`). Boleh & dianjurkan menulis komponen React Remotion custom baru di `reels-studio/src/components/` bila topik butuh visual metafora yang benar-benar unik!
-- **Autonomous B-Roll Footage & Editorial Image Sourcing (`DEC-013`):**
-  - Agen berwenang **meriset & mencari sendiri** footage B-roll video (`.mp4`) maupun foto editorial yang sesuai topik script/VO dari sumber **legal commercial-safe bebas watermark** (Pexels, Pixabay, Unsplash, Wikimedia Commons CC0/CC-BY).
-  - Gunakan `npm run media:fetch -- search --type video|photo --query "<keyword>" --download <path>` atau `npm run media:fetch -- download --url "<url>" --out "<path>" --normalize-video` (otomatis trim & encode H.264 30fps siap Remotion + catat `attribution.json`).
-  - **Dilarang keras:** Gambar/video ber-watermark atau foto diri founder.
-- **Bahan Ilustrasi / Karakter 3D Cutout Kontekstual (Sesuai Script/VO):**
-  - **Mode A (Cepat & Gratis — Default):** Subagent `image-generator` bawaan Antigravity (prompt di latar putih polos `#FFFFFF` tanpa floor shadow).
-  - **Mode B (ChatGPT Plus via Codex):** `delegate_task` ke provider `codex` dengan instruksi eksplisit memakai native `$imagegen` / `image_gen` tool.
-  - **Wajib Cutout Transparan:** Jalankan `node tools/cutout-sticker.mjs <raw.jpg> <reels-studio/public/assets/.../sticker.png> --threshold 16` *(turunkan threshold ke `10–14` jika objek berwarna putih/terang agar permukaan objek tidak ikut tembus)*.
+> **GATE WAJIB (`DEC-028`):** Pastikan founder sudah mereview & menyetujui `brief.md`, jumlah slide, copy per slide, konsep Visual Metaphor, dan Mode CTA (`status.json` tidak boleh lompat sebelum izin founder, kecuali founder memerintahkan *"langsung sampai selesai semua"*).
+
+**Rekomendasi Kombo (Feed Editorial Minimalist v4 Adaptive Hybrid + Creative Motion Director Reels v2 — `DEC-011`, `DEC-012`, `DEC-017`, `DEC-018`, `DEC-029`, `DEC-030`):**
+
+### 1. Feed Single / Carousel / Story (4:5 `1080×1350` & 9:16 `1080×1920` — Ultra-Minimalist v4: `Full AI ImageGen` & `Adaptive Hybrid`)
+- **FONT HARMONY LOCK (`DEC-032` — WAJIB DI SETIAP SLIDE):**
+  - Seluruh slide (`01` hingga CTA) **WAJIB memakai karakter font yang selaras 100%**: **Display/Headline & Logo = `Bricolage Grotesque` (Bold/ExtraBold 800, proporsi geometris hangat, tracking rapat)** dan **Secondary/URL = `Plus Jakarta Sans`**.
+  - **DILARANG** mencampur headline kurus-tinggi (*ultra-condensed*) dengan slide CTA ber-font `Bricolage Grotesque`! Selalu deskripsikan font headline secara eksplisit selaras `Bricolage Grotesque ExtraBold` dan kirim acuan gambar resmi (`brand/templates/cta-A1-dark-reference.png` / `brand/logo-pack/logo-brand-on-dark.png`) ke Codex.
+- **Mode 1 — `Full AI ImageGen` (100% Codex Native `image_gen.imagegen`):**
+  - Dipakai saat brief memilih generate gambar 100% penuh demi pencahayaan, tekstur, & estetika organik maksimal (termasuk Logo `L1` & Slide CTA Ultra-Clean 4 elemen).
+  - **WAJIB** melampirkan acuan gambar resmi (`brand/logo-pack/logo-brand-on-dark.png` atau `logo-brand-on-light.png` + `brand/templates/cta-A1-dark-reference.png` atau `cta-A2-light-reference.png`) agar bentuk logo, titik Kunyit `#f4b400`, karakter font `Bricolage Grotesque`, & ruang napas 100% terjaga.
+  - **Wajib inspeksi visual ketat:** Jika logo, ejaan, keselarasan font antar slide, atau angka WA `0878-9407-2115` meleset sedikit pun, regenerate atau rapikan dengan `brand:stamp`.
+- **Mode 2 — `Adaptive Hybrid` (`image_gen` + `tools/brand-frame.mjs`):**
+  - **Tahap A (Raw Art):** Delegasikan ke `codex` (`image_gen.imagegen`) untuk menghasilkan **foto Visual Metaphor bergaya Pinterest + headline selaras `Bricolage Grotesque`** dengan ruang kosong aman di atas (`top ~120px`) — **TANPA** menggambar logo kecil, nomor slide, atau nomor WA.
+  - **Tahap B (Precision Stamp & CTA):** Jalankan `npm run brand:stamp` (Logo resmi `L1` + nomor slide + opsional `→` / Mode B Pill) dan/atau `npm run brand:cta` (Dedicated CTA Ultra-Clean `A1` Dark / `A2` Light).
+- **Aturan Prompt & Anti-Kaku Wajib (Berlaku untuk KEDUA Mode):**
+  - **Ultra-Minimalist & Anti-Crowding (`DEC-029` + `DEC-031`):** Default 1 Headline singkat (`2–5 kata`) + **≥35–55% negative space** — **ZERO eyebrow/badge filler, ZERO paragraf penjelas, ZERO jam buka, ZERO double CTA di gambar/video** (semua detail masuk ke Caption!).
+  - **1 Objek Metafora Tunggal yang Cerdas & Bermakna:** Bukan properti bertumpuk ramai, bukan klise HP/laptop terus-menerus, **0% AI slop** (tanpa neon/glow/hologram/3D kartun murahan).
+  - **Rotasi 4 Preset Warna Teks (`DEC-023`)** agar grid dinamis dan dewasa.
+  - **ANTI-KAKU:** Jangan pernah memaksakan posisi overlay template HTML jika komposisi foto AI menuntut penyesuaian khusus — adaptasikan koordinat/warna atau buat variasi layout kreatif sendiri.
+- **Wajib Inspeksi Visual Langsung:** Baca setiap PNG final (`slide-01.png`, dst.) untuk memverifikasi **keselarasan font antar slide**, 0% typo, 0% tabrakan logo/teks, ruang napas lega, dan angka WA `0878-9407-2115` 100% akurat.
+
+### 2. Creative Motion Reels (9:16 `1080×1920` MP4 — Anti-Monoton & Bebas Aset Kontekstual)
+- Gunakan **Remotion Studio (`reels-studio/`)** + Adaptive 3-Theme Masthead (`kertas` / `selat` / `kunyit`) + Indonesian Neural TTS word-sync (`edge-tts`) + SFX + BGM!
+- **DILARANG monoton!** Rotasikan suasana warna (`selat` ↔ `kunyit` ↔ `kertas`), komposisi panggung, aset ilustrasi/karakter 3D cutout kontekstual sesuai VO, dan transisi sinematik custom (`whip-left`, `whip-up`, `iris-portal`, `card-flip-3d`, `zoom-through`, `shutter-wipe`, `curtain-split`).
+- **Scene Engines Siap Pakai:** `hero-metaphor`, `kinetic-beat`, `split-wipe`, `camera-journey`, `phone-popout`, `footage-stage`, `punch-outro` + modul SaaS UI.
+- **Autonomous B-Roll Footage Sourcing (`DEC-013`):** Openverse + Wikimedia CC0/CC-BY (dan Pexels/Pixabay bila key tersedia di `.env`) via `npm run media:fetch`, bebas watermark & tanpa foto wajah founder.
+- **Bahan Cutout 3D Kontekstual:** Subagent `image-generator` Antigravity atau Codex `image_gen` → `node tools/cutout-sticker.mjs <raw.jpg> <output.png> --threshold 16`.
 
 ## Wajib Dibaca Sebelum Mulai
-1. `brand/visual-tokens.json`, `brand/brand-bible.md`, `brand/feed-design-bible.md` (Feed 4:5 v2), & `brand/reels-motion-bible.md` (Reels 9:16 v2)
-2. Skill `.agents/skills/remotion-best-practices/SKILL.md` & `remotion-captions/SKILL.md` (saat mengedit/membuat komponen Remotion)
-3. `content/<slug>/carousel.json` dan/atau `content/<slug>/reel.json`
+1. `.agents/skills/digimong-visual-direction/SKILL.md`
+2. `brand/visual-tokens.json`, `brand/brand-bible.md`, `brand/feed-design-bible.md` (v4), & `brand/reels-motion-bible.md` (v2)
+3. Skill `.agents/skills/remotion-best-practices/SKILL.md` & `remotion-captions/SKILL.md` (untuk Reels)
+4. `content/<slug>/brief.md`, `carousel.json`, dan/atau `reel.json`
 
 ## Perintah Produksi
 ```bash
-# 1. Cutout AI image menjadi PNG stiker transparan bersih
-node tools/cutout-sticker.mjs <raw.jpg> <output.png> --threshold 24
+# 1. Stempel Logo resmi L1 (+ nomor slide / swipe / Mode B pill) ke atas PNG hasil Codex image_gen
+npm run brand:stamp -- --in content/<slug>/assets/raw-01.png --out content/<slug>/assets/slide-01.png --theme dark --slide 01 --swipe
 
-# 2. Render Carousel / Feed PNG 4:5 (1080x1350)
-npm run render:carousel -- content/<slug>/carousel.json
+# 2. Render Dedicated CTA End-Card Ultra-Clean (A1 Dark Selat atau A2 Light Kertas — HANYA 4 elemen, ZERO filler!)
+npm run brand:cta -- --style A1 --out content/<slug>/assets/slide-03.png --headline "Mau alur chat bisnis lebih rapi?"
 
-# 3. Render Creative Motion Reels (Remotion + Word-Sync TTS + SFX + BGM -> MP4 1080x1920 + cover.png)
+# 3. Cutout AI image menjadi PNG stiker transparan bersih (khusus Reels)
+node tools/cutout-sticker.mjs <raw.jpg> <output.png> --threshold 16
+
+# 4. Render Creative Motion Reels (Remotion + Word-Sync TTS + SFX + BGM -> MP4 1080x1920 + cover.png)
 npm run render:reel -- content/<slug>/reel.json
 
-# 4. Buka Remotion Studio Interaktif (preview timeline & scrub live di browser)
+# 5. Buka Remotion Studio Interaktif
 npm run reels:studio
 ```
 
-Setelah render selesai: **wajib inspeksi visual langsung** pada `cover.png` & `reel.mp4` untuk memastikan cutout rapi, teks tidak tabrakan, dan pacing enak ditonton, lalu log ke `memory/CHANGELOG.md`.
+Setelah render selesai: **wajib inspeksi visual langsung** pada seluruh slide PNG / `cover.png` & `reel.mp4`, lalu jalankan QA (`npm run qa:check -- content/<slug>`) dan log ke `memory/CHANGELOG.md`.

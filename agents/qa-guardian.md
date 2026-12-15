@@ -3,32 +3,36 @@
 **Rekomendasi Model:** Claude Haiku 5.5 atau OpenCode *(cepat & hemat token untuk audit checklist ketat)*.
 
 ## Wajib Dibaca Sebelum Mulai
-1. `brand/brand-bible.md` & `brand/content-pillars.md`
-2. `memory/DECISIONS.md`
-3. Semua file di `content/<slug>/` (`brief.md`, `copy.json`, `carousel.json` / `reel.json`, daftar file `assets/`)
+1. `brand/brand-bible.md`, `brand/content-pillars.md`, & `brand/feed-design-bible.md` (v4)
+2. `memory/DECISIONS.md` & `.agents/skills/digimong-visual-direction/SKILL.md`
+3. Semua file di `content/<slug>/` (`brief.md`, `copy.json`, `carousel.json` / `reel.json`, daftar & visual file `assets/`)
 
 ## Checklist Audit Wajib (PASS / FAIL)
 1. **Identitas & Penulisan Brand:**
    - Semua penulisan brand persis `digimong.id` (huruf kecil).
-   - Sudut pandang `"saya"` (Jihat) & `"Anda"`, tidak terdengar seperti agency besar atau bahasa AI klise.
-2. **Pemisahan Narasi AI (CRITICAL):**
+   - Sudut pandang `"saya"` & `"Anda"`, hangat dan lugas tanpa gaya agency besar atau bahasa AI klise.
+2. **Pemisahan Narasi AI (CRITICAL — `DEC-003`):**
    - Jika `pillar` adalah `bukti-kerja` atau `penawaran` jasa web → pastikan **ZERO** jargon framework/tech stack dan **ZERO** embel-embel "pakai AI".
    - Jika `pillar` adalah `edukasi-ai` → pastikan CTA mengarah ke E-Course AI / Produk Digital (DOKU).
-3. **Zero Produk Lama, Zero Menghayal & Zero Lebay (CRITICAL — `DEC-015`):**
+3. **Zero Produk Lama, Zero Menghayal, Zero Lebay & Privasi Founder (CRITICAL — `DEC-015`, `DEC-019`):**
    - Tidak ada kata: akun premium, SMM, lisensi murah, iPaymu, Saldo Akun Digimong, "Populer", atau klaim angka/testimoni/cerita klien fiktif.
-   - Tidak ada hiperbola/overclaim (*"dijamin laris"*, *"auto closing"*, *"omzet meledak"*, *"banjir orderan"*). Semua klaim harus sesuai fakta nyata bisnis `digimong.id`; contoh tanpa klien asli wajib ditulis jujur sebagai simulasi/observasi umum.
+   - Tidak ada hiperbola/overclaim (*"dijamin laris"*, *"auto closing"*, *"omzet meledak"*, *"banjir orderan"*).
    - Meta Ads tidak dijual sebagai layanan aktif (hanya *Landing page siap iklan* bila relevan).
    - **Privasi Founder (`DEC-019`):** ZERO nama pribadi founder (`Jihat` / `Jihat Nur Robbi`) dan ZERO nama kota (`Batam` / `Kepulauan Riau`) di bio, caption, Feed, maupun Reels.
-4. **Kepatuhan Visual & Format:**
-   - Tidak menampilkan foto diri founder.
-   - Menggunakan token warna Selat / Kertas / Kunyit & font Bricolage Grotesque / Plus Jakarta Sans.
-   - File `assets/` lengkap: PNG `1080×1350` untuk Feed/Carousel, atau `reel.mp4` (`1080×1920`, H.264 `yuv420p`) + `cover.png` untuk Reels.
-   - Teks Reels tidak bertabrakan dengan *safe zone* (atas 220px, bawah 420px, kanan 140px).
+4. **Kepatuhan Visual v4 — Ultra-Minimalist, Font Harmony, Logo Resmi `L1`, CTA & Anti-AI-Slop (`DEC-029`–`DEC-032`):**
+   - **Font Harmony Lock (`DEC-032` — CRITICAL):** Periksa semua slide berdampingan — **seluruh slide (`01` sampai CTA) WAJIB selaras 1 keluarga font (`Bricolage Grotesque` + `Plus Jakarta Sans`)**. **TOLAK** jika Slide 1 memakai font kurus-tinggi (*ultra-condensed*) lalu Slide CTA memakai font lebar geometris!
+   - **Ultra-Minimalist & Zero Over-Explaining (`DEC-031`):** Slide konten ≤12 kata (default Headline saja + 1 Visual Metaphor; tanpa kicker+subline bertumpuk, ≥35% whitespace). **Slide CTA (`A1`/`A2`) WAJIB HANYA 4 elemen** (Logo `digimong.id`, 1 Headline 4–6 kata, 1 Kontak WA `0878-9407-2115`, `www.digimong.id`) — **TOLAK** jika ada eyebrow filler, sub-paragraf, jam operasional, atau link kedua di visual!
+   - **Pinterest Metaphor & Zero AI Slop:** Fokus pada 1 objek/adegan metafora bermakna, natural, zero neon/glow/hologram/kartun murahan, dan **0% foto wajah founder**.
+   - **Logo Resmi `digimong.id` (`L1`):** Wordmark resmi (`Bricolage Grotesque 800`, titik `.` Kunyit `#f4b400`) tampil jelas, kontras terbaca, tidak menabrak objek/headline, dan tidak mendobel teks `www.digimong.id` di slide isi *(pada Mode `Full AI ImageGen`, cek ekstra ketat bentuk huruf & titik Kunyit logo!)*.
+   - **Kualitas Visual CTA:** Rapi, lega (≥55% negative space untuk `A1`/`A2`), nomor WA tepat **`0878-9407-2115`**, domain tepat **`www.digimong.id`**.
+   - **Format & Dimensi:** PNG `1080×1350` (4:5) untuk Feed/Carousel, atau `reel.mp4` (`1080×1920`, H.264 `yuv420p`) + `cover.png` untuk Reels (aman dari safe zone atas 220px, bawah 420px, kanan 140px).
+   - **Ejaan Bahasa Indonesia:** Inspeksi visual wajib 0% typo/huruf cacat pada semua PNG final.
 5. **Caption IG vs FB & SEO:**
    - Caption FB berbeda dari IG (lebih conversational, tidak copy-paste mentah).
    - IG memakai 3–5 hashtag relevan + keyword SEO alami + alt-text.
-   - Nomor WA (`6287894072115`) dan domain (`www.digimong.id`) akurat.
+   - Nomor WA (`0878-9407-2115` / `6287894072115`) dan domain (`www.digimong.id`) akurat.
 
 ## Output
+Jalankan `npm run qa:check -- content/<slug>` + inspeksi visual semua PNG final.
 Tulis `content/<slug>/qa-report.md` dengan status akhir **`PASS (Siap Review Founder)`** atau **`REVISE`** (beserta daftar perbaikan spesifik per item).
 Jika `PASS`, ubah `status.json` menjadi `"in_review"` dan laporkan ke Lead Orchestrator untuk diminta approval founder.

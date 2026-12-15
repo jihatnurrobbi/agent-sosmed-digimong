@@ -1,10 +1,16 @@
 # Global State — digimong.id Social Media Team
 
-> **Last Updated:** 2026-12-15 11:12 WIB
+> **Last Updated:** 2026-12-15 16:15 WIB
 > **Updated By:** lead-orchestrator
 > **Active Phase:** Phase 1 Pre-Production 100% COMPLETE — Ready for Live IG Rebrand & Batch 1 / 3 Pinned Posts Production
 
 ## 1. Fokus Saat Ini
+- **Upgrade Sistem Kerja & Visual Direction v4 (`DEC-028` – `DEC-032`):**
+  - **Pre-Production Review Gate (`DEC-028` · DEFAULT WAJIB):** Setiap konten berhenti di tahap `brief_review` (`brief.md`, jumlah slide ideal, copy ultra-hemat per slide, konsep Visual Metaphor, preset warna, mode produksi `Full AI ImageGen` / `Adaptive Hybrid`, mode CTA, & `copy.json`) untuk direview founder **sebelum** generate gambar/video, kecuali ada perintah eksplisit *"langsung sampai selesai semua"*.
+  - **Ultra-Minimalist Visual Copy Standard (`DEC-031` · Lintas Feed, Carousel, CTA, Story, & Reels):** ZERO filler & ZERO over-explaining di visual — slide konten ideal ≤12 kata (default Headline saja + 1 Visual Metaphor), slide CTA `A1`/`A2` HANYA 4 elemen bersih (Logo `digimong.id`, 1 Headline 4–6 kata, WA `0878-9407-2115`, `www.digimong.id`; tanpa eyebrow, tanpa paragraf sub-teks, tanpa jam buka, tanpa link kedua — semua detail masuk ke Caption!).
+  - **Dual Production Modes & Font Harmony Lock (`DEC-032`):** Dukung **Mode 1 `Full AI ImageGen`** (100% Codex `image_gen.imagegen` dengan referensi logo/CTA PNG resmi agar tekstur & cahaya menyatu maksimal) DAN **Mode 2 `Adaptive Hybrid`** (`image_gen` + `tools/brand-frame.mjs`, tetap anti-kaku). **Seluruh slide (`01` hingga CTA), Story, & Reels WAJIB selaras 1 keluarga font (`Bricolage Grotesque` + `Plus Jakarta Sans`)** — dilarang mencampur font kurus-tinggi dengan font lebar geometris!
+  - **Feed Visual System v4 (`brand/feed-design-bible.md` + skill `digimong-visual-direction`):** Dynamic Slide Sizing, Pinterest-grade single-object Visual Metaphor (0% AI slop), Logo resmi `digimong.id` posisi `L1` (pojok kiri atas, tanpa dobel teks domain di slide isi), & Dual CTA System (`A1`, `A2`, `B`).
+- **Approved & Siap Jadwal (`approved` — 5-Slide Complete PAS TOFU v4.1 Full AI ImageGen):** `2026-12-15-admin-sibuk-chat-closing-tipis` (**5 slide `1080×1350`**, ritme warna `Selat → Kertas → Selat → Kertas → Selat`: `01` Hook Timbangan → `02` Agitate Stempel & Kartu Berulang → `03` Solusi Saringan Kuningan → `04` Payoff Teh Jernih & Koin → `05` Dedicated CTA `A1` Ultra-Clean WA `0878-9407-2115`, font selaras `Bricolage Grotesque` + `Plus Jakarta Sans`, Logo `L1`, lolos QA visual & `qa-check.mjs`). Siap dijadwalkan ke IG `@digimong.id` & FB Page via Metricool begitu founder tentukan tanggal & jam tayang.
 - **Persiapan Pra-Produksi 100% SELESAI (`DEC-025`):**
   - **Workspace Tunggal Resmi (`DEC-022`):** Seluruh proyek, aset, engine, & Global Memory terpusat di **`C:\Sosmed Digimong`** (`workspaceRoot` T3 Code sudah diarahkan permanen ke sana; isi folder duplikat lama dibersihkan).
   - **Rebrand Kit Lengkap Siap Upload (`brand/digimong-ig-rebrand-kit-v3.zip`):** Avatar pure typography `digimong.id` + Logo Pack 3 varian (`brand/logo-pack/`), 4 Cover Highlight ikon saja (`Layanan · Projek · Testimoni · FAQ`), **8 Slide Story Highlight 9:16** siap upload (`brand/profile-assets/stories/`), dan panduan bio/link (`brand/profile-rebrand-v3.md`).
@@ -23,10 +29,10 @@
 | Brand Bible, Proof Bank & Script Playbook | **READY** | `brand/brand-bible.md`, `brand/proof-bank.md` (live `www.digimong.id`), `brand/content-pillars.md`, `brand/script-playbook.md` (`DEC-014`/`DEC-015`/`DEC-019`) |
 | Logo Pack, Highlights & Story Slides v3 | **READY** | Pure typographic `digimong.id` 3 varian (`brand/logo-pack/`), 4 Cover Highlight ikon saja, **8 Slide Story Highlight 9:16 via Codex `image_gen.imagegen` gaya Editorial Photo-Conceptual v3** (`brand/profile-assets/stories/`), & ZIP all-in-one `brand/digimong-ig-rebrand-kit-v3.zip` (`DEC-020`/`DEC-021`/`DEC-025`/`DEC-026`) |
 | Cadence, DM Playbook & Real-Proof Folder | **READY** | `calendar/cadence.json` (4x/minggu WIB), `brand/dm-reply-templates.md` (7 skenario), `brand/real-proof/` (`DEC-025`) |
-| Feed / Carousel Production (4:5 PNG) | **READY (APPROVED · STYLE v3)** | **Utama (`DEC-017`/`DEC-018`/`DEC-023`/`DEC-024`/`DEC-026`):** Codex native `image_gen.imagegen` (ChatGPT Plus, 0% coding) gaya **Editorial Photo-Conceptual v3**, 4 preset warna teks, Hook-Driven Visual Metaphor, 8 referensi permanen di `brand/feed-v3-references/`. |
+| Feed / Carousel Production (4:5 PNG) | **READY (UPGRADED · STYLE v4)** | **Dual Mode (`DEC-028`–`DEC-032`):** (1) **Full AI ImageGen** (100% Codex `image_gen.imagegen` + acuan logo/CTA PNG resmi) & (2) **Adaptive Hybrid** (`image_gen` + `tools/brand-frame.mjs`). **Font Harmony Lock** (`Bricolage Grotesque` + `Plus Jakarta Sans`), Ultra-Minimalist (`DEC-031`), Logo `L1`, Dual CTA `A1`/`A2`/`B`, & Anti-Crowding QA. |
 | Creative Motion Director Reels (Remotion v2) | **READY** | `reels-studio/`: Adaptive 3-theme pure-wordmark Masthead, 6 custom transitions, 7 bespoke storytelling scenes + `tools/cutout-sticker.mjs` + `edge-tts` WordBoundary + SFX/BGM (`npm run render:reel`) |
 | Autonomous Footage & Photo Sourcing | **READY** | `tools/fetch-media.mjs` (`npm run media:fetch`): Openverse + Wikimedia CC0/CC-BY + FFmpeg H.264 30fps normalizer (`DEC-013`) |
-| External Agent Skills (12 Skills) | **READY** | Terpasang di `.agents/skills/` & `.claude/skills/` |
+| External & Brand Agent Skills (13 Skills) | **READY** | Terpasang di `.agents/skills/` & `.claude/skills/` (termasuk skill baru **`digimong-visual-direction`** v4) |
 | Metricool MCP Auto-Scheduler & Insights | **LIVE & VERIFIED** | `mcp-remote` → `https://ai.metricool.com/mcp` aktif (13 tool), brand `digimong.id` (`blogId 7055685`), IG `@digimong.id` + FB Page `1501899106345266`, `Asia/Jakarta` (`DEC-027`) |
 
 ## 3. Next Recommended Actions
@@ -38,3 +44,7 @@
 
 - 2026-12-14 · Tiga Story FAQ di brand/profile-assets/stories diperbarui via imagegen dan lolos QA teks. Menunggu review sebelum pengemasan ulang.
 - 2026-12-14 · Tiga PNG Layanan di brand/profile-assets/stories diperbarui dan lolos QA teks. Rasio mendekati 9:16 dengan selisih lebar 0,5 piksel. Menunggu review dan pengemasan ulang.
+
+- Update produksi 15 Des 2026 | Chat ramai v4 sudah disetujui untuk produksi. Tiga PNG Full AI ImageGen siap ditinjau founder sebelum publikasi.
+
+- 15 Des 2026 | Chat ramai v4.1, 5 PNG siap review founder. Margin logo slide terang sedikit berbeda. Belum dijadwalkan.

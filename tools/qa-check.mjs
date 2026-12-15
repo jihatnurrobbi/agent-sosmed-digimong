@@ -78,11 +78,33 @@ function main() {
   if (fs.existsSync(carouselPath)) {
     const car = JSON.parse(fs.readFileSync(carouselPath, 'utf8'));
     allText += '\n' + collectStrings(car).join('\n');
-    const slideCount = (car.slides || []).length;
+    const slides = car.slides || [];
+    const slideCount = slides.length;
     for (let i = 1; i <= slideCount; i++) {
       const f = path.join(assetsDir, `slide-${String(i).padStart(2, '0')}.png`);
       if (!fs.existsSync(f)) errors.push(`Aset carousel belum dirender: ${path.basename(f)}`);
     }
+    // Ultra-Minimalist & Anti-Crowding checks (DEC-029 + DEC-031)
+    slides.forEach((s, idx) => {
+      const num = s.slide || idx + 1;
+      const isCta = s.role === 'cta' || s.type === 'cta';
+      if (isCta) {
+        if (s.eyebrow || s.kicker || s.lead || s.subline || s.hours || s.secondaryCta) {
+          warnings.push(`Slide CTA ${String(num).padStart(2, '0')} memuat info berlebihan (eyebrow/lead/hours/secondaryCta) — melanggar DEC-031 (hanya Logo, Headline singkat, WA 0878-9407-2115, www.digimong.id).`);
+        }
+        return;
+      }
+      if (num === 1 && s.kicker && s.subline) {
+        warnings.push('Slide 01 menumpuk Kicker + Headline + Subline (3 blok teks) — melanggar DEC-029/031.');
+      }
+      if (num > 1 && s.kicker) {
+        warnings.push(`Slide ${String(num).padStart(2, '0')} memakai kicker atas — hapus kicker agar visual ultra-lega (DEC-031).`);
+      }
+      const words = `${s.kicker || ''} ${s.headline || ''} ${s.subline || ''}`.trim().split(/\s+/).filter(Boolean).length;
+      if (words > 12) {
+        warnings.push(`Slide ${String(num).padStart(2, '0')} terlalu ramai (${words} kata) — standar Ultra-Minimalist DEC-031 ideal ≤12 kata di visual (pindah sisanya ke Caption).`);
+      }
+    });
   }
 
   if (fs.existsSync(reelPath)) {

@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>digimong.id — Ultra-Minimalist Brand Frame (L1) & Dual CTA Template (v4.1)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<!--
+  ============================================================================
+  ULTRA-MINIMALIST MASTER TEMPLATE — digimong.id Brand Frame & CTA (DEC-031)
+  ============================================================================
+  PRINSIP KERAS:
+    * ZERO eyebrow filler, ZERO paragraf sub-teks, ZERO jam operasional,
+      ZERO tombol/link kedua di visual (semua info tambahan pindah ke CAPTION!).
+    * Slide CTA Khusus (A1 / A2) HANYA 4 elemen bersih (≥55% negative space):
+      1) Logo resmi digimong.id (kiri atas)
+      2) 1 Headline ajakan singkat (4–6 kata)
+      3) 1 Kontak WhatsApp 0878-9407-2115
+      4) www.digimong.id di kaki bawah
+    * ATURAN ANTI-KAKU (DEC-030): Adaptasi bebas jika komposisi foto AI unik.
+  ============================================================================
+-->
+<style>
+  :root {
+    --selat: #0d2b30;
+    --selat-deep: #07191d;
+    --selat-lift: #1a474f;
+    --kertas: #f5f6f3;
+    --kunyit: #f4b400;
+    --tinta: #10191b;
+    --foam: #eaf3f1;
+    --font-display: 'Bricolage Grotesque', system-ui, sans-serif;
+    --font-body: 'Plus Jakarta Sans', system-ui, sans-serif;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: #10191b;
+    color: #f5f6f3;
+    font-family: var(--font-body);
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    align-items: center;
+  }
+  .header-note {
+    max-width: 1120px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    border-bottom: 1px solid rgba(245,246,243,0.16);
+    padding-bottom: 16px;
+  }
+  .header-note h1 { font-family: var(--font-display); font-size: 22px; letter-spacing: -0.03em; }
+  .header-note span { font-size: 13px; color: rgba(234,243,241,0.65); }
+
+  .board {
+    max-width: 1120px;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+  }
+  .card-wrap { display: flex; flex-direction: column; gap: 10px; }
+  .card-label { font-size: 13px; font-weight: 700; color: var(--kunyit); letter-spacing: 0.04em; }
+
+  .frame-45 {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    border-radius: 14px;
+    overflow: hidden;
+    padding: 24px 28px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 20px 44px rgba(0,0,0,0.4);
+  }
+  .frame-dark {
+    background: radial-gradient(circle at 84% 12%, var(--selat-lift) 0%, var(--selat) 52%, var(--selat-deep) 100%);
+    color: var(--kertas);
+  }
+  .frame-light {
+    background: linear-gradient(155deg, #f8f9f6 0%, #eff1ec 100%);
+    color: var(--selat);
+  }
+
+  .wordmark {
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: 17px;
+    letter-spacing: -0.055em;
+    line-height: 1;
+  }
+  .wordmark .dot { color: var(--kunyit); }
+
+  .top-bar { display: flex; justify-content: space-between; align-items: center; }
+  .tag { font-size: 10px; font-weight: 700; letter-spacing: 0.12em; opacity: 0.5; }
+
+  .mid { margin: auto 0; }
+  .h2 { font-family: var(--font-display); font-weight: 800; font-size: 28px; line-height: 1.06; letter-spacing: -0.035em; }
+
+  .pill-wa {
+    margin-top: 26px;
+    background: var(--kunyit);
+    color: var(--tinta);
+    border-radius: 999px;
+    padding: 13px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: 16px;
+  }
+  .foot {
+    padding-top: 12px;
+    border-top: 1px solid rgba(245,246,243,0.14);
+    font-size: 10.5px;
+    font-weight: 600;
+    opacity: 0.8;
+  }
+
+  .selat-box {
+    background: var(--selat);
+    color: var(--kertas);
+    border-radius: 14px;
+    padding: 18px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .selat-box .num { font-family: var(--font-display); font-weight: 800; font-size: 20px; color: var(--kunyit); }
+  .selat-box .div { height: 1px; background: rgba(234,243,241,0.16); }
+  .selat-box .web { font-size: 10.5px; font-weight: 600; opacity: 0.88; }
+
+  .dock-bar {
+    margin-top: auto;
+    background: var(--selat);
+    color: var(--foam);
+    border-radius: 999px;
+    padding: 5px 14px 5px 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .dock-chip {
+    background: var(--kunyit);
+    color: var(--tinta);
+    border-radius: 999px;
+    padding: 5px 12px;
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: 11px;
+  }
+</style>
+</head>
+<body>
+  <div class="header-note">
+    <h1>digimong.id — Ultra-Minimalist Brand Frame (L1) &amp; CTA (DEC-031)</h1>
+    <span>Zero Filler · Zero Over-Explaining · 1080×1350 (4:5)</span>
+  </div>
+
+  <div class="board">
+    <div class="card-wrap">
+      <div class="card-label">MODE A1 · Dark Selat (Ultra-Clean)</div>
+      <div class="frame-45 frame-dark">
+        <div class="top-bar"><div class="wordmark">digimong<span class="dot">.</span>id</div></div>
+        <div class="mid">
+          <div class="h2">Mau alur chat bisnis lebih rapi?</div>
+          <div class="pill-wa"><span>0878-9407-2115</span><span>&rarr;</span></div>
+        </div>
+        <div class="foot">www.digimong.id</div>
+      </div>
+    </div>
+
+    <div class="card-wrap">
+      <div class="card-label">MODE A2 · Light Kertas (Ultra-Clean)</div>
+      <div class="frame-45 frame-light">
+        <div class="top-bar"><div class="wordmark">digimong<span class="dot">.</span>id</div></div>
+        <div class="mid">
+          <div class="h2">Mau alur chat bisnis lebih rapi?</div>
+        </div>
+        <div class="selat-box">
+          <div class="num">0878-9407-2115</div>
+          <div class="div"></div>
+          <div class="web">www.digimong.id</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card-wrap">
+      <div class="card-label">MODE B · Integrated Pill Bar</div>
+      <div class="frame-45 frame-light">
+        <div class="top-bar">
+          <div class="wordmark">digimong<span class="dot">.</span>id</div>
+          <div class="tag">02</div>
+        </div>
+        <div class="mid" style="text-align:center; opacity:0.5; font-size:12px;">
+          [ 1 Headline + 1 Visual Metaphor ]<br/>
+          Zero Kicker · Zero Paragraf
+        </div>
+        <div class="dock-bar">
+          <div class="dock-chip">0878-9407-2115</div>
+          <span style="font-size:10px; font-weight:700;">www.digimong.id</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

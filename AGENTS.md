@@ -10,10 +10,10 @@ File ini menjadi instruksi utama bagi **semua AI agent & provider** di T3 Code (
 Sebelum melakukan riset, merencanakan konten, menulis copy, membuat visual/Reels, atau menjadwalkan posting, **baca berurutan**:
 1. `memory/STATE.md` — kondisi proyek terkini, antrean aktif, integrasi yang tersambung, dan catatan terakhir founder.
 2. `memory/DECISIONS.md` — keputusan permanen & preferensi founder yang tidak boleh dilanggar.
-3. `brand/brand-bible.md`, `brand/proof-bank.md`, `brand/content-pillars.md`, `brand/script-playbook.md`, & `brand/reels-motion-bible.md` — identitas brand, fakta bisnis & harga live terverifikasi (zero menghayal), formula script HOOK–ISI–CTA, matriks jenis konten, standar motion Reels, dan guardrails keras.
+3. `brand/brand-bible.md`, `brand/proof-bank.md`, `brand/content-pillars.md`, `brand/script-playbook.md`, `brand/feed-design-bible.md`, & `brand/reels-motion-bible.md` — identitas brand, fakta bisnis & harga live terverifikasi (zero menghayal), formula script HOOK–ISI–CTA, standar Feed Editorial Minimalist v4, standar motion Reels, dan guardrails keras.
 4. `memory/CONTENT-MEMORY.md` & `calendar/queue.json` — topik yang pernah dibuat/direncanakan agar tidak duplikat.
 5. Jika berjalan sebagai **cron / scheduled task otomatis**, baca juga `memory/CRON-PROTOCOL.md`.
-6. **External Agent Skills (terpasang di `.agents/skills/` & `.claude/skills/`):** Manfaatkan skill terkurasi sesuai peran (`remotion-best-practices`, `remotion-saas`, `remotion-captions`, `remotion-multimedia`, `remotion-render`, `social`, `copywriting`, `copy-editing`, `content-strategy`, `marketing-psychology`, `competitor-profiling`, `video`).
+6. **Agent Skills (terpasang di `.agents/skills/` & `.claude/skills/`):** Manfaatkan skill terkurasi sesuai peran — **khusus produksi visual wajib baca `digimong-visual-direction`** — bersama `remotion-best-practices`, `remotion-saas`, `remotion-captions`, `remotion-multimedia`, `remotion-render`, `social`, `copywriting`, `copy-editing`, `content-strategy`, `marketing-psychology`, `competitor-profiling`, `video`.
 
 Untuk ringkasan cepat via CLI, jalankan:
 ```bash
@@ -26,15 +26,20 @@ npm run memory:boot
 
 | Peran | File SOP | Rekomendasi Provider / Model | Output Utama |
 | :--- | :--- | :--- | :--- |
-| **Social Media Lead (Orchestrator)** | `AGENTS.md` | Antigravity (Gemini 4) / Claude Opus 5.5 | Terima brief founder, delegasi tugas, preview & minta approval, update global memory |
+| **Social Media Lead (Orchestrator)** | `AGENTS.md` | Antigravity (Gemini 4) / Claude Opus 5.5 | Terima brief founder, **tahan di Review Gate #1**, delegasi tugas, preview & minta approval, update global memory |
 | **Trend & Audience Researcher** | `agents/researcher.md` | Antigravity (Gemini 4) + Web Search | Laporan riset tren, angle konten, kompetitor, keyword IG SEO & hashtag di `research/` |
-| **Strategist & Copywriter** | `agents/copywriter.md` | Claude Sonnet 5.5 / Opus 5.5 | `brief.md`, `copy.json` (caption IG & FB terpisah, SEO, 3–5 hashtag), slide copy & script Reels |
-| **Visual & Reels Producer** | `agents/visual-reels-producer.md` | **Kombo:** Renderer HTML→PNG/MP4 (`tools/`) + Antigravity `image-generator` **atau** Codex `$imagegen` (ChatGPT Plus) | Slide Feed/Carousel `1080×1350` PNG & Faceless Motion Reels `1080×1920` MP4 |
-| **QA & Brand Guardian** | `agents/qa-guardian.md` | Claude Haiku 5.5 / OpenCode *(hemat token)* | Validasi checklist guardrails brand, typo, rasio, safe-zone Reels → `qa-report.md` |
+| **Strategist & Copywriter** | `agents/copywriter.md` | Claude Sonnet 5.5 / Opus 5.5 | `brief.md`, hitungan slide ideal, konsep Pinterest Visual Metaphor, pilihan Mode CTA (`A1`/`A2`/`B`), `copy.json` IG & FB terpisah, slide copy & script Reels |
+| **Visual & Reels Producer** | `agents/visual-reels-producer.md` | **Adaptive Hybrid:** Codex native `image_gen.imagegen` (art/foto metafora) + `tools/brand-frame.mjs` (logo resmi `L1` & CTA presisi) + Remotion Reels | Slide Feed/Carousel `1080×1350` PNG & Faceless Motion Reels `1080×1920` MP4 |
+| **QA & Brand Guardian** | `agents/qa-guardian.md` | Claude Haiku 5.5 / OpenCode *(hemat token)* | Validasi checklist guardrails brand, anti-crowding, logo resmi `digimong.id`, CTA WA `0878-9407-2115`, typo, rasio, safe-zone Reels → `qa-report.md` |
 | **Publisher & Analyst** | `agents/publisher.md` | **Metricool MCP** (`https://ai.metricool.com/mcp`) *(utama)* / Meta Graph API adapter | Jadwalkan ke IG `@digimong.id` & FB Page, simpan log & tarik insights mingguan |
 
-### Aturan Pilihan Image Generation & Static Visual Production (`DEC-017` + `DEC-018` + `DEC-026`)
-1. **SEMUA Gambar Statis — Feed Single 4:5, Slide Carousel 4:5, DAN Slide Story / Story Highlight 9:16 (WAJIB TANPA coding HTML/CSS!):** Delegasikan via `delegate_task` ke provider **`codex`** dengan instruksi eksplisit menggunakan tool native **`image_gen.imagegen`** (terhubung ke akun ChatGPT Plus) dalam gaya permanen **Editorial Photo-Conceptual v3** (`brand/feed-design-bible.md`, referensi di `brand/feed-v3-references/`, 4 preset warna teks `DEC-023`, Hook-Driven Visual Metaphor `DEC-024`, palet `Selat #0d2b30`, `Kertas #f5f6f3`, `Kunyit #f4b400`, signature pure typography `digimong.id` tanpa ikon `d.`). **DILARANG** membuat slide Feed/Carousel/Story secara manual lewat HTML/CSS/Playwright coding! **Wajib QA inspeksi visual** tiap hasil PNG untuk memastikan ejaan Bahasa Indonesia 100% tanpa typo.
+### Aturan Pilihan Image Generation & Static Visual Production (`DEC-017`, `DEC-018`, `DEC-026`, `DEC-029`–`DEC-032`)
+1. **Feed Single 4:5, Slide Carousel 4:5, & Story Highlight 9:16 (Ultra-Minimalist v4 — 2 Mode Produksi + Font Harmony Lock):**
+   - **FONT HARMONY LOCK (`DEC-032` — WAJIB):** Seluruh slide (`01` hingga CTA), Story, & Reels **WAJIB selaras 1 sistem font**: **Display/Headline & Logo = `Bricolage Grotesque` (Bold/ExtraBold 800, proporsi geometris hangat, tracking rapat)** dan **Secondary/URL = `Plus Jakarta Sans`**. Dilarang mencampur font kurus-tinggi (*ultra-condensed*) dengan slide CTA ber-font `Bricolage Grotesque`!
+   - **Mode 1 — `Full AI ImageGen` (100% Codex Native `image_gen.imagegen`):** Delegasikan ke provider **`codex`** untuk merender keseluruhan slide (Visual Metaphor, Headline `Bricolage Grotesque`, Logo resmi `L1`, hingga Slide CTA Ultra-Clean `A1`/`A2` atau `B`) secara utuh dan organik — **WAJIB menyertakan acuan visual** (`brand/logo-pack/logo-brand-on-dark.png` / `logo-brand-on-light.png` & `brand/templates/cta-A1-dark-reference.png` / `cta-A2-light-reference.png`).
+   - **Mode 2 — `Adaptive Hybrid` (`image_gen` + `tools/brand-frame.mjs`):** Codex `image_gen.imagegen` membuat foto metafora + headline `Bricolage Grotesque` bersih tanpa logo/WA kecil; `tools/brand-frame.mjs` memasang **Logo resmi `digimong.id` (`L1`)**, nomor slide, **Mode B Pill**, atau merender **Mode A Dedicated CTA (`A1`/`A2`)** setajam vektor.
+   - **Standar Ultra-Minimalist (`DEC-031`) & Anti-Kaku (`DEC-030`):** ZERO filler/over-explaining (≤12 kata/slide konten, ≥35% whitespace; Slide CTA HANYA 4 elemen: Logo, 1 Headline 4–6 kata, WA `0878-9407-2115`, `www.digimong.id`), 1 objek metafora cerdas bergaya Pinterest, 0% AI slop, dan **jangan pernah memaksakan posisi overlay template HTML** bila komposisi foto AI menuntut penyesuaian khusus!
+   - **Wajib QA inspeksi visual** tiap PNG final (cek font harmony antar slide, ejaan, logo, & nomor WA) sebelum diserahkan ke founder.
 2. **Reels Motion Graphics (9:16 `1080×1920` MP4):** Gunakan Remotion (`reels-studio/`, `npm run render:reel`) dengan aset/karakter 3D cutout (dari **Codex `image_gen.imagegen`** atau subagent **`image-generator`** Antigravity → `tools/cutout-sticker.mjs`) + B-roll footage (`tools/fetch-media.mjs`).
 
 ---
@@ -42,12 +47,12 @@ npm run memory:boot
 ## 3. Siklus Hidup Konten (`content/YYYY-MM-DD-<slug>/`)
 
 Setiap konten disimpan di satu folder mandiri berisi:
-- `brief.md` — hasil riset, angle, pilar konten, tujuan funnel
+- `brief.md` — hasil riset, angle, pilar konten, tujuan funnel, **hitungan jumlah slide sehat, konsep Visual Metaphor, preset warna, & pilihan Mode CTA (`A1`/`A2`/`B`)**
 - `copy.json` — caption Instagram, caption Facebook Page, keyword SEO, 3–5 hashtag, alt-text, target jadwal
-- `carousel.json` *(jika Feed/Carousel)* dan/atau `reel.json` *(jika Reels)* — spesifikasi deklaratif untuk renderer
+- `carousel.json` *(jika Feed/Carousel)* dan/atau `reel.json` *(jika Reels)* — spesifikasi deklaratif per slide/scene
 - `assets/` — hasil render final (`slide-01.png`, ..., `reel.mp4`, `cover.png`)
 - `qa-report.md` — hasil cek QA Guardian
-- `status.json` — status: `idea` → `draft` → `in_review` → `approved` → `scheduled` → `published`
+- `status.json` — status: `idea` → `brief_review` → `draft` → `in_review` → `approved` → `scheduled` → `published`
 
 ---
 
@@ -65,7 +70,8 @@ Agar **Global Memory** selalu sinkron lintas device dan terbaca oleh cron otomat
 
 ---
 
-## 5. Safety Gate (Tidak Boleh Dilanggar)
-- **DILARANG** mempublikasikan atau menjadwalkan konten berstatus `draft` atau `in_review` ke Instagram/Facebook tanpa status **`approved`** eksplisit dari founder.
-- **DILARANG** melanggar guardrails di `brand/brand-bible.md` (terutama: no founder photo, pemisahan narasi AI vs jasa web, zero produk lama, zero klaim kosong).
-- **DILARANG** menyimpan token/API key/secret di dalam file git. Gunakan environment variable / `.env` (ter-ignore di `.gitignore`) atau T3 `request_secret` / MCP OAuth.
+## 5. Safety Gates (TIDAK BOLEH DILANGGAR!)
+1. **GATE #1 — Mandatory Pre-Production Review (`DEC-028` · DEFAULT WAJIB):** **DILARANG** langsung men-generate gambar (`image_gen`) atau merender video (`render:reel`) sebelum `brief.md`, rincian slide, konsep Visual Metaphor, pilihan Mode CTA, dan `copy.json` **direview dan disetujui founder terlebih dahulu**. Pengecualian hanya berlaku jika founder secara eksplisit memerintahkan *"langsung sampai selesai semua"*.
+2. **GATE #2 — Publish Approval (`DEC-009`):** **DILARANG** mempublikasikan atau menjadwalkan konten berstatus `brief_review`, `draft`, atau `in_review` ke Instagram/Facebook tanpa status **`approved`** eksplisit dari founder.
+3. **Brand Guardrails:** **DILARANG** melanggar guardrails di `brand/brand-bible.md` (terutama: no founder photo, no nama pribadi/kota `DEC-019`, pemisahan narasi AI vs jasa web, zero produk lama, zero klaim kosong/lebay `DEC-015`).
+4. **Keamanan Rahasia:** **DILARANG** menyimpan token/API key/secret di dalam file git. Gunakan environment variable / `.env` (ter-ignore di `.gitignore`) atau T3 `request_secret` / MCP OAuth.

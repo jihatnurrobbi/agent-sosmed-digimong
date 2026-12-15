@@ -1,0 +1,64 @@
+{
+  "slug": "2026-12-15-admin-sibuk-chat-closing-tipis",
+  "aspectRatio": "4:5",
+  "styleSystem": "Editorial Minimalist v4.1 (5-Slide Complete PAS TOFU · DEC-029 to DEC-032)",
+  "productionMode": "full-imagegen",
+  "fontSystem": {
+    "display": "Bricolage Grotesque ExtraBold (800)",
+    "secondary": "Plus Jakarta Sans"
+  },
+  "logoLayout": "L1 (top-left official wordmark digimong.id with Kunyit dot, no redundant URL on content slides)",
+  "ctaMode": "dedicated-A1",
+  "slideCount": 5,
+  "slides": [
+    {
+      "slide": 1,
+      "role": "hook",
+      "filename": "assets/slide-01.png",
+      "theme": "Selat Dark Moody (#0d2b30)",
+      "textPreset": "Preset 2A Pure White Headline",
+      "headline": "Chat ramai.\nClosing tipis.",
+      "visualMetaphor": "Satu timbangan neraca logam kuningan minimalis di atas meja batu gelap Selat (#0d2b30): piringan kiri berat turun penuh tumpukan amplop pesan kosong, piringan kanan terangkat tinggi hanya satu koin emas Kunyit. (SUDAH JADI — PERTAHANKAN)"
+    },
+    {
+      "slide": 2,
+      "role": "agitate",
+      "filename": "assets/slide-02.png",
+      "theme": "Kertas Bright Studio (#f5f6f3)",
+      "textPreset": "Preset 4 All-Selat Headline (#0d2b30)",
+      "headline": "Admin ulang harga\npuluhan kali.",
+      "subline": "Mayoritas cuma cek ombak.",
+      "visualMetaphor": "Satu stempel kuningan dan kayu minimalis di atas meja batu terang Kertas (#f5f6f3) bersanding dengan barisan kartu kertas putih kosong identik yang berjajar rapi ke belakang, diterangi bayangan jendela diagonal lembut. Zero teks di kartu, ruang atas ≥38% terang polos untuk Logo L1 dan Headline."
+    },
+    {
+      "slide": 3,
+      "role": "solution",
+      "filename": "assets/slide-03.png",
+      "theme": "Selat Dark Moody (#0d2b30)",
+      "textPreset": "Preset 1 Two-Tone Editorial (Kunyit #f4b400 + Putih #f5f6f3)",
+      "headline": "Saring dulu\nsebelum chat.",
+      "subline": "Taruh detail & harga di website.",
+      "visualMetaphor": "Satu saringan teh kuningan presisi di atas cangkir kaca bening pada meja batu gelap Selat (#0d2b30) dengan cahaya hangat miring dari kanan atas: ampas daun gelap tertahan rapi di atas saringan, cairan teh amber bening bercahaya keemasan di dalam gelas. Ruang atas ≥38% gelap tenang untuk Logo L1 dan Headline."
+    },
+    {
+      "slide": 4,
+      "role": "payoff",
+      "filename": "assets/slide-04.png",
+      "theme": "Kertas Bright Studio (#f5f6f3)",
+      "textPreset": "Preset 1 Two-Tone Editorial (Selat #0d2b30 + Kunyit #d89600)",
+      "headline": "Yang chat WA\nsudah paham.",
+      "subline": "Obrolan fokus ke transaksi.",
+      "visualMetaphor": "Penutup metafora yang tenang: satu cangkir kaca berisi teh emas bening jernih (tanpa ampas dan tanpa saringan lagi) bersanding rapi dengan satu koin emas Kunyit di atas meja batu terang Kertas (#f5f6f3) bermandikan cahaya matahari pagi diagonal lembut. Ruang atas ≥38% terang lega."
+    },
+    {
+      "slide": 5,
+      "role": "cta",
+      "filename": "assets/slide-05.png",
+      "ctaStyle": "A1",
+      "theme": "Selat Dark Studio (#0d2b30)",
+      "headline": "Mau alur chat bisnis lebih rapi?",
+      "whatsapp": "0878-9407-2115",
+      "web": "www.digimong.id"
+    }
+  ]
+}

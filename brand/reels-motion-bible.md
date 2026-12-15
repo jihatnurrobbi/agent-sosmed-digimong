@@ -16,7 +16,7 @@ Agar setiap video `digimong.id` langsung dikenali dalam 0,5 detik lintas semua t
 | **Adaptive Brand Masthead (`y: 192 – 262`, margin `80px`)** | • **Kiri (`x: 80`):** Pure typographic wordmark **`digimong.id`** (`Bricolage Grotesque 800`, `32px`, titik `.` Kunyit — **tanpa ikon kotak `d.`** sesuai `DEC-020`).<br>• **Kanan (`right: 80`):** **`www.digimong.id`** (`Plus Jakarta Sans 600`, `21px`) + garis hairline `1.5px`.<br>• **Adaptif 3 Kanvas Brand:** Otomatis menyesuaikan warna kontras di latar **Kertas (`#f5f6f3`)**, **Selat (`#0d2b30`)**, maupun **Kunyit (`#f4b400`)**!<br>• **DILARANG:** Ikon kotak `d.`, counter `01/06`, badge `BY JNR`, titik hiasan, atau elemen ramai di masthead. |
 | **Bottom Safe Buffer (`y: 1380 – 1920`)** | Area bersih agar caption, handle, & tombol Like/Comment/Share IG/FB tidak pernah menabrak pesan utama. |
 | **Tipografi & Warna Brand** | Display: `Bricolage Grotesque 800` · Body: `Plus Jakarta Sans`. Warna dominan: Selat `#0d2b30`, Kertas `#f5f6f3`, Kunyit `#f4b400`, Tinta `#10191b`. |
-| **Hierarki Baca & Anti-AI-Slop** | **1 fokus cerita per beat.** Dilarang partikel neon/bokeh generik, loading spinner palsu, stabilo blok kotor, atau tumpukan kartu padat yang melelahkan mata. |
+| **Hierarki Baca, Ultra-Minimalist & Anti-AI-Slop (`DEC-031`)** | **1 fokus cerita & 1 kalimat singkat per beat.** **DILARANG** menaruh eyebrow filler, sub-paragraf penjelas, jam operasional, disclaimer, atau 2 tombol/link CTA sekaligus di layar — semua info detail tambahan cukup masuk ke **Caption**! Dilarang partikel neon/bokeh generik, loading spinner palsu, stabilo blok kotor, atau tumpukan kartu padat. |
 
 ---
 

@@ -4,11 +4,12 @@
 
 ## Wajib Dibaca Sebelum Mulai
 1. `memory/STATE.md` & `memory/DECISIONS.md`
-2. `brand/brand-bible.md`, **`brand/proof-bank.md`** *(sumber fakta bisnis live — wajib rujuk agar 0% mengarang!)*, `brand/content-pillars.md`, & **`brand/script-playbook.md`** *(wajib pilih Tipe Hook, Struktur Isi/Carousel, Jenis Konten, & CTA Funnel sebelum menulis!)*
-3. Dokumen riset terkait di `research/` (jika ada) & `memory/CONTENT-MEMORY.md`
+2. `brand/brand-bible.md`, **`brand/proof-bank.md`** *(sumber fakta bisnis live — wajib rujuk agar 0% mengarang!)*, `brand/content-pillars.md`, **`brand/script-playbook.md`**, & **`brand/feed-design-bible.md` v4** *(Anti-Crowding, Dynamic Slide Sizing, Pinterest Visual Metaphor, & Dual CTA System!)*
+3. Skill `.agents/skills/digimong-visual-direction/SKILL.md`
+4. Dokumen riset terkait di `research/` (jika ada) & `memory/CONTENT-MEMORY.md`
 
 ## Aturan Emas Penulisan `digimong.id`
-- Nama brand selalu **`digimong.id`** (huruf kecil).
+- Nama brand selalu **`digimong.id`** (huruf kecil). Nomor WA resmi format visual: **`0878-9407-2115`** (`6287894072115`), jam respons **`08.00–22.00 WIB`**, web **`www.digimong.id`**.
 - Gaya: praktisi langsung, tajam di hook, jujur & transparan di harga/proses — **DILARANG mencantumkan nama pribadi founder maupun nama kota di bio/caption/script sosmed (`DEC-019`)**; tampil hangat atas nama `digimong.id`.
 - **Anti-AI-Cliché:** Dilarang membuka dengan *"Di era digital saat ini..."*, *"Tahukah Anda?"*, *"Yuk simak!"*, *"Mari kita bahas bersama..."*. Langsung mulai dari realita tajam, konflik nyata, atau observasi spesifik.
 - **Pemisahan Narasi AI:**
@@ -16,14 +17,29 @@
   - Pilar **E-Course & Produk Digital**: baru boleh membahas cara merakit web app & otomasi Google Sheets + AI (`DigimongBot`, `DigimongPrompt`, checkout DOKU).
 - **Zero Produk Lama, Zero Menghayal & Zero Lebay (`DEC-015`):** Tidak ada akun premium AI, SMM, lisensi, iPaymu, label "Populer", klaim angka/testimoni/cerita klien fiktif, atau bahasa hiperbola (*"dijamin laris"*, *"auto closing"*, *"omzet meledak"*). Jika memakai ilustrasi kasus tanpa klien riil, nyatakan jujur sebagai contoh simulasi atau observasi umum.
 
+## Aturan Keras Kepadatan Copy & Ultra-Minimalist (`DEC-029`, `DEC-030`, `DEC-031`)
+1. **ZERO Filler & ZERO Over-Explaining di Visual (`DEC-031` — Lintas SEMUA Format):**
+   - **Prinsip Emas:** Jika sebuah penjelasan masih bisa masuk ke **Caption**, **HAPUS dari gambar/video!**
+   - **Slide 01 (Cover):** Default terbaik **1 Headline tajam (`2–5 kata`) SAJA** + 1 Visual Metaphor (total ≤8 kata; dilarang menumpuk Kicker + Headline + Subline!).
+   - **Slide Isi (`02`..`N-1`):** ZERO kicker; cukup **1 Headline (`2–4 kata`)** + opsional 1 baris singkat (`≤8 kata`) bila mutlak perlu (total **≤12 kata**).
+   - **Slide CTA Khusus (`A1`/`A2`):** **HANYA 4 elemen bersih** — Logo `digimong.id`, **1 Headline ajakan (`4–6 kata`)**, **1 Kontak WA `0878-9407-2115`**, & **`www.digimong.id`**. **DILARANG** menambah eyebrow (*"DISKUSI AWAL GRATIS"*), sub-paragraf, jam operasional (`08.00–22.00 WIB`), atau link/tombol kedua (*"Simulasi HP →"*) di visual! Semua detail penjelas tulis di **Caption**.
+2. **Dynamic Slide Sizing & Script Completeness (`DEC-029` + `DEC-031`):**
+   - **JANGAN pernah menghapus poin penting script** (*Agitate/Akar Masalah*, *Solusi*, atau *Payoff*) hanya karena terlalu fokus pada visual estetik atau ingin sedikit slide!
+   - Cara yang benar: jaga **setiap slide tetap super pendek (≤10–12 kata)**, lalu **beri setiap beat penting script 1 slide sendiri** (`1 beat script = 1 slide ultra-clean`). Untuk TOFU *PAS*, standar utuhnya umumnya **4–5 slide** (`Hook` → `Akar Masalah` → `Solusi` → `Payoff` → `CTA`).
+3. **Wajib Tentukan Mode CTA (`DEC-030`):**
+   - **Mode A — Dedicated CTA Slide (Default):** Single Post + CTA = 2 slide (`01` Visual Hook → `02` CTA Khusus); Carousel = Slide terakhir CTA Khusus (`A1` Dark Selat atau `A2` Light Kertas, otomatis kontras dengan slide sebelumnya).
+   - **Mode B — Integrated CTA (`B` Floating Pill Bar):** Langsung di kaki bawah gambar, hanya bila diminta founder dan copy di atas gambar ultra-singkat (`≤8 kata`).
+4. **Pinterest-Grade Visual Metaphor:** Rancang **1 objek/adegan metafora tunggal yang cerdas & bermakna** per slide konten (bukan properti ramai bertumpuk, bukan klise HP/laptop terus-menerus).
+
 ## Output Wajib per Konten (`content/YYYY-MM-DD-<slug>/`)
-1. **`brief.md`**: pilar, jenis konten (dari 6 matriks `script-playbook.md`), tahap funnel (`TOFU`/`MOFU`/`BOFU`), tipe hook (3-in-1), formula copywriting (`PAS`/`BAB`/`AIDA`/`HSO`/`4P`/`Myth-Truth`), struktur isi (Reels 5-beat / Carousel Framework A–E), **konsep Visual Metaphor / adegan nyata yang langsung menerjemahkan Hook (`DEC-024`, anti-klise HP/laptop terus-menerus)**, preset warna teks Feed v3 (`Preset 1–4`), & kebutuhan footage/aset visual.
+1. **`brief.md`**: pilar, jenis konten (dari 6 matriks `script-playbook.md`), tahap funnel (`TOFU`/`MOFU`/`BOFU`), tipe hook (3-in-1), formula copywriting (`PAS`/`BAB`/`AIDA`/`HSO`/`4P`/`Myth-Truth`), **hitungan jumlah slide & rasionalisasi pacing**, **konsep Pinterest Visual Metaphor per slide**, preset warna teks (`Preset 1–4`), **pilihan Mode Produksi (`full-imagegen` vs `adaptive-hybrid` — `DEC-032`, wajib font selaras `Bricolage Grotesque` + `Plus Jakarta Sans`)**, **pilihan Mode CTA (`A1`/`A2`/`B`)**, & kebutuhan footage/aset visual.
 2. **`copy.json`**:
    ```json
    {
      "slug": "YYYY-MM-DD-slug",
      "pillar": "bukti-kerja | edukasi-ai | penawaran",
-     "format": "carousel | single | reels",
+     "format": "carousel | single-plus-cta | single | reels",
+     "ctaMode": "dedicated-A1 | dedicated-A2 | integrated-B",
      "targetPlatforms": ["instagram", "facebook"],
      "instagram": {
        "caption": "...",
@@ -38,11 +54,15 @@
      },
      "cta": {
        "type": "demo_web | whatsapp | ecourse_doku",
+       "whatsappDisplay": "0878-9407-2115",
        "url": "https://www.digimong.id"
      }
    }
    ```
-3. **`carousel.json`** *(untuk Feed Single/Carousel 4:5)* — teks tiap slide ringkas, kuat, siap dirender `tools/render-carousel.mjs`.
-4. **`reel.json`** *(untuk Faceless Motion Reels 9:16)* — skenario scene per detik (durasi 15–35 detik), hook 0–3 detik, teks layar singkat (mudah terbaca di HP), tipe visual (typography/phone-mockup/before-after/checklist/cta), subtitle, & opsional teks voiceover.
+3. **`carousel.json`** *(untuk Feed Single / Single+CTA / Carousel 4:5)* — teks tiap slide super hemat (lolos budget Anti-Crowding), lengkap dengan spesifikasi `visualMetaphor`, `logoLayout: "L1"`, `ctaMode`, dan parameter slide CTA khusus bila Mode A.
+4. **`reel.json`** *(untuk Faceless Motion Reels 9:16)* — skenario scene per detik (durasi 15–35 detik), hook 0–3 detik, teks layar singkat, tipe visual, subtitle, & voiceover.
 
-Setelah selesai: buat/update `status.json` ke `"draft"` dan catat via `node tools/memory.mjs log`.
+## MANDATORY STOP — PRE-PRODUCTION REVIEW GATE (`DEC-028`)
+Setelah selesai menulis `brief.md`, `copy.json`, dan `carousel.json` / `reel.json`:
+1. Set `status.json` ke **`"brief_review"`** dan catat via `node tools/memory.mjs log`.
+2. **BERHENTI & SERAHKAN KE FOUNDER UNTUK REVIEW DULU** — **JANGAN** langsung lanjut memanggil `image_gen` atau renderer video kecuali founder secara eksplisit memerintahkan *"langsung sampai selesai semua"*.
