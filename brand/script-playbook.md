@@ -110,18 +110,22 @@ Semua ide konten dipetakan ke 6 jenis konten berikut agar feed hidup, tidak jual
 
 ---
 
-## 5. Filter Anti-Menghayal, Anti-Lebay & Anti-AI-Slop (WAJIB Cek Sebelum Draft Diserahkan — `DEC-015`)
+## 5. Filter Creative Human-Grade, Anti-AI-Generic & Anti-Menghayal (`DEC-015`, `DEC-033`, `DEC-034`)
 
 1. **ZERO Menghayal / ZERO Mengarang Klien atau Angka (`HARD TRUTH`):**
    - **Dilarang keras** mengarang cerita klien palsu (*"Kemarin klien saya closing ratusan juta..."*, *"Setelah 2 minggu omzet naik 300%..."*, *"Sudah dipercaya 100+ perusahaan"*).
-   - Semua contoh, angka, fitur, paket, atau pengalaman **harus 100% sesuai fakta bisnis nyata `digimong.id`** (dari `brand/brand-bible.md` & data/brief resmi founder).
+   - Semua contoh, angka, fitur, paket, atau pengalaman **harus 100% sesuai fakta bisnis nyata `digimong.id`** (dari `brand/brand-bible.md` & `brand/proof-bank.md`).
    - Jika memakai ilustrasi situasi atau contoh bedah tampilan tanpa data klien riil, **sebutkan secara jujur sebagai contoh simulasi / observasi umum** — bukan pura-pura studi kasus klien.
 2. **ZERO Bahasa Lebay / Hiperbola / Overclaim:**
-   - **Dilarang** janji berlebihan yang tidak bisa dijamin: *"dijamin laris"*, *"auto closing"*, *"omzet meledak"*, *"banjir orderan"*, *"cuan melimpah"*, *"revolusioner"*, *"rahasia bikin kaya"*.
-   - Bicaralah membumi, tenang, dan jujur seperti praktisi sungguhan: fokus pada hal nyata yang memang dikerjakan (alur halaman jelas di HP, waktu muat ringan, harga tetap disepakati di awal, preview link sebelum pelunasan, tombol WhatsApp mudah ditemukan).
-3. **Dilarang pembuka klise AI:** *"Di era digital saat ini..."*, *"Tahukah Anda?"*, *"Yuk simak!"*, *"Mari kita bahas bersama..."*, *"Pernahkah Anda merasa..."*.
-4. **Kurangi pola klise *"Bukan X, tapi Y"* secara berulang:** Maksimal dipakai **1 kali** jika benar-benar punchy (mis. tagline resmi), selebihnya langsung nyatakan poin dan alasannya secara lugas.
-5. **Dilarang list negasi generik (*"Tanpa ribet, tanpa pusing, tanpa mahal"*) & kata klise (*"game-changer"*, *"unlock potensi"*, *"next level"*).** Ganti dengan fakta operasional spesifik (*"estimasi 3–5 hari kerja"*, *"maks. 2x revisi"*, *"preview lewat link sebelum pelunasan"*).
-6. **Dilarang *engagement bait* kosong** (*"Setuju? Komen di bawah!"*, *"Baca lagi!"*). Akhiri dengan poin tajam atau pertanyaan nyata yang memang relevan untuk dijawab pebisnis.
-7. **Jaga sudut pandang `"saya"` (Jihat) & `"Anda"`** — suara praktisi yang mengerjakan langsung, bukan brosur agency anonim.
-8. **Guardrail Mutlak:** Pilar Jasa Website = **0% bahas AI & 0% jargon tech stack**; Pilar E-Course AI = khusus mengarah ke `/produk` (DOKU); **0% produk lama & 0% klaim angka fiktif**.
+   - **Dilarang** janji berlebihan: *"dijamin laris"*, *"auto closing"*, *"omzet meledak"*, *"banjir orderan"*, *"cuan melimpah"*, *"revolusioner"*, *"rahasia bikin kaya"*.
+3. **Creative Human-Grade Craft (`DEC-034` — *Show, Don't Tell*):**
+   - **Gunakan Analogi Cerdas & Adegan Nyata (Bukan Abstraksi Kaku):** Ganti *"website meningkatkan persepsi nilai bisnis"* → *"Kopi yang sama: di gelas plastik ditawar, di cangkir keramik dibayar tanpa nawar."* Ganti *"admin menjadi kurang efisien"* → *"Admin Anda digaji buat bantu closing, bukan jadi mesin fotokopi daftar harga."*
+   - **Variasi Ritme Kalimat (*Burstiness* Manusiawi):** Jangan buat semua kalimat seragam 15–18 kata seperti robot! Campur pukulan pendek (*"Chat ramai. Closing tipis."*) dengan kalimat pengurai yang mengalir santai seperti obrolan praktisi di meja kopi (*Read-Aloud Test*: bacakan bersuara — kalau terasa kaku kayak brosur/presentasi, tulis ulang!).
+   - **Kosa Kata Lapangan Asli Pebisnis Indonesia:** Pakai bahasa hidup (*"cek ombak"*, *"tanya harga lalu hilang"*, *"pindah tab"*, *"lahan sewa"*, *"bocor di awal"*) — bukan bahasa terjemahan korporat AI.
+4. **Blacklist Keras "Bau AI Generic" (`DEC-034` — Dicek Otomatis di `tools/qa-check.mjs`):**
+   - **Dilarang pembuka klise AI:** *"Di era digital saat ini..."*, *"Dalam dunia bisnis modern..."*, *"Tahukah Anda?"*, *"Pernahkah Anda merasa..."*, *"Bayangkan jika..."*, *"Yuk simak!"*, *"Mari kita kupas tuntas!"*, *"Tidak dapat dipungkiri..."*.
+   - **Dilarang kosa kata terjemahan AI kaku:** *"transformasi digital"*, *"solusi komprehensif"*, *"ekosistem bisnis"*, *"langkah krusial"*, *"sebuah keharusan"*, *"esensial"*, *"menjawab tantangan"*, *"di ujung jari Anda"*, *"game-changer"*, *"unlock potensi"*, *"next level"*.
+   - **Dilarang pola paralel robotik:** *"Bukan sekadar X, melainkan Y"* dipakai berulang (maks. 1x hanya jika tagline resmi), dan **dilarang** list 3 negasi generik (*"Tanpa ribet, tanpa pusing, tanpa mahal"*).
+   - **Dilarang penutup & engagement bait norak:** *"Jadi, tunggu apa lagi?"*, *"Segera hubungi kami sekarang juga!"*, *"Yuk mulai transformasi hari ini!"*, *"Setuju? Komen di bawah!"*, *"Baca lagi!"*. Akhiri tenang, percaya diri, dan setara.
+5. **Jaga sudut pandang `"saya"` & `"Anda"`** — suara praktisi yang mengerjakan langsung (**0% nama pribadi founder & 0% nama kota `DEC-019`**).
+6. **Guardrail Mutlak:** Pilar Jasa Website = **0% bahas AI & 0% jargon tech stack**; Pilar E-Course AI = khusus mengarah ke `/produk` (DOKU); **0% produk lama & 0% klaim angka fiktif**.

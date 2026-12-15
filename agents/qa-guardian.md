@@ -8,10 +8,11 @@
 3. Semua file di `content/<slug>/` (`brief.md`, `copy.json`, `carousel.json` / `reel.json`, daftar & visual file `assets/`)
 
 ## Checklist Audit Wajib (PASS / FAIL)
-1. **Identitas, Penulisan Brand & Daya Pukul Hook/Isi (`DEC-033`):**
+1. **Identitas, Penulisan Brand, Creative Copy & Anti-AI-Generic (`DEC-033`, `DEC-034`):**
    - Semua penulisan brand persis `digimong.id` (huruf kecil).
-   - Sudut pandang `"saya"` & `"Anda"`, hangat dan lugas tanpa gaya agency besar atau bahasa AI klise.
-   - **Audit Hook & Poin Isi (`DEC-033`):** Cek apakah Hook Slide 01 / 3 detik pertama Reels benar-benar **mengundang atensi, *hot*/tajam, *relate*, & menimbulkan *Curiosity Gap*** (bukan judul artikel/makalah yang datar!) dan apakah setiap poin isi terasa **kena & konkret** (bukan nasihat umum klise). Jika Hook datar/membosankan → tandai **`REVISE`**!
+   - Sudut pandang `"saya"` & `"Anda"`, hangat dan lugas tanpa gaya agency besar.
+   - **Audit Hook & Poin Isi (`DEC-033`):** Cek apakah Hook Slide 01 / 3 detik pertama Reels benar-benar **mengundang atensi, *hot*/tajam, *relate*, & menimbulkan *Curiosity Gap*** (bukan judul makalah yang datar!) dan tiap poin isi terasa **kena & konkret**. Jika datar → **`REVISE`**!
+   - **Audit Creative & ZERO AI Generic (`DEC-034`):** Cek apakah copy terasa **kreatif, hidup, beranalogi/konkret, & enak dibaca bersuara** (*Read-Aloud Test*). **TOLAK / `REVISE`** jika tercium bau AI generic (*"Di era digital"*, *"Pernahkah Anda"*, *"Bayangkan jika"*, *"solusi komprehensif"*, *"transformasi digital"*, *"langkah krusial"*, *"tunggu apa lagi"*, pola `"Bukan sekadar X, melainkan Y"` berulang, atau list `"Tanpa A, tanpa B, tanpa C"`).
 2. **Pemisahan Narasi AI (CRITICAL — `DEC-003`):**
    - Jika `pillar` adalah `bukti-kerja` atau `penawaran` jasa web → pastikan **ZERO** jargon framework/tech stack dan **ZERO** embel-embel "pakai AI".
    - Jika `pillar` adalah `edukasi-ai` → pastikan CTA mengarah ke E-Course AI / Produk Digital (DOKU).

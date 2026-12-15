@@ -17,7 +17,10 @@
   - **Curiosity Bridge (Slide 01 → Slide 02):** Pastikan Hook membuka rasa penasaran/tensi yang langsung dijawab dengan tamparan fakta di Slide 02 — jangan biarkan Slide 01 berdiri datar tanpa dorongan geser!
   - **Poin Isi Wajib Kena (Zero Nasihat Buku Teks):** Setiap slide isi (`02`..`N-1`) atau beat Reels wajib berisi **sebab konkret, konflik nyata, kontras tajam, atau langkah spesifik** — DILARANG frasa normatif klise (*"buat tampilan menarik"*, *"tingkatkan kepercayaan pelanggan"*).
   - **Wajib Lolos 4-Point Gut-Check:** (1) Panas & bikin penasaran <1 dtk? (2) Relate *"ini usaha saya banget"*? (3) Tiap poin isi ngena & konkret? (4) 100% faktual bebas clickbait bohong (`DEC-015`)?
-- **Anti-AI-Cliché:** Dilarang membuka dengan *"Di era digital saat ini..."*, *"Tahukah Anda?"*, *"Yuk simak!"*, *"Mari kita bahas bersama..."*. Langsung mulai dari realita tajam, konflik nyata, atau observasi spesifik.
+- **Creative Human-Grade Craft & ZERO AI Generic (`DEC-034` — WAJIB!):**
+  - **Show, Don't Tell (Analogi & Adegan Nyata):** Tulis dengan imajinasi tajam dan bahasa lapangan pebisnis sungguhan (*"mesin fotokopi pricelist"*, *"lahan sewa"*, *"gelas plastik vs cangkir keramik"*, *"cek ombak"*, *"pindah tab"*), bukan kalimat brosur korporat abstrak.
+  - **Variasi Ritme & *Read-Aloud Test*:** Campurkan kalimat pendek-tajam dengan kalimat pengurai yang mengalir natural seperti obrolan praktisi di meja kopi — kalau dibaca bersuara terasa kaku/robotik, **tulis ulang!**
+  - **Blacklist Total "Bau AI Generic":** Dilarang pembuka klise (*"Di era digital..."*, *"Pernahkah Anda merasa..."*, *"Bayangkan jika..."*, *"Tahukah Anda?"*, *"Yuk simak!"*, *"Tidak dapat dipungkiri..."*), dilarang kosa kata terjemahan AI (*"transformasi digital"*, *"solusi komprehensif"*, *"ekosistem bisnis"*, *"langkah krusial"*, *"sebuah keharusan"*, *"di ujung jari Anda"*), dilarang pola robotik `"Bukan sekadar X, melainkan Y"` berulang & `"Tanpa A, tanpa B, tanpa C"`, serta dilarang penutup norak (*"Jadi, tunggu apa lagi?"*, *"Segera hubungi kami!"*).
 - **Pemisahan Narasi AI:**
   - Pilar **Jasa Website**: 0% jargon tech stack / 0% jualan AI. Fokus pada konversi, kecepatan buka di HP, kredibilitas, & leads.
   - Pilar **E-Course & Produk Digital**: baru boleh membahas cara merakit web app & otomasi Google Sheets + AI (`DigimongBot`, `DigimongPrompt`, checkout DOKU).

@@ -14,13 +14,27 @@ const FORBIDDEN_GLOBAL = [
 
 const AI_CLICHES = [
   /di era digital/i,
+  /dalam dunia (yang serba cepat|bisnis modern)/i,
   /yuk simak/i,
   /mari kita kupas/i,
-  /dalam dunia yang serba cepat/i,
   /tahukah anda/i,
+  /pernahkah anda merasa/i,
+  /bayangkan jika/i,
+  /tidak dapat dipungkiri/i,
+  /transformasi digital/i,
+  /solusi komprehensif/i,
+  /ekosistem bisnis/i,
+  /langkah krusial/i,
+  /sebuah keharusan/i,
+  /di ujung jari anda/i,
+  /tunggu apa lagi/i,
+  /segera hubungi kami/i,
+  /bukan sekadar .{2,40} melainkan/i,
+  /tanpa [^,.]{2,25},\s*tanpa [^,.]{2,25},\s*tanpa/i,
   /game[\s-]?changer/i,
   /revolusioner/i,
   /next level/i,
+  /unlock potensi/i,
   /ratusan juta/i,
 ];
 
