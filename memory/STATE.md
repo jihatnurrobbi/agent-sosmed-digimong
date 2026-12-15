@@ -1,6 +1,6 @@
 # Global State — digimong.id Social Media Team
 
-> **Last Updated:** 2026-12-15 10:44 WIB
+> **Last Updated:** 2026-12-15 11:12 WIB
 > **Updated By:** lead-orchestrator
 > **Active Phase:** Phase 1 Pre-Production 100% COMPLETE — Ready for Live IG Rebrand & Batch 1 / 3 Pinned Posts Production
 
@@ -11,10 +11,10 @@
   - **Operasional Mingguan & Lead Handling:** Jadwal tayang 4x/minggu WIB terkunci di `calendar/cadence.json`, template balasan DM & komentar siap pakai di `brand/dm-reply-templates.md`, serta folder drop bukti asli di `brand/real-proof/`.
   - **Engine Produksi Terverifikasi:** Feed Editorial Photo-Conceptual v3 via Codex native `image_gen.imagegen` (4 preset warna teks + Hook-Driven Visual Metaphor + 8 referensi permanen di `brand/feed-v3-references/`) & Reels Creative Motion Director v2 via Remotion (`reels-studio/` + `tools/fetch-media.mjs`).
 - **Integrasi & Backup Aktif (`DEC-027`):**
-  - **Metricool MCP (`https://ai.metricool.com/mcp`):** Sudah terdaftar di T3 Code — tinggal otorisasi login OAuth Metricool 1x di T3 Code agar langsung bisa auto-schedule & tarik Insights (tetap patuh Safety Gate: hanya posting yang berstatus `approved`).
+  - **Metricool MCP (`npx -y mcp-remote https://ai.metricool.com/mcp`):** **100% LIVE & TERVERIFIKASI** di T3 Code — 13 tool aktif, terhubung ke brand **`digimong.id`** (`blogId: 7055685`, `Asia/Jakarta`), Instagram **`@digimong.id`**, & Facebook Page **`1501899106345266`** (tetap patuh Safety Gate: hanya posting berstatus `approved`).
   - **GitHub Private Repo:** Tersambung ke `https://github.com/jihatnurrobbi/agent-sosmed-digimong` (`main`) untuk sinkronisasi Global Memory & aset lintas device.
-  - **Pexels / Pixabay B-Roll Reels:** Slot `PEXELS_API_KEY` & `PIXABAY_API_KEY` siap di `.env.example` (menunggu input aman via `request_secret` jika founder ingin menambahkan sekarang).
-- **Menunggu dari Founder:** (1) Klik otorisasi OAuth Metricool di T3 Code + (opsional) input API key gratis Pexels/Pixabay untuk Reels, (2) lanjut produksi **3 Pinned Posts perdana** atau **Batch Konten Minggu 1**.
+  - **B-Roll Reels:** Menggunakan Openverse + Wikimedia (0 API key; Pixabay/Pexels di-skip sesuai arahan founder).
+- **Menunggu dari Founder:** Arahan untuk langsung masuk produksi **3 Pinned Posts perdana** / **Batch Konten Minggu 1**.
 
 ## 2. Status Sistem & Integrasi
 | Komponen | Status | Catatan |
@@ -25,9 +25,9 @@
 | Cadence, DM Playbook & Real-Proof Folder | **READY** | `calendar/cadence.json` (4x/minggu WIB), `brand/dm-reply-templates.md` (7 skenario), `brand/real-proof/` (`DEC-025`) |
 | Feed / Carousel Production (4:5 PNG) | **READY (APPROVED · STYLE v3)** | **Utama (`DEC-017`/`DEC-018`/`DEC-023`/`DEC-024`/`DEC-026`):** Codex native `image_gen.imagegen` (ChatGPT Plus, 0% coding) gaya **Editorial Photo-Conceptual v3**, 4 preset warna teks, Hook-Driven Visual Metaphor, 8 referensi permanen di `brand/feed-v3-references/`. |
 | Creative Motion Director Reels (Remotion v2) | **READY** | `reels-studio/`: Adaptive 3-theme pure-wordmark Masthead, 6 custom transitions, 7 bespoke storytelling scenes + `tools/cutout-sticker.mjs` + `edge-tts` WordBoundary + SFX/BGM (`npm run render:reel`) |
-| Autonomous Footage & Photo Sourcing | **READY** | `tools/fetch-media.mjs` (`npm run media:fetch`): Openverse + Wikimedia CC0/CC-BY + slot opsional `PEXELS_API_KEY`/`PIXABAY_API_KEY` di `.env` (`DEC-013`/`DEC-027`) |
+| Autonomous Footage & Photo Sourcing | **READY** | `tools/fetch-media.mjs` (`npm run media:fetch`): Openverse + Wikimedia CC0/CC-BY + FFmpeg H.264 30fps normalizer (`DEC-013`) |
 | External Agent Skills (12 Skills) | **READY** | Terpasang di `.agents/skills/` & `.claude/skills/` |
-| Metricool MCP Auto-Scheduler & Insights | **REGISTERED (AWAITING OAUTH)** | `https://ai.metricool.com/mcp` terdaftar di T3 Code (`DEC-027`); tinggal klik Authorize OAuth 1x |
+| Metricool MCP Auto-Scheduler & Insights | **LIVE & VERIFIED** | `mcp-remote` → `https://ai.metricool.com/mcp` aktif (13 tool), brand `digimong.id` (`blogId 7055685`), IG `@digimong.id` + FB Page `1501899106345266`, `Asia/Jakarta` (`DEC-027`) |
 
 ## 3. Next Recommended Actions
 1. Founder memasang Avatar, Bio v3, 3 Link Bio, 8 Slide Story Highlight + 4 Cover Highlight dari `C:\Sosmed Digimong\brand\digimong-ig-rebrand-kit-v3.zip` ke `@digimong.id`.
