@@ -85,12 +85,13 @@ Visual contacts ONLY: WhatsApp **`0878-9407-2115`** & Web **`www.digimong.id`** 
 
 ---
 
-## 5. Strict Font Harmony Lock & Dual Production Modes (`DEC-032`)
+## 5. Typography System `T2 · Hybrid Cover+Calm` & Dual Production Modes (`DEC-032`)
 
-### Font Harmony Lock (MANDATORY Across ALL Slides & Formats)
-- **Display / Headline & Logo Wordmark:** **`Bricolage Grotesque` (Bold / ExtraBold 800)** — warm geometric display proportions, tight editorial tracking (`-0.035em` to `-0.055em`), **100% consistent from Slide 01 through CTA slide, Story, and Reels**.
-- **Secondary / Micro-line / URL:** **`Plus Jakarta Sans` (Medium / SemiBold / Bold)**.
-- **NEVER mismatch font families across slides** (e.g., do NOT use tall ultra-condensed narrow uppercase on Slide 01 and wide geometric `Bricolage Grotesque` on Slide CTA!). In every `image_gen` prompt, explicitly specify: *"bold geometric display sans-serif matching Bricolage Grotesque ExtraBold (thick clean strokes, warm modern grotesque proportions, tight tracking, matching the reference typography)"* and attach official visual references (`brand/templates/cta-A1-dark-reference.png` / `brand/logo-pack/logo-brand-on-dark.png`).
+### Typography System **`T2 · Hybrid Cover+Calm`** (Research-Backed Mobile Glanceability — MANDATORY)
+- **Slide 01 / Cover Hook (≤4 words):** **`Barlow Condensed ExtraBold (800)` ALL-CAPS** with comfortable open letter-spacing (`+0.015em` to `+0.02em`, `line-height: 0.96`) — maximum mobile thumb-stop impact while remaining effortlessly readable for Indonesian words. **NEVER use overly narrow cramped fonts like `Anton`!** *(If Cover hook has ≥5 words, use `Bricolage Grotesque` Sentence Case instead.)*
+- **Content Slides (`02`..`N-1`) & Dedicated CTA (`A1` / `A2`):** **Headline = `Bricolage Grotesque ExtraBold (800)` Sentence Case** (10–15% faster holistic word-shape reading per NN/g eye-tracking research, matching `www.digimong.id`) + **Subline & URL = `Plus Jakarta Sans` Sentence Case, left-aligned**.
+- **Official Wordmark Logo (`digimong.id` — `L1` on every slide):** Always **`Bricolage Grotesque ExtraBold (800)`** lowercase, tight `-0.055em` tracking, Kunyit `#f4b400` dot `.`.
+- **Consistency Lock:** ONLY Slide 01 (≤4 words) uses `Barlow Condensed 800` ALL-CAPS; ALL inner content slides (`02`..`N-1`) through the CTA slide MUST stay 100% uniform in `Bricolage Grotesque ExtraBold` Sentence Case + `Plus Jakarta Sans`!
 
 ### Dual Production Modes (Selectable per Post in Brief)
 1. **Mode 1 — `Full AI ImageGen` (100% Codex `image_gen.imagegen`):**

@@ -32,7 +32,7 @@
 4. **Pinterest-Grade Visual Metaphor:** Rancang **1 objek/adegan metafora tunggal yang cerdas & bermakna** per slide konten (bukan properti ramai bertumpuk, bukan klise HP/laptop terus-menerus).
 
 ## Output Wajib per Konten (`content/YYYY-MM-DD-<slug>/`)
-1. **`brief.md`**: pilar, jenis konten (dari 6 matriks `script-playbook.md`), tahap funnel (`TOFU`/`MOFU`/`BOFU`), tipe hook (3-in-1), formula copywriting (`PAS`/`BAB`/`AIDA`/`HSO`/`4P`/`Myth-Truth`), **hitungan jumlah slide & rasionalisasi pacing**, **konsep Pinterest Visual Metaphor per slide**, preset warna teks (`Preset 1–4`), **pilihan Mode Produksi (`full-imagegen` vs `adaptive-hybrid` — `DEC-032`, wajib font selaras `Bricolage Grotesque` + `Plus Jakarta Sans`)**, **pilihan Mode CTA (`A1`/`A2`/`B`)**, & kebutuhan footage/aset visual.
+1. **`brief.md`**: pilar, jenis konten (dari 6 matriks `script-playbook.md`), tahap funnel (`TOFU`/`MOFU`/`BOFU`), tipe hook (3-in-1), formula copywriting (`PAS`/`BAB`/`AIDA`/`HSO`/`4P`/`Myth-Truth`), **hitungan jumlah slide & rasionalisasi pacing**, **konsep Pinterest Visual Metaphor per slide**, preset warna teks (`Preset 1–4`), **pilihan Mode Produksi (`full-imagegen` vs `adaptive-hybrid`) + Sistem Font `T2 · Hybrid Cover+Calm`** (`DEC-032`: Cover ≤4 kata = `Barlow Condensed 800` ALL-CAPS lega; Slide Isi & CTA = `Bricolage Grotesque ExtraBold` Sentence Case + `Plus Jakarta Sans`), **pilihan Mode CTA (`A1`/`A2`/`B`)**, & kebutuhan footage/aset visual.
 2. **`copy.json`**:
    ```json
    {

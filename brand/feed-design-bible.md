@@ -7,7 +7,10 @@
 > - **Mode 1 · `Full AI ImageGen` (100% Codex Native `image_gen.imagegen`):** Seluruh slide (Visual Metaphor, Headline, Logo resmi `L1`, hingga Slide CTA `A1`/`A2` atau `B`) dirender utuh oleh Codex `image_gen` untuk menyatukan tekstur, pencahayaan, & komposisi secara artistik maksimal. **WAJIB** melampirkan acuan gambar resmi (`brand/logo-pack/logo-brand-on-dark.png` / `logo-brand-on-light.png` & `brand/templates/cta-A1-dark-reference.png` / `cta-A2-light-reference.png`) agar font, logo, & layout 100% selaras.
 > - **Mode 2 · `Adaptive Hybrid` (`image_gen` + `tools/brand-frame.mjs`):** Codex `image_gen` membuat foto metafora + headline bersih tanpa logo/WA kecil; `tools/brand-frame.mjs` memasang Logo resmi `L1`, nomor slide, serta merender CTA `A1`/`A2`/`B` setajam vektor.
 > - **ATURAN ANTI-KAKU (WAJIB):** Template HTML adalah alat bantu presisi, **bukan penjara kaku** — adaptasikan layout secara kreatif bila komposisi foto menuntutnya!
-> - **FONT HARMONY LOCK (`DEC-032` — WAJIB):** Seluruh slide dalam 1 postingan & lintas grid **WAJIB selaras 1 keluarga tipografi**: **Headline & Logo = `Bricolage Grotesque` (Bold/ExtraBold 800, proporsi geometris hangat, tracking rapat)** dan **Secondary/URL = `Plus Jakarta Sans`**. DILARANG mencampur headline kurus-tinggi (*ultra-condensed*) dengan slide CTA ber-font lebar geometris!
+> - **SISTEM TIPOGRAFI RESMI `T2 · HYBRID COVER+CALM` (`DEC-032` — WAJIB):**
+>   - **Slide 01 / Cover Hook Pendek (≤4 kata):** **`Barlow Condensed ExtraBold (800)` ALL-CAPS** dengan **tracking lega (`+0.015em` s.d. `+0.02em`)** — *thumb-stop* maksimal dan tetap lega terbaca untuk Bahasa Indonesia (**DILARANG** pakai *Anton* ultra-sempit dempet!). *(Bila hook ≥5 kata, pakai `Bricolage Grotesque` Sentence Case).*
+>   - **Slide Isi (`02`..`N-1`) & Slide CTA (`A1`/`A2`):** **Headline = `Bricolage Grotesque ExtraBold (800)` Sentence Case** (nyaman & 10–15% lebih cepat dibaca) + **Subline & URL = `Plus Jakarta Sans` Sentence Case rata kiri**.
+>   - **Logo `digimong.id` (`L1`):** Selalu **`Bricolage Grotesque ExtraBold (800)`** huruf kecil rapat + titik `.` Kunyit `#f4b400`.
 
 ---
 
@@ -110,14 +113,16 @@ Dipakai **hanya jika founder menginginkan CTA langsung di slide gambar** (tanpa 
 
 ---
 
-## 6. Standar Penyelarasan Font & Panduan 2 Mode Produksi (`DEC-032`)
+## 6. Standar Tipografi `T2 · Hybrid Cover+Calm` & Panduan 2 Mode Produksi (`DEC-032`)
 
-### A. Font Harmony Lock (WAJIB Lintas Semua Slide & Format)
-- **Display / Headline & Logo Wordmark:** **`Bricolage Grotesque` (Bold / ExtraBold 800)** — proporsi geometris hangat & tegas, tracking rapat (`-0.035em` sampai `-0.055em`), **konsisten dari Slide 01 sampai Slide CTA**.
-- **Secondary / Micro-line / URL:** **`Plus Jakarta Sans` (Medium / SemiBold / Bold)**.
+### A. Sistem Tipografi Resmi **`T2 · Hybrid Cover+Calm`** (Berbasis Riset Keterbacaan Mobile)
+- **Cover Hook Pendek (Slide 01, ≤4 kata):** **`Barlow Condensed ExtraBold (800)` ALL-CAPS**, `letter-spacing: +0.015em` s.d. `+0.02em`, `line-height: 0.96` — tegas menghentikan scroll tapi tetap terbuka & langsung kebaca dalam <1 detik! **DILARANG** memakai font ultra-sempit rapat (`Anton`) yang bikin huruf dempet. *(Jika Cover ≥5 kata, otomatis beralih ke `Bricolage Grotesque` Sentence Case).*
+- **Slide Isi (`02`..`N-1`) & Dedicated CTA (`A1`/`A2`):** **Headline = `Bricolage Grotesque ExtraBold (800)` Sentence Case** (tracking `-0.035em`, paling enak & +10–15% lebih cepat dibaca) + **Subline & URL = `Plus Jakarta Sans` Sentence Case rata kiri**.
+- **Logo Wordmark `digimong.id` (`L1` di setiap slide):** Selalu **`Bricolage Grotesque ExtraBold (800)`** huruf kecil rapat (`-0.055em`) + titik `.` Kunyit `#f4b400`.
 - **Aturan Prompt Codex `image_gen.imagegen`:**
-  - **SELALU** deskripsikan font headline secara konsisten: *"bold geometric display sans-serif matching Bricolage Grotesque ExtraBold (clean thick rounded-grotesque strokes, tight tracking, matching the visual character of the digimong.id logo and reference image)"*.
-  - **DILARANG** mencampur font *tall ultra-condensed* di Slide 01/02 lalu font lebar *Bricolage Grotesque* di Slide CTA — seluruh slide dalam 1 carousel wajib terasa lahir dari 1 sistem tipografi yang utuh!
+  - **Untuk Slide 01 (Cover ≤4 kata):** Deskripsikan *"clean bold semi-condensed uppercase display sans-serif matching Barlow Condensed ExtraBold (800) with comfortable open letter-spacing (NOT ultra-narrow cramped Anton!), tall high-impact poster legibility"*.
+  - **Untuk Slide `02`..`N-1` & CTA (`A1`/`A2`):** Deskripsikan *"bold warm geometric display sans-serif matching Bricolage Grotesque ExtraBold (800) in sentence case (clean rounded-grotesque proportions, tight tracking, matching slide-02 and slide-05 references) paired with clean Plus Jakarta Sans subline"*.
+  - **Kunci Anti-Belang:** HANYA Slide 01 (≤4 kata) yang ALL-CAPS semi-condensed; seluruh Slide Isi `02`..`N-1` hingga Slide CTA **WAJIB 100% seragam `Bricolage Grotesque` Sentence Case + `Plus Jakarta Sans`**!
 
 ### B. Mode 1 — `Full AI ImageGen` (100% Codex `image_gen.imagegen`)
 - Gunakan saat menginginkan hasil visual paling artistik, menyatu penuh dengan pencahayaan/tekstur foto, termasuk saat Slide CTA juga ingin terasa organis (tetap Ultra-Minimalist `DEC-031`, hanya 4 elemen bersih!).
@@ -143,7 +148,7 @@ Dipakai **hanya jika founder menginginkan CTA langsung di slide gambar** (tanpa 
 
 ## 7. Checklist QA Visual Wajib Sebelum Diserahkan ke Founder
 1. **Ultra-Minimalist & Anti-Crowding (`DEC-031`):** Slide konten ≤12 kata (≥35% whitespace); Slide CTA hanya 4 elemen bersih (≥55% whitespace; zero eyebrow/sub-paragraf/jam buka/link kedua).
-2. **Font Harmony (`DEC-032`):** Seluruh slide (`01` hingga CTA) memakai karakter huruf yang selaras penuh (`Bricolage Grotesque` + `Plus Jakarta Sans`), tanpa bentrok font antar slide.
+2. **Typography System `T2` (`DEC-032`):** Slide 01 (≤4 kata) memakai `Barlow Condensed 800` ALL-CAPS lega (BUKAN *Anton* sempit); seluruh Slide Isi (`02`..`N-1`) & Slide CTA seragam **`Bricolage Grotesque ExtraBold` Sentence Case + `Plus Jakarta Sans`** rata kiri.
 3. **Logo & Branding:** Wordmark resmi `digimong.id` (`Bricolage Grotesque 800` + titik Kunyit `#f4b400`) tajam, kontras terbaca, dan tidak dobel dengan `www.digimong.id` di slide isi.
 4. **Ejaan & Angka 100% Akurat:** Tidak ada typo Bahasa Indonesia, nomor WA tepat **`0878-9407-2115`**, domain tepat **`www.digimong.id`**.
 5. **Pinterest Metaphor & Zero AI Slop:** 1 objek metafora bermakna, natural, zero neon/glow/kartun murahan, zero foto wajah founder.

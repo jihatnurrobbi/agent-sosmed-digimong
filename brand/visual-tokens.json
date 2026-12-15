@@ -12,10 +12,20 @@
     "founderPhotoAllowed": false
   },
   "typography": {
+    "coverDisplay": {
+      "family": "Barlow Condensed",
+      "casing": "uppercase",
+      "letterSpacing": "0.015em",
+      "lineHeight": 0.96,
+      "usage": "Slide 01 Cover Hook (<=4 kata) untuk thumb-stop instan & tetap lega dibaca (T2 Hybrid Cover+Calm, DEC-032; hindari Anton ultra-sempit)",
+      "weights": [700, 800]
+    },
     "display": {
       "family": "Bricolage Grotesque",
+      "casing": "sentence",
+      "usage": "Logo digimong.id (800), Headline Slide Isi (02..N-1), Headline CTA (A1/A2), & Reels",
       "fallback": "system-ui, -apple-system, sans-serif",
-      "googleFontsImport": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap",
+      "googleFontsImport": "https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Bricolage+Grotesque:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap",
       "weights": [600, 700, 800]
     },
     "body": {

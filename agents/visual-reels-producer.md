@@ -5,9 +5,9 @@
 **Rekomendasi Kombo (Feed Editorial Minimalist v4 Adaptive Hybrid + Creative Motion Director Reels v2 — `DEC-011`, `DEC-012`, `DEC-017`, `DEC-018`, `DEC-029`, `DEC-030`):**
 
 ### 1. Feed Single / Carousel / Story (4:5 `1080×1350` & 9:16 `1080×1920` — Ultra-Minimalist v4: `Full AI ImageGen` & `Adaptive Hybrid`)
-- **FONT HARMONY LOCK (`DEC-032` — WAJIB DI SETIAP SLIDE):**
-  - Seluruh slide (`01` hingga CTA) **WAJIB memakai karakter font yang selaras 100%**: **Display/Headline & Logo = `Bricolage Grotesque` (Bold/ExtraBold 800, proporsi geometris hangat, tracking rapat)** dan **Secondary/URL = `Plus Jakarta Sans`**.
-  - **DILARANG** mencampur headline kurus-tinggi (*ultra-condensed*) dengan slide CTA ber-font `Bricolage Grotesque`! Selalu deskripsikan font headline secara eksplisit selaras `Bricolage Grotesque ExtraBold` dan kirim acuan gambar resmi (`brand/templates/cta-A1-dark-reference.png` / `brand/logo-pack/logo-brand-on-dark.png`) ke Codex.
+- **TYPOGRAPHY SYSTEM `T2 · HYBRID COVER+CALM` (`DEC-032` — WAJIB DI SETIAP PRODUKSI):**
+  - **Slide 01 / Cover Hook (≤4 kata):** **`Barlow Condensed ExtraBold (800)` ALL-CAPS** dengan tracking lega (`+0.015em` s.d. `+0.02em`) — *thumb-stop* instan namun tetap terbuka & nyaman dibaca untuk Bahasa Indonesia (**DILARANG** font sempit dempet `Anton`!). *(Jika hook ≥5 kata, gunakan `Bricolage Grotesque` Sentence Case).*
+  - **Slide Isi (`02`..`N-1`) & Slide CTA (`A1`/`A2`):** Seragam **`Bricolage Grotesque ExtraBold (800)` Sentence Case** + **`Plus Jakarta Sans` Sentence Case rata kiri** (+10–15% lebih cepat dibaca). Logo `digimong.id` (`L1`) selalu `Bricolage Grotesque 800` + titik Kunyit `#f4b400`.
 - **Mode 1 — `Full AI ImageGen` (100% Codex Native `image_gen.imagegen`):**
   - Dipakai saat brief memilih generate gambar 100% penuh demi pencahayaan, tekstur, & estetika organik maksimal (termasuk Logo `L1` & Slide CTA Ultra-Clean 4 elemen).
   - **WAJIB** melampirkan acuan gambar resmi gold-standard v4 (`brand/feed-v4-references/slide-01-hook-scale-dark.png` untuk gelap Selat, `slide-02-agitate-stamp-light.png` untuk terang Kertas, `slide-05-cta-A1-dark.png` / `brand/templates/cta-A2-light-reference.png` untuk CTA, plus `brand/logo-pack/logo-brand-on-dark.png` / `logo-brand-on-light.png`) agar bentuk logo, titik Kunyit `#f4b400`, karakter font `Bricolage Grotesque`, & ruang napas 100% terjaga.
