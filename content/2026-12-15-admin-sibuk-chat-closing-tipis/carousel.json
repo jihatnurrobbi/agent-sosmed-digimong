@@ -4,7 +4,9 @@
   "styleSystem": "Editorial Minimalist v4.1 (5-Slide Complete PAS TOFU · DEC-029 to DEC-032)",
   "productionMode": "full-imagegen",
   "fontSystem": {
-    "display": "Bricolage Grotesque ExtraBold (800)",
+    "system": "T2 Hybrid Cover+Calm (DEC-032)",
+    "coverDisplay": "Barlow Condensed ExtraBold (800) ALL-CAPS (open tracking)",
+    "display": "Bricolage Grotesque ExtraBold (800) Sentence Case",
     "secondary": "Plus Jakarta Sans"
   },
   "logoLayout": "L1 (top-left official wordmark digimong.id with Kunyit dot, no redundant URL on content slides)",
@@ -17,8 +19,8 @@
       "filename": "assets/slide-01.png",
       "theme": "Selat Dark Moody (#0d2b30)",
       "textPreset": "Preset 2A Pure White Headline",
-      "headline": "Chat ramai.\nClosing tipis.",
-      "visualMetaphor": "Satu timbangan neraca logam kuningan minimalis di atas meja batu gelap Selat (#0d2b30): piringan kiri berat turun penuh tumpukan amplop pesan kosong, piringan kanan terangkat tinggi hanya satu koin emas Kunyit. (SUDAH JADI — PERTAHANKAN)"
+      "headline": "CHAT RAMAI.\nCLOSING TIPIS.",
+      "visualMetaphor": "Satu timbangan neraca logam kuningan minimalis di atas meja batu gelap Selat (#0d2b30): piringan kiri berat turun penuh tumpukan amplop pesan kosong, piringan kanan terangkat tinggi hanya satu koin emas Kunyit. Headline memakai Barlow Condensed ExtraBold (800) ALL-CAPS dengan tracking lega (T2)."
     },
     {
       "slide": 2,

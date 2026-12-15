@@ -1,6 +1,6 @@
 # Global State — digimong.id Social Media Team
 
-> **Last Updated:** 2026-12-15 17:07 WIB
+> **Last Updated:** 2026-12-15 17:14 WIB
 > **Updated By:** lead-orchestrator
 > **Active Phase:** Phase 1 Pre-Production 100% COMPLETE — Ready for Live IG Rebrand & Batch 1 / 3 Pinned Posts Production
 
@@ -10,7 +10,7 @@
   - **Ultra-Minimalist Visual Copy Standard (`DEC-031` · Lintas Feed, Carousel, CTA, Story, & Reels):** ZERO filler & ZERO over-explaining di visual — slide konten ideal ≤12 kata (default Headline saja + 1 Visual Metaphor), slide CTA `A1`/`A2` HANYA 4 elemen bersih (Logo `digimong.id`, 1 Headline 4–6 kata, WA `0878-9407-2115`, `www.digimong.id`; tanpa eyebrow, tanpa paragraf sub-teks, tanpa jam buka, tanpa link kedua — semua detail masuk ke Caption!).
   - **Dual Production Modes & Typography System `T2 · Hybrid Cover+Calm` (`DEC-032`):** Dukung **Mode 1 `Full AI ImageGen`** (100% Codex `image_gen.imagegen` dengan acuan `brand/feed-v4-references/` & `brand/logo-pack/`) DAN **Mode 2 `Adaptive Hybrid`** (`image_gen` + `tools/brand-frame.mjs`, tetap anti-kaku). **Standar Font `T2` (berbasis riset NN/g):** Slide 01 Cover Hook (≤4 kata) = **`Barlow Condensed 800` ALL-CAPS lega** (stop-scroll instan, hindari *Anton* sempit); Slide Isi (`02`..`N-1`) & CTA (`A1`/`A2`) = **`Bricolage Grotesque ExtraBold` Sentence Case + `Plus Jakarta Sans`** rata kiri (+10–15% lebih nyaman dibaca); Logo `digimong.id` tetap `Bricolage Grotesque 800` + titik Kunyit.
   - **Feed Visual System v4 (`brand/feed-design-bible.md` + skill `digimong-visual-direction` + acuan hasil approved di `brand/feed-v4-references/`):** Dynamic Slide Sizing, Pinterest-grade single-object Visual Metaphor (0% AI slop), Logo resmi `digimong.id` posisi `L1` (pojok kiri atas, tanpa dobel teks domain di slide isi), & Dual CTA System (`A1`, `A2`, `B`).
-- **Approved & Siap Jadwal (`approved` — 5-Slide Complete PAS TOFU v4.1 Full AI ImageGen):** `2026-12-15-admin-sibuk-chat-closing-tipis` (**5 slide `1080×1350`**, ritme warna `Selat → Kertas → Selat → Kertas → Selat`: `01` Hook Timbangan → `02` Agitate Stempel & Kartu Berulang → `03` Solusi Saringan Kuningan → `04` Payoff Teh Jernih & Koin → `05` Dedicated CTA `A1` Ultra-Clean WA `0878-9407-2115`, font selaras `Bricolage Grotesque` + `Plus Jakarta Sans`, Logo `L1`, lolos QA visual & `qa-check.mjs`). Siap dijadwalkan ke IG `@digimong.id` & FB Page via Metricool begitu founder tentukan tanggal & jam tayang.
+- **Approved & Siap Jadwal (`approved` — 5-Slide Complete PAS TOFU v4.1 · Live `T2` Benchmark):** `2026-12-15-admin-sibuk-chat-closing-tipis` (**5 slide `1080×1350`**, ritme warna `Selat → Kertas → Selat → Kertas → Selat`: `01` Hook Timbangan **`T2` `Barlow Condensed 800` ALL-CAPS** → `02` Agitate Stempel & Kartu Berulang → `03` Solusi Saringan Kuningan → `04` Payoff Teh Jernih & Koin → `05` Dedicated CTA `A1` Ultra-Clean WA `0878-9407-2115`, Logo `L1`, lolos QA visual & `qa-check.mjs`). Kelima slidenya juga menjadi acuan resmi lintas AI di `brand/feed-v4-references/`. Siap dijadwalkan ke IG `@digimong.id` & FB Page via Metricool begitu founder tentukan tanggal & jam tayang.
 - **Persiapan Pra-Produksi 100% SELESAI (`DEC-025`):**
   - **Workspace Tunggal Resmi (`DEC-022`):** Seluruh proyek, aset, engine, & Global Memory terpusat di **`C:\Sosmed Digimong`** (`workspaceRoot` T3 Code sudah diarahkan permanen ke sana; isi folder duplikat lama dibersihkan).
   - **Rebrand Kit Lengkap Siap Upload (`brand/digimong-ig-rebrand-kit-v3.zip`):** Avatar pure typography `digimong.id` + Logo Pack 3 varian (`brand/logo-pack/`), 4 Cover Highlight ikon saja (`Layanan · Projek · Testimoni · FAQ`), **8 Slide Story Highlight 9:16** siap upload (`brand/profile-assets/stories/`), dan panduan bio/link (`brand/profile-rebrand-v3.md`).
@@ -48,3 +48,5 @@
 - Update produksi 15 Des 2026 | Chat ramai v4 sudah disetujui untuk produksi. Tiga PNG Full AI ImageGen siap ditinjau founder sebelum publikasi.
 
 - 15 Des 2026 | Chat ramai v4.1, 5 PNG siap review founder. Margin logo slide terang sedikit berbeda. Belum dijadwalkan.
+
+- 2026-12-15 | Chat ramai. Closing tipis. Cover T2 Full ImageGen selesai, QA visual 1080x1350 lulus. Slide 02-05 tetap. Menunggu jadwal founder.
