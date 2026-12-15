@@ -1,0 +1,26 @@
+{
+  "name": "digimong-sosmed-agent",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Virtual Social Media Agency & Production Pipeline for digimong.id (Feed Carousel + Faceless Motion Reels + Global Memory)",
+  "scripts": {
+    "memory:boot": "node tools/memory.mjs boot",
+    "memory:log": "node tools/memory.mjs log",
+    "memory:sync-check": "node tools/memory.mjs sync-check",
+    "content:new": "node tools/scaffold-content.mjs",
+    "render:carousel": "node tools/render-carousel.mjs",
+    "render:reel": "node tools/render-reel-pro.mjs",
+    "render:reel:lite": "node tools/render-reel.mjs",
+    "reels:studio": "npm --prefix reels-studio run studio",
+    "sfx:generate": "node tools/generate-sfx.mjs",
+    "media:fetch": "node tools/fetch-media.mjs",
+    "qa:check": "node tools/qa-check.mjs",
+    "publish:pack": "node tools/publish.mjs pack",
+    "publish:meta": "node tools/publish.mjs meta"
+  },
+  "dependencies": {
+    "ffmpeg-static": "^5.3.0",
+    "playwright-core": "^1.52.0"
+  }
+}

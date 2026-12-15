@@ -1,0 +1,141 @@
+{
+  "title": "digimong.id — Creative Motion Director Showcase V2",
+  "fps": 30,
+  "bgmSrc": "sfx/bgm-soft.mp3",
+  "bgmVolume": 0.17,
+  "scenes": [
+    {
+      "id": "scene-01-metaphor",
+      "theme": "selat",
+      "kind": "hero-metaphor",
+      "transitionOut": "whip-left",
+      "kicker": "REALITA WEBSITE BISNIS",
+      "headline": "Banyak website cuma jadi **brosur sepi** yang tertidur.",
+      "voiceover": "Banyak bisnis sudah punya website, tapi nasibnya cuma jadi brosur sepi yang tertidur di meja.",
+      "durationInFrames": 150,
+      "heroMetaphor": {
+        "assetSrc": "assets/demo-v2/sleeping-brochure.png",
+        "stickerLabel": "Hanya Pajangan",
+        "stickerTone": "bad",
+        "subCaption": "Tampilannya rapi, tapi pengunjung tidak tahu harus klik ke mana.",
+        "floatStyle": "tilt"
+      }
+    },
+    {
+      "id": "scene-02-three-seconds",
+      "theme": "kunyit",
+      "kind": "kinetic-beat",
+      "hideDefaultHeadline": true,
+      "transitionOut": "iris-portal",
+      "headline": "Calon klien memutuskan hanya dalam hitungan detik.",
+      "voiceover": "Padahal calon klien cuma butuh tiga detik untuk memutuskan: lanjut chat, atau langsung tutup.",
+      "durationInFrames": 160,
+      "kineticBeat": {
+        "bigNumber": "3",
+        "bigUnit": "DETIK",
+        "countdownFrom": 3,
+        "characterSrc": "assets/demo-v2/character-phone.png",
+        "verdictLeft": "Lanjut Chat WhatsApp",
+        "verdictRight": "Langsung Tutup Tab"
+      }
+    },
+    {
+      "id": "scene-03-split-wipe",
+      "theme": "kertas",
+      "kind": "split-wipe",
+      "transitionOut": "card-flip-3d",
+      "kicker": "KENAPA IKLAN SERING BOCOR",
+      "headline": "Bukan soal ramai, tapi **alur yang menjawab** keraguan.",
+      "voiceover": "Kalau halamannya bikin bingung, iklan mahal pun ikut bocor. Beda cerita kalau alurnya langsung menjawab keraguan.",
+      "durationInFrames": 180,
+      "splitWipe": {
+        "topLabel": "WEBSITE BIKIN BINGUNG",
+        "topTitle": "Klik masuk, budget bocor",
+        "topSub": "Pengunjung bingung cari harga, cara order, dan tombol kontaknya.",
+        "topAssetSrc": "assets/demo-v2/leaking-funnel.png",
+        "bottomLabel": "WEBSITE YANG KERJA",
+        "bottomTitle": "Alur tajam menuju chat",
+        "bottomPoints": [
+          "Nilai bisnis langsung terbaca di layar pertama HP",
+          "Bukti kerja nyata menjawab keraguan tanpa basa-basi",
+          "Satu tombol WhatsApp jelas di momen paling tepat"
+        ]
+      }
+    },
+    {
+      "id": "scene-04-camera-journey",
+      "theme": "kertas",
+      "kind": "camera-journey",
+      "transitionOut": "zoom-through",
+      "kicker": "ALUR KONVERSI NYATA",
+      "headline": "Tiga langkah yang **menuntun pengunjung** jadi klien.",
+      "voiceover": "Begitu masuk dari Google atau iklan, mereka langsung lihat solusi, bukti kerja, dan satu tombol jelas.",
+      "durationInFrames": 165,
+      "cameraJourney": {
+        "steps": [
+          {
+            "num": "01",
+            "title": "Paham dalam 3 Detik",
+            "desc": "Masalah & solusi bisnis langsung jelas saat dibuka dari HP."
+          },
+          {
+            "num": "02",
+            "title": "Bukti Kerja Nyata",
+            "desc": "Alur transparan dan contoh hasil lintas industri yang meyakinkan."
+          },
+          {
+            "num": "03",
+            "title": "Satu Klik ke WhatsApp",
+            "desc": "Pesan sudah terarah, tinggal diskusi tanpa perlu menebak.",
+            "highlight": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene-05-phone-popout",
+      "theme": "selat",
+      "kind": "phone-popout",
+      "transitionOut": "shutter-wipe",
+      "kicker": "HASIL YANG KERASA",
+      "headline": "Bukan cuma rapi, tapi **chat masuk** dari yang siap beli.",
+      "voiceover": "Hasilnya bukan cuma tampilan rapi, tapi pesan WhatsApp yang benar-benar masuk dari calon klien siap beli.",
+      "durationInFrames": 170,
+      "phonePopout": {
+        "url": "www.digimong.id",
+        "heroTitle": "Website yang kerja untuk bisnis Anda.",
+        "ctaLabel": "Diskusi via WhatsApp",
+        "bubbles": [
+          {
+            "sender": "Calon Klien · Jasa",
+            "text": "Halo, saya sudah cek simulasi di website. Mau buat landing page siap iklan.",
+            "time": "Baru saja"
+          },
+          {
+            "sender": "Calon Klien · B2B",
+            "text": "Bisa mulai minggu ini? Materinya sudah kami siapkan.",
+            "time": "1m lalu"
+          }
+        ],
+        "characterSrc": "assets/demo-v2/character-happy.png"
+      }
+    },
+    {
+      "id": "scene-06-punch-outro",
+      "theme": "selat",
+      "kind": "punch-outro",
+      "hideDefaultHeadline": true,
+      "headline": "Website yang kerja, bukan cuma pajangan.",
+      "voiceover": "Saatnya ubah website jadi tenaga penjual Anda. Cek simulasi lengkapnya di digimong dot id.",
+      "durationInFrames": 150,
+      "punchOutro": {
+        "eyebrow": "DIGIMONG.ID · LANGSUNG BERSAMA SAYA",
+        "bigLine1": "Website yang",
+        "bigLine2": "**kerja**, bukan pajangan.",
+        "buttonText": "Cek www.digimong.id",
+        "subNote": "Lihat simulasi HP & pilih paket yang paling pas untuk bisnis Anda.",
+        "characterSrc": "assets/demo-v2/character-happy.png"
+      }
+    }
+  ]
+}

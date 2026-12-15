@@ -1,0 +1,10 @@
+node_modules/
+reels-studio/node_modules/
+reels-studio/public/vo/
+.env
+.env.local
+*.log
+.DS_Store
+Thumbs.db
+tmp/
+.tmp/

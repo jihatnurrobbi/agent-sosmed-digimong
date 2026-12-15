@@ -1,0 +1,162 @@
+import fs from 'node:fs';
+import path from 'node:path';
+
+const FORBIDDEN_GLOBAL = [
+  { pattern: /\bakun premium\b/i, reason: 'Produk lama (akun premium) sudah dihapus total.' },
+  { pattern: /\bsmm\b/i, reason: 'Produk lama (SMM) sudah dihapus total.' },
+  { pattern: /\bipaymu\b/i, reason: 'Gateway lama (iPaymu) tidak dipakai; gunakan DOKU.' },
+  { pattern: /\bsaldo akun digimong\b/i, reason: 'Istilah lama sudah dihapus.' },
+  { pattern: /\b(50|100)\+\s*(project|proyek|klien|perusahaan)\b/i, reason: 'Klaim angka kosong dilarang (DEC-015).' },
+  { pattern: /\bpopuler\b/i, reason: 'Label "Populer" pada paket sudah dihapus.' },
+  { pattern: /\b(dijamin laris|auto closing|omzet meledak|banjir orderan|cuan melimpah|auto cuan)\b/i, reason: 'Bahasa lebay / overclaim dilarang keras (DEC-015).' },
+  { pattern: /\b(jihat|nur robbi|batam|kepulauan riau)\b/i, reason: 'Privasi founder (DEC-019): dilarang mencantumkan nama pribadi atau nama kota di konten/bio sosmed.' },
+];
+
+const AI_CLICHES = [
+  /di era digital/i,
+  /yuk simak/i,
+  /mari kita kupas/i,
+  /dalam dunia yang serba cepat/i,
+  /tahukah anda/i,
+  /game[\s-]?changer/i,
+  /revolusioner/i,
+  /next level/i,
+  /ratusan juta/i,
+];
+
+const JASA_WEB_FORBIDDEN_JARGON = [
+  /\bnext\.?js\b/i,
+  /\breact\b/i,
+  /\btailwind\b/i,
+  /\bpakai ai\b/i,
+  /\bberbasis ai\b/i,
+  /\bdibantu ai\b/i,
+  /\bteknologi ai\b/i,
+];
+
+function collectStrings(obj, acc = []) {
+  if (typeof obj === 'string') {
+    acc.push(obj);
+  } else if (Array.isArray(obj)) {
+    obj.forEach((v) => collectStrings(v, acc));
+  } else if (obj && typeof obj === 'object') {
+    Object.values(obj).forEach((v) => collectStrings(v, acc));
+  }
+  return acc;
+}
+
+function main() {
+  const targetArg = process.argv[2];
+  if (!targetArg) {
+    console.error('Usage: npm run qa:check -- content/<slug>');
+    process.exit(1);
+  }
+  const contentDir = path.resolve(process.cwd(), targetArg);
+  if (!fs.existsSync(contentDir)) {
+    console.error(`Folder konten tidak ditemukan: ${contentDir}`);
+    process.exit(1);
+  }
+
+  const errors = [];
+  const warnings = [];
+
+  const copyPath = path.join(contentDir, 'copy.json');
+  const carouselPath = path.join(contentDir, 'carousel.json');
+  const reelPath = path.join(contentDir, 'reel.json');
+  const assetsDir = path.join(contentDir, 'assets');
+
+  let copy = null;
+  let allText = '';
+
+  if (fs.existsSync(copyPath)) {
+    copy = JSON.parse(fs.readFileSync(copyPath, 'utf8'));
+    allText += '\n' + collectStrings(copy).join('\n');
+  } else {
+    warnings.push('copy.json belum ada.');
+  }
+
+  if (fs.existsSync(carouselPath)) {
+    const car = JSON.parse(fs.readFileSync(carouselPath, 'utf8'));
+    allText += '\n' + collectStrings(car).join('\n');
+    const slideCount = (car.slides || []).length;
+    for (let i = 1; i <= slideCount; i++) {
+      const f = path.join(assetsDir, `slide-${String(i).padStart(2, '0')}.png`);
+      if (!fs.existsSync(f)) errors.push(`Aset carousel belum dirender: ${path.basename(f)}`);
+    }
+  }
+
+  if (fs.existsSync(reelPath)) {
+    const reel = JSON.parse(fs.readFileSync(reelPath, 'utf8'));
+    allText += '\n' + collectStrings(reel).join('\n');
+    if (!fs.existsSync(path.join(assetsDir, 'reel.mp4'))) {
+      errors.push('Aset Reels belum dirender: assets/reel.mp4');
+    }
+    if (!fs.existsSync(path.join(assetsDir, 'cover.png'))) {
+      warnings.push('Cover Reels belum ada: assets/cover.png');
+    }
+  }
+
+  // 1. Brand casing check
+  const wrongCase = allText.match(/\b(Digimong\.id|DIGIMONG\.ID|DIGIMONG|Digimong\.Id)\b/g);
+  if (wrongCase) {
+    errors.push(`Penulisan nama brand harus huruf kecil "digimong.id". Ditemukan: ${[...new Set(wrongCase)].join(', ')}`);
+  }
+
+  // 2. Global forbidden terms
+  for (const rule of FORBIDDEN_GLOBAL) {
+    if (rule.pattern.test(allText)) {
+      errors.push(`Guardrail dilanggar (${rule.pattern}): ${rule.reason}`);
+    }
+  }
+
+  // 3. AI narrative separation check for Jasa Website pillars
+  const pillar = copy?.pillar || '';
+  if (pillar && pillar !== 'edukasi-ai') {
+    for (const pattern of JASA_WEB_FORBIDDEN_JARGON) {
+      if (pattern.test(allText)) {
+        errors.push(`Pemisahan narasi dilanggar (pilar "${pillar}"): ditemukan jargon teknis/AI (${pattern}).`);
+      }
+    }
+  }
+
+  // 4. AI cliché warnings
+  for (const pattern of AI_CLICHES) {
+    if (pattern.test(allText)) {
+      warnings.push(`Terdeteksi frasa klise AI (${pattern}) — pertimbangkan tulis ulang lebih tajam.`);
+    }
+  }
+
+  // 5. IG vs FB & Hashtag checks
+  if (copy) {
+    const igTags = copy.instagram?.hashtags || [];
+    if (igTags.length < 3 || igTags.length > 5) {
+      warnings.push(`Hashtag IG idealnya 3–5 tag relevan (saat ini: ${igTags.length}).`);
+    }
+    if (
+      copy.instagram?.caption &&
+      copy.facebook?.caption &&
+      copy.instagram.caption.trim() === copy.facebook.caption.trim()
+    ) {
+      warnings.push('Caption Facebook identik dengan Instagram — bedakan agar lebih conversational di FB.');
+    }
+    if (!copy.instagram?.altText) {
+      warnings.push('Alt-text Instagram kosong (penting untuk IG SEO).');
+    }
+  }
+
+  console.log(`=== QA Guardrail Check: ${path.basename(contentDir)} ===`);
+  if (errors.length) {
+    console.log('\n[FAIL — WAJIB DIPERBAIKI]');
+    errors.forEach((e) => console.log(`  ✗ ${e}`));
+  }
+  if (warnings.length) {
+    console.log('\n[WARNINGS]');
+    warnings.forEach((w) => console.log(`  ! ${w}`));
+  }
+  if (!errors.length) {
+    console.log('\n[PASS] Semua guardrail keras digimong.id lolos.');
+  }
+  process.exit(errors.length ? 1 : 0);
+}
+
+main();

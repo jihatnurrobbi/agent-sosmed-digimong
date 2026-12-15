@@ -1,0 +1,74 @@
+{
+  "title": "Kenapa Halaman Penawaran Sering Ditinggal Sebelum Pengunjung Klik WhatsApp?",
+  "format": "portrait",
+  "outputDir": "../tmp/showcase-carousel-v2",
+  "slides": [
+    {
+      "type": "cover",
+      "theme": "selat",
+      "headline": "Kenapa orang\npergi sebelum klik\n**WhatsApp?**",
+      "heroImage": "../reels-studio/public/assets/demo-v2/sleeping-brochure.png",
+      "stickerLabel": "Cuma Jadi Pajangan"
+    },
+    {
+      "type": "statement",
+      "theme": "kunyit",
+      "headline": "Tes 3 detik\ndi HP",
+      "subheadline": "Lihat layar pertama halaman Anda. Apa tawarannya? Di mana tombol WhatsApp?",
+      "heroImage": "../reels-studio/public/assets/demo-v2/character-phone.png"
+    },
+    {
+      "type": "before-after",
+      "theme": "kertas",
+      "eyebrow": "Contoh simulasi",
+      "headline": "Dari buka halaman ke WhatsApp",
+      "heroImage": "../reels-studio/public/assets/demo-v2/leaking-funnel.png",
+      "before": {
+        "tag": "Sebelum",
+        "title": "Bikin bingung",
+        "points": ["Tawaran samar", "Cara pesan tercecer", "Tombol di bawah"]
+      },
+      "after": {
+        "tag": "Sesudah",
+        "title": "Menuntun ke chat",
+        "points": ["Layanan langsung terbaca", "Cara pesan runtut", "Tombol terlihat"]
+      }
+    },
+    {
+      "type": "points",
+      "theme": "kertas",
+      "headline": "3 hal di layar\npertama HP",
+      "items": [
+        { "title": "Tawaran jelas", "desc": "Sebut layanan Anda dan untuk siapa." },
+        { "title": "Bukti atau alur jelas", "desc": "Tampilkan contoh kerja atau cara pesan." },
+        { "title": "Satu tombol WhatsApp", "desc": "Letakkan agar mudah dijangkau." }
+      ]
+    },
+    {
+      "type": "phone-demo",
+      "theme": "selat",
+      "eyebrow": "Contoh Simulasi",
+      "headline": "Dari tawaran\nke chat",
+      "subheadline": "Pesan awal menyebut kebutuhan Anda.",
+      "heroImage": "../reels-studio/public/assets/demo-v2/character-happy.png",
+      "phone": {
+        "url": "www.digimong.id",
+        "heroTitle": "Landing page untuk bisnis Anda",
+        "heroSub": "Mulai Rp750 rb",
+        "ctaLabel": "Diskusi via WhatsApp",
+        "waBubble": "Halo Jihat, saya ingin diskusi landing page untuk jasa katering."
+      }
+    },
+    {
+      "type": "cta",
+      "theme": "selat",
+      "headline": "Coba simulasi HP\ndan cek paket",
+      "packages": [
+        { "title": "Landing page", "price": "Mulai Rp750 rb" },
+        { "title": "Landing page siap iklan", "price": "Mulai Rp1,25 jt" }
+      ],
+      "ctaButton": "www.digimong.id",
+      "ctaNote": "Anda langsung diskusi dengan saya, Jihat."
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "brand": {
+    "name": "digimong.id",
+    "wordmarkCase": "lowercase",
+    "byline": "by JNR",
+    "founder": "Jihat Nur Robbi",
+    "tagline": "Website yang kerja, bukan cuma pajangan.",
+    "domain": "www.digimong.id",
+    "instagram": "@digimong.id",
+    "whatsapp": "6287894072115",
+    "location": "Batam, Kepulauan Riau",
+    "founderPhotoAllowed": false
+  },
+  "typography": {
+    "display": {
+      "family": "Bricolage Grotesque",
+      "fallback": "system-ui, -apple-system, sans-serif",
+      "googleFontsImport": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap",
+      "weights": [600, 700, 800]
+    },
+    "body": {
+      "family": "Plus Jakarta Sans",
+      "fallback": "system-ui, -apple-system, sans-serif",
+      "weights": [400, 500, 600, 700]
+    }
+  },
+  "colors": {
+    "selat": "#0d2b30",
+    "selat2": "#143a40",
+    "selat3": "#1d4a51",
+    "foam": "#eaf3f1",
+    "foam2": "#a9c2c2",
+    "kertas": "#f5f6f3",
+    "surface": "#ffffff",
+    "sunk": "#eceeea",
+    "ink": "#10191b",
+    "ink2": "#3e4a4d",
+    "muted": "#5b6669",
+    "kunyit": "#f4b400",
+    "kunyit2": "#ffc62e",
+    "kunyitInk": "#1a1300",
+    "kunyitDeep": "#8a6100",
+    "kunyitSoft": "#fff1c7",
+    "ok": "#1f7a4d",
+    "okSoft": "#ddf1e5",
+    "warn": "#93580a",
+    "warnSoft": "#fcefd3",
+    "bad": "#b33a27",
+    "badSoft": "#f9e1dc",
+    "whatsapp": "#25d366"
+  },
+  "formats": {
+    "feedPortrait": {
+      "width": 1080,
+      "height": 1350,
+      "aspectRatio": "4:5",
+      "safePaddingPx": 72
+    },
+    "feedSquare": {
+      "width": 1080,
+      "height": 1080,
+      "aspectRatio": "1:1",
+      "safePaddingPx": 68
+    },
+    "reels": {
+      "width": 1080,
+      "height": 1920,
+      "aspectRatio": "9:16",
+      "fps": 30,
+      "safeZonePx": {
+        "top": 220,
+        "bottom": 420,
+        "left": 64,
+        "right": 140
+      }
+    }
+  }
+}

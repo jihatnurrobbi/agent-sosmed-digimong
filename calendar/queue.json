@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "timezone": "Asia/Jakarta",
+  "brand": "digimong.id",
+  "defaultPublisher": "metricool-mcp",
+  "items": [
+    {
+      "slug": "3-hal-website-di-hp",
+      "title": "3 hal yang dicek orang saat buka website Anda di layar HP.",
+      "platform": "instagram",
+      "format": "carousel",
+      "status": "draft",
+      "scheduledAt": null,
+      "assetsDir": "tmp/feed-samples/carousel-3slide"
+    },
+    {
+      "slug": "single-iklan-sepi",
+      "title": "Iklan jalan, chat tetap sepi? Halamannya bikin bingung.",
+      "platform": "instagram",
+      "format": "single",
+      "status": "draft",
+      "scheduledAt": null,
+      "assetsDir": "tmp/feed-samples-v3"
+    },
+    {
+      "slug": "website-yang-kerja",
+      "title": "Website yang Kerja, Bukan Cuma Pajangan",
+      "platform": "instagram",
+      "format": "carousel",
+      "status": "draft",
+      "scheduledAt": null,
+      "assetsDir": "tmp/feed-samples-v3/carousel"
+    },
+    {
+      "slug": "preset-2a-putih-saja",
+      "title": "Tampilan Rapi Belum Cukup",
+      "platform": "instagram",
+      "format": "single",
+      "status": "draft",
+      "scheduledAt": null,
+      "assetsDir": "tmp/feed-color-presets"
+    },
+    {
+      "slug": "preset-2b-hitam-saja",
+      "title": "Ringan Dibuka dari Layar HP",
+      "platform": "instagram",
+      "format": "single",
+      "status": "draft",
+      "scheduledAt": null,
+      "assetsDir": "tmp/feed-color-presets"
+    },
+    {
+      "slug": "preset-3-kuning-saja",
+      "title": "BUKA DI HP. LANGSUNG PAHAM.",
+      "platform": "instagram",
+      "format": "single",
+      "status": "draft",
+      "scheduledAt": null,
+      "assetsDir": "tmp/feed-color-presets"
+    },
+    {
+      "slug": "preset-4-hijau-selat-saja",
+      "title": "ALUR JELAS SEBELUM MULAI",
+      "platform": "instagram",
+      "format": "single",
+      "status": "draft",
+      "scheduledAt": null,
+      "assetsDir": "tmp/feed-color-presets"
+    }
+  ]
+}

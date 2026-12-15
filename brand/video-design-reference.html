@@ -1,0 +1,551 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:ital,wght@0,600;0,700;0,800;1,700;1,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --selat: #0d2b30;
+      --selat-2: #143a40;
+      --foam: #eaf3f1;
+      --foam-2: #a9c2c2;
+      --kertas: #f5f6f3;
+      --surface: #ffffff;
+      --border: #dfe2dd;
+      --ink: #10191b;
+      --ink-2: #3e4a4d;
+      --muted: #5b6669;
+      --kunyit: #f4b400;
+      --kunyit-deep: #8a6100;
+      --kunyit-soft: #fff1c7;
+      --ok: #1f7a4d;
+      --ok-soft: #ddf1e5;
+      --bad: #b33a27;
+      --bad-soft: #f9e1dc;
+      --font-display: 'Bricolage Grotesque', system-ui, sans-serif;
+      --font-body: 'Plus Jakarta Sans', system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 2160px;
+      height: 1360px;
+      background: #e9ece7;
+      font-family: var(--font-body);
+      color: var(--ink);
+      -webkit-font-smoothing: antialiased;
+      overflow: hidden;
+    }
+    .board {
+      width: 2160px;
+      height: 1360px;
+      padding: 52px 60px;
+      display: flex;
+      flex-direction: column;
+      gap: 36px;
+    }
+    .board-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      padding-bottom: 24px;
+      border-bottom: 1.5px solid #cfd4ce;
+    }
+    .board-brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 8px;
+    }
+    .board-brand img { width: 32px; height: 32px; border-radius: 7px; }
+    .wordmark {
+      font-family: var(--font-display);
+      font-weight: 800;
+      letter-spacing: -0.05em;
+      font-size: 28px;
+      color: var(--ink);
+    }
+    .wordmark .dot { color: var(--kunyit); }
+    .board-title {
+      font-family: var(--font-display);
+      font-size: 46px;
+      font-weight: 800;
+      letter-spacing: -0.035em;
+      line-height: 1.05;
+    }
+    .board-meta {
+      text-align: right;
+      font-size: 18px;
+      color: var(--muted);
+      line-height: 1.5;
+      font-weight: 600;
+    }
+    .cols {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 560px 1fr 480px;
+      gap: 44px;
+      align-items: stretch;
+    }
+
+    /* LEFT COLUMN: 9:16 SAFE-ZONE BLUEPRINT (Scaled 0.5x = 540x960) */
+    .blueprint-col {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .col-label {
+      font-size: 15px;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .canvas-frame {
+      position: relative;
+      width: 540px;
+      height: 960px;
+      background: var(--kertas);
+      border-radius: 22px;
+      border: 2px solid #c9cec8;
+      overflow: hidden;
+      box-shadow: 0 24px 60px rgba(16,25,27,0.10);
+    }
+    /* Grid margin guides (80px -> 40px at 0.5x) */
+    .margin-left {
+      position: absolute; top: 0; bottom: 0; left: 0; width: 40px;
+      border-right: 1px dashed rgba(13,43,48,0.22);
+      background: rgba(13,43,48,0.025);
+      z-index: 20;
+    }
+    .margin-right {
+      position: absolute; top: 0; bottom: 0; right: 0; width: 40px;
+      border-left: 1px dashed rgba(13,43,48,0.22);
+      background: rgba(13,43,48,0.025);
+      z-index: 20;
+    }
+    /* Top IG Dead Zone (0..180px -> 0..90px) */
+    .dead-top {
+      position: absolute; top: 0; left: 0; right: 0; height: 90px;
+      background: repeating-linear-gradient(-45deg, rgba(179,58,39,0.06), rgba(179,58,39,0.06) 8px, rgba(179,58,39,0.02) 8px, rgba(179,58,39,0.02) 16px);
+      border-bottom: 1.5px dashed rgba(179,58,39,0.45);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 12px; font-weight: 800; letter-spacing: 0.08em; color: var(--bad);
+      z-index: 22;
+    }
+    /* Bottom IG Caption/Nav Dead Zone (1380..1920px -> 690..960px, height 270px) */
+    .dead-bot {
+      position: absolute; bottom: 0; left: 0; right: 0; height: 270px;
+      background: repeating-linear-gradient(-45deg, rgba(179,58,39,0.06), rgba(179,58,39,0.06) 8px, rgba(179,58,39,0.02) 8px, rgba(179,58,39,0.02) 16px);
+      border-top: 1.5px dashed rgba(179,58,39,0.45);
+      padding: 14px 48px;
+      display: flex; flex-direction: column; justify-content: space-between;
+      z-index: 22;
+    }
+    .dead-bot-title { font-size: 12px; font-weight: 800; letter-spacing: 0.08em; color: var(--bad); }
+    .ig-mock-ui {
+      display: flex; justify-content: space-between; align-items: flex-end;
+      opacity: 0.48;
+      margin-bottom: 8px;
+    }
+    .ig-mock-caption { display: flex; flex-direction: column; gap: 7px; }
+    .ig-bar { height: 9px; border-radius: 99px; background: var(--ink-2); }
+    .ig-mock-icons { display: flex; flex-direction: column; gap: 14px; align-items: center; }
+    .ig-dot { width: 24px; height: 24px; border-radius: 99px; background: var(--ink-2); }
+
+    /* 4:5 Feed Crop guide (y: 285..1635 -> 142.5..817.5px) */
+    .feed-crop {
+      position: absolute; top: 143px; bottom: 143px; left: 0; right: 0;
+      border-top: 1.5px dotted rgba(31,122,77,0.55);
+      border-bottom: 1.5px dotted rgba(31,122,77,0.55);
+      pointer-events: none;
+      z-index: 21;
+    }
+    .crop-tag {
+      position: absolute; right: 46px; top: 4px;
+      font-size: 10px; font-weight: 800; color: var(--ok);
+      letter-spacing: 0.06em;
+    }
+
+    /* FIXED BRAND MASTHEAD (y: 192..262 -> 96..131px) */
+    .masthead {
+      position: absolute; top: 96px; left: 40px; right: 40px; height: 35px;
+      display: flex; justify-content: space-between; align-items: center;
+      border-bottom: 1px solid rgba(16,25,27,0.12);
+      padding-bottom: 8px;
+      z-index: 15;
+    }
+    .mh-left { display: flex; align-items: center; gap: 8px; }
+    .mh-left img { width: 18px; height: 18px; border-radius: 4px; }
+    .mh-word { font-family: var(--font-display); font-weight: 800; font-size: 15px; letter-spacing: -0.05em; color: var(--ink); }
+    .mh-word .dot { color: var(--kunyit); }
+    .mh-right { font-size: 11px; font-weight: 600; color: var(--muted); }
+    .zone-badge {
+      position: absolute; left: 46px;
+      font-size: 10px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase;
+      padding: 2px 7px; border-radius: 4px;
+      background: var(--selat); color: var(--kunyit);
+      z-index: 25;
+    }
+
+    /* HEADLINE ZONE (y: 300..520 -> 150..260px) */
+    .hl-zone {
+      position: absolute; top: 156px; left: 40px; right: 40px;
+      z-index: 15;
+    }
+    .hl-kicker {
+      font-size: 9px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase;
+      color: var(--muted); margin-bottom: 6px;
+    }
+    .hl-text {
+      font-family: var(--font-display); font-size: 31px; font-weight: 800;
+      line-height: 1.12; letter-spacing: -0.03em; color: var(--ink);
+    }
+    .hl-text em { font-style: italic; color: var(--kunyit-deep); }
+
+    /* FOCAL STAGE (y: 560..1360 -> 280..680px) */
+    .focal-zone {
+      position: absolute; top: 292px; left: 40px; right: 40px; height: 376px;
+      display: flex; align-items: center;
+      z-index: 15;
+    }
+    .demo-card {
+      width: 100%;
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+      box-shadow: 0 8px 24px rgba(16,25,27,0.05);
+      display: flex; flex-direction: column; gap: 14px;
+    }
+    .dc-row {
+      padding: 14px 16px; border-radius: 11px;
+      border: 1px solid var(--border);
+      background: var(--kertas);
+    }
+    .dc-row.ok { background: var(--ok-soft); border-color: rgba(31,122,77,0.28); }
+    .dc-k { font-size: 9px; font-weight: 800; letter-spacing: 0.1em; color: var(--bad); margin-bottom: 4px; }
+    .dc-row.ok .dc-k { color: var(--ok); }
+    .dc-t { font-family: var(--font-display); font-size: 16px; font-weight: 800; color: var(--ink); margin-bottom: 4px; }
+    .dc-d { font-size: 11.5px; color: var(--ink-2); line-height: 1.4; }
+
+    /* MIDDLE COLUMN: SPECS, HIERARCHY, COLOR RATIO, ANTI-SLOP */
+    .spec-col {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+    .panel {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 20px;
+      padding: 28px 30px;
+    }
+    .panel h3 {
+      font-family: var(--font-display);
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      margin-bottom: 16px;
+      color: var(--ink);
+    }
+    .coord-table { width: 100%; border-collapse: collapse; font-size: 16px; }
+    .coord-table th {
+      text-align: left; font-size: 12px; text-transform: uppercase; letter-spacing: 0.1em;
+      color: var(--muted); padding: 0 0 10px; border-bottom: 1px solid var(--border);
+    }
+    .coord-table td {
+      padding: 11px 0; border-bottom: 1px solid #eef0ec; vertical-align: top;
+      color: var(--ink-2); line-height: 1.4;
+    }
+    .coord-table td:first-child { font-weight: 700; color: var(--ink); width: 210px; }
+    .coord-table td:nth-child(2) { font-family: ui-monospace, monospace; font-size: 14px; color: var(--selat); font-weight: 700; width: 165px; }
+
+    .ratio-bar {
+      display: flex; height: 22px; border-radius: 99px; overflow: hidden;
+      border: 1px solid var(--border); margin-bottom: 16px;
+    }
+    .swatches { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+    .sw {
+      border: 1px solid var(--border); border-radius: 12px; padding: 12px;
+      background: var(--kertas);
+    }
+    .sw-chip { height: 34px; border-radius: 8px; margin-bottom: 8px; border: 1px solid rgba(16,25,27,0.08); }
+    .sw-name { font-weight: 800; font-size: 15px; }
+    .sw-hex { font-family: ui-monospace, monospace; font-size: 13px; color: var(--muted); }
+
+    .do-dont { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    .dd-box { padding: 18px 20px; border-radius: 14px; font-size: 15px; line-height: 1.5; }
+    .dd-box.do { background: var(--ok-soft); border: 1px solid rgba(31,122,77,0.25); }
+    .dd-box.dont { background: var(--bad-soft); border: 1px solid rgba(179,58,39,0.25); }
+    .dd-head { font-family: var(--font-display); font-weight: 800; font-size: 16px; margin-bottom: 8px; }
+    .dd-box.do .dd-head { color: var(--ok); }
+    .dd-box.dont .dd-head { color: var(--bad); }
+    .dd-box ul { list-style: none; display: flex; flex-direction: column; gap: 6px; color: var(--ink-2); }
+
+    /* RIGHT COLUMN: THEME PAIR + TYPE HIERARCHY */
+    .right-col { display: flex; flex-direction: column; gap: 24px; }
+    .mini-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    .mini-phone {
+      height: 410px; border-radius: 18px; padding: 20px 18px;
+      display: flex; flex-direction: column; justify-content: space-between;
+      border: 1.5px solid var(--border);
+    }
+    .mini-phone.light { background: var(--kertas); color: var(--ink); }
+    .mini-phone.dark { background: var(--selat); color: var(--foam); border-color: var(--selat-2); }
+    .mp-rail {
+      display: flex; justify-content: space-between; align-items: center;
+      padding-bottom: 10px;
+      border-bottom: 1px solid rgba(16,25,27,0.1);
+      font-size: 10px;
+    }
+    .mini-phone.dark .mp-rail { border-bottom-color: rgba(234,243,241,0.14); }
+    .mp-brand { display: flex; align-items: center; gap: 5px; font-family: var(--font-display); font-weight: 800; font-size: 11px; letter-spacing: -0.04em; }
+    .mp-brand img { width: 13px; height: 13px; border-radius: 3px; }
+    .mp-dom { color: var(--muted); font-weight: 600; font-size: 8.5px; }
+    .mini-phone.dark .mp-dom { color: var(--foam-2); }
+    .mp-h {
+      font-family: var(--font-display); font-size: 21px; font-weight: 800;
+      line-height: 1.12; letter-spacing: -0.03em; margin: 16px 0 14px;
+    }
+    .mp-h em { font-style: italic; color: var(--kunyit-deep); }
+    .mini-phone.dark .mp-h em { color: var(--kunyit); }
+    .mp-card {
+      background: #ffffff; border: 1px solid var(--border); border-radius: 12px;
+      padding: 14px; font-size: 12px; color: var(--ink-2); line-height: 1.45;
+    }
+    .mini-phone.dark .mp-card {
+      background: var(--selat-2); border-color: rgba(234,243,241,0.14); color: var(--foam-2);
+    }
+    .mp-cta {
+      margin-top: 12px; display: inline-block; background: var(--kunyit); color: #1a1300;
+      font-family: var(--font-display); font-weight: 800; font-size: 12px;
+      padding: 8px 14px; border-radius: 8px;
+    }
+    .mp-foot { font-size: 10px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.55; }
+
+    .type-spec { display: flex; flex-direction: column; gap: 16px; }
+    .ts-row { padding-bottom: 14px; border-bottom: 1px solid #eef0ec; }
+    .ts-row:last-child { border-bottom: 0; padding-bottom: 0; }
+    .ts-meta { font-size: 12px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 4px; }
+  </style>
+</head>
+<body>
+  <div class="board">
+    <div class="board-top">
+      <div>
+        <div class="board-brand">
+          <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+CiAgPHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMwRDJCMzAiLz4KICA8cGF0aCBkPSJNMjcuNSAxNmg3djMyaC02LjZsLS4zLTMuMUMyNiA0Ny40IDIzLjUgNDguNiAyMC40IDQ4LjZjLTYgMC0xMC40LTUtMTAuNC0xMi4zUzE0LjQgMjQgMjAuNCAyNGMzIDAgNS41IDEuMSA3LjEgMy4zVjE2Wm0tNS4yIDI2LjVjMy4zIDAgNS40LTIuNiA1LjQtNi4ycy0yLjEtNi4yLTUuNC02LjItNS40IDIuNi01LjQgNi4yIDIuMSA2LjIgNS40IDYuMloiIGZpbGw9IiNFQUYzRjEiLz4KICA8cmVjdCB4PSI0MCIgeT0iNDAiIHdpZHRoPSI5IiBoZWlnaHQ9IjgiIHJ4PSIxLjUiIGZpbGw9IiNGNEI0MDAiLz4KPC9zdmc+Cg==" alt="digimong.id" />
+          <div class="wordmark">digimong<span class="dot">.</span>id</div>
+        </div>
+        <div class="board-title">Master Video Design Reference (9:16 Editorial System)</div>
+      </div>
+      <div class="board-meta">
+        1080 × 1920 px · 30 fps · H.264<br />
+        Anti-AI-Slop · Flexible per Topik · Brand Tokens Live www.digimong.id
+      </div>
+    </div>
+
+    <div class="cols">
+      <!-- COL 1: SAFE ZONE & EXACT POSITIONING -->
+      <div class="blueprint-col">
+        <div class="col-label">01 · Blueprint Posisi Pasti & Safe Zone (Skala 1:2)</div>
+        <div class="canvas-frame">
+          <div class="margin-left"></div>
+          <div class="margin-right"></div>
+          <div class="dead-top">IG / FB TOP UI DEAD ZONE (Y: 0 – 180 PX)</div>
+          <div class="feed-crop"><span class="crop-tag">IG FEED 4:5 CROP (Y: 285–1635)</span></div>
+
+          <!-- FIXED MASTHEAD -->
+          <div class="masthead">
+            <div class="mh-left">
+              <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+CiAgPHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMwRDJCMzAiLz4KICA8cGF0aCBkPSJNMjcuNSAxNmg3djMyaC02LjZsLS4zLTMuMUMyNiA0Ny40IDIzLjUgNDguNiAyMC40IDQ4LjZjLTYgMC0xMC40LTUtMTAuNC0xMi4zUzE0LjQgMjQgMjAuNCAyNGMzIDAgNS41IDEuMSA3LjEgMy4zVjE2Wm0tNS4yIDI2LjVjMy4zIDAgNS40LTIuNiA1LjQtNi4ycy0yLjEtNi4yLTUuNC02LjItNS40IDIuNi01LjQgNi4yIDIuMSA2LjIgNS40IDYuMloiIGZpbGw9IiNFQUYzRjEiLz4KICA8cmVjdCB4PSI0MCIgeT0iNDAiIHdpZHRoPSI5IiBoZWlnaHQ9IjgiIHJ4PSIxLjUiIGZpbGw9IiNGNEI0MDAiLz4KPC9zdmc+Cg==" alt="" />
+              <span class="mh-word">digimong<span class="dot">.</span>id</span>
+            </div>
+            <span class="mh-right">www.digimong.id</span>
+          </div>
+
+          <!-- LEVEL 1 HEADLINE -->
+          <div class="hl-zone">
+            <div class="hl-kicker">LEVEL 1 · EYE ANCHOR (Y: 300–520)</div>
+            <div class="hl-text">Website yang <em>bekerja</em>, bukan cuma pajangan.</div>
+          </div>
+
+          <!-- LEVEL 2 FOCAL STAGE -->
+          <div class="focal-zone">
+            <div class="demo-card">
+              <div class="dc-row">
+                <div class="dc-k">WEBSITE PAJANGAN</div>
+                <div class="dc-t">Calon klien bingung harus klik apa</div>
+                <div class="dc-d">Berat di HP, penuh jargon, tanpa alur pesan yang jelas.</div>
+              </div>
+              <div class="dc-row ok">
+                <div class="dc-k">WEBSITE YANG KERJA</div>
+                <div class="dc-t">Runtut dari kenal sampai chat masuk</div>
+                <div class="dc-d">Ringan di HP, tawaran jelas di layar pertama, CTA siap klik.</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- BOTTOM BUFFER -->
+          <div class="dead-bot">
+            <div class="dead-bot-title">BOTTOM SAFE BUFFER · SENGAJA KOSONG (Y: 1380 – 1920 PX)</div>
+            <div class="ig-mock-ui">
+              <div class="ig-mock-caption">
+                <div class="ig-bar" style="width:140px"></div>
+                <div class="ig-bar" style="width:290px"></div>
+                <div class="ig-bar" style="width:220px"></div>
+              </div>
+              <div class="ig-mock-icons">
+                <div class="ig-dot"></div>
+                <div class="ig-dot"></div>
+                <div class="ig-dot"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- COL 2: COORDINATES, COLOR RATIO, ANTI-SLOP -->
+      <div class="spec-col">
+        <div class="panel">
+          <h3>02 · Koordinat Pasti & Hierarki Baca</h3>
+          <table class="coord-table">
+            <thead>
+              <tr><th>Elemen</th><th>Koordinat (1080×1920)</th><th>Aturan</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Margin Grid Kiri & Kanan</td>
+                <td>x: 80px · w: 920px</td>
+                <td>Semua teks, garis, & kartu sejajar vertikal pada rel 80px.</td>
+              </tr>
+              <tr>
+                <td>Logo Resmi digimong.id</td>
+                <td>x: 80, y: 196px</td>
+                <td>Ikon resmi 36px + wordmark Bricolage 28px. Tanpa badge "BY JNR".</td>
+              </tr>
+              <tr>
+                <td>Domain Web</td>
+                <td>right: 80, y: 204px</td>
+                <td><code>www.digimong.id</code> rata kanan sejajar logo, dipisah hairline 1px di y: 262px.</td>
+              </tr>
+              <tr>
+                <td>Level 1 · Headline</td>
+                <td>y: 300 – 520px</td>
+                <td>Rata kiri, maks 6–10 kata (2–3 baris), aksen 1–2 kata saja (tanpa stabilo blok).</td>
+              </tr>
+              <tr>
+                <td>Level 2 · Focal Stage</td>
+                <td>y: 560 – 1360px</td>
+                <td>1 ide visual per scene (diagram / UI / HP / komparasi), min. 35% ruang napas.</td>
+              </tr>
+              <tr>
+                <td>Bottom Safe Buffer</td>
+                <td>y: 1380 – 1920px</td>
+                <td>Kosong bersih (tanpa pill counter 01/06) agar tidak tabrakan dengan UI IG/FB.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="panel">
+          <h3>03 · Proporsi Warna (75% Tenang · 20% Struktur · 5% Aksen)</h3>
+          <div class="ratio-bar">
+            <div style="width:75%; background:#f5f6f3"></div>
+            <div style="width:20%; background:#10191b"></div>
+            <div style="width:5%; background:#f4b400"></div>
+          </div>
+          <div class="swatches">
+            <div class="sw"><div class="sw-chip" style="background:#f5f6f3"></div><div class="sw-name">Kertas</div><div class="sw-hex">#f5f6f3</div></div>
+            <div class="sw"><div class="sw-chip" style="background:#0d2b30"></div><div class="sw-name">Selat</div><div class="sw-hex">#0d2b30</div></div>
+            <div class="sw"><div class="sw-chip" style="background:#10191b"></div><div class="sw-name">Ink</div><div class="sw-hex">#10191b</div></div>
+            <div class="sw"><div class="sw-chip" style="background:#f4b400"></div><div class="sw-name">Kunyit</div><div class="sw-hex">#f4b400</div></div>
+          </div>
+        </div>
+
+        <div class="panel">
+          <h3>04 · Guardrail Anti-AI-Slop</h3>
+          <div class="do-dont">
+            <div class="dd-box do">
+              <div class="dd-head">✓ WAJIB DIJAGA</div>
+              <ul>
+                <li>• 1 scene = 1 visual utama, minimal 35% whitespace.</li>
+                <li>• Border hairline 1.5px, shadow tipis & rapi.</li>
+                <li>• Spring tenang (damping 22–26), bukan karet norak.</li>
+                <li>• 1 suara VO konsisten + micro-SFX halus.</li>
+              </ul>
+            </div>
+            <div class="dd-box dont">
+              <div class="dd-head">× DILARANG (AI GENERIC)</div>
+              <ul>
+                <li>• Partikel titik melayang, glow neon, spinner palsu.</li>
+                <li>• Pill-badge bertumpuk (counter 01/06, tag hiasan).</li>
+                <li>• Stabilo kuning berantakan di belakang teks.</li>
+                <li>• Foto diri founder / terlalu banyak kotak per scene.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- COL 3: DUAL THEME + TYPE SCALE -->
+      <div class="right-col">
+        <div class="panel">
+          <h3>05 · Tema Editorial (Light & Dark)</h3>
+          <div class="mini-pair">
+            <div class="mini-phone light">
+              <div>
+                <div class="mp-rail">
+                  <div class="mp-brand"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+CiAgPHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMwRDJCMzAiLz4KICA8cGF0aCBkPSJNMjcuNSAxNmg3djMyaC02LjZsLS4zLTMuMUMyNiA0Ny40IDIzLjUgNDguNiAyMC40IDQ4LjZjLTYgMC0xMC40LTUtMTAuNC0xMi4zUzE0LjQgMjQgMjAuNCAyNGMzIDAgNS41IDEuMSA3LjEgMy4zVjE2Wm0tNS4yIDI2LjVjMy4zIDAgNS40LTIuNiA1LjQtNi4ycy0yLjEtNi4yLTUuNC02LjItNS40IDIuNi01LjQgNi4yIDIuMSA2LjIgNS40IDYuMloiIGZpbGw9IiNFQUYzRjEiLz4KICA8cmVjdCB4PSI0MCIgeT0iNDAiIHdpZHRoPSI5IiBoZWlnaHQ9IjgiIHJ4PSIxLjUiIGZpbGw9IiNGNEI0MDAiLz4KPC9zdmc+Cg==" /><span>digimong.id</span></div>
+                  <span class="mp-dom">www.digimong.id</span>
+                </div>
+                <div class="mp-h">Default 80%:<br /><em>Kertas</em> Tenang</div>
+                <div class="mp-card">Untuk bedah website, demo UI, diagram, & edukasi yang enak dibaca.</div>
+              </div>
+              <div class="mp-foot">Light Editorial</div>
+            </div>
+            <div class="mini-phone dark">
+              <div>
+                <div class="mp-rail">
+                  <div class="mp-brand"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+CiAgPHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMwRDJCMzAiLz4KICA8cGF0aCBkPSJNMjcuNSAxNmg3djMyaC02LjZsLS4zLTMuMUMyNiA0Ny40IDIzLjUgNDguNiAyMC40IDQ4LjZjLTYgMC0xMC40LTUtMTAuNC0xMi4zUzE0LjQgMjQgMjAuNCAyNGMzIDAgNS41IDEuMSA3LjEgMy4zVjE2Wm0tNS4yIDI2LjVjMy4zIDAgNS40LTIuNiA1LjQtNi4ycy0yLjEtNi4yLTUuNC02LjItNS40IDIuNi01LjQgNi4yIDIuMSA2LjIgNS40IDYuMloiIGZpbGw9IiNFQUYzRjEiLz4KICA8cmVjdCB4PSI0MCIgeT0iNDAiIHdpZHRoPSI5IiBoZWlnaHQ9IjgiIHJ4PSIxLjUiIGZpbGw9IiNGNEI0MDAiLz4KPC9zdmc+Cg==" /><span>digimong.id</span></div>
+                  <span class="mp-dom">www.digimong.id</span>
+                </div>
+                <div class="mp-h">Aksen 20%:<br /><em>Selat</em> Tegas</div>
+                <div class="mp-card">
+                  Untuk hook pembuka atau penutup CTA yang berwibawa.
+                  <div class="mp-cta">Buka digimong.id →</div>
+                </div>
+              </div>
+              <div class="mp-foot">Dark Contrast</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel" style="flex:1">
+          <h3>06 · Skala Tipografi Resmi</h3>
+          <div class="type-spec">
+            <div class="ts-row">
+              <div class="ts-meta">Headline · Bricolage Grotesque 800 · 58–62px · -0.03em</div>
+              <div style="font-family:var(--font-display); font-size:32px; font-weight:800; letter-spacing:-0.03em; line-height:1.1">Website yang kerja.</div>
+            </div>
+            <div class="ts-row">
+              <div class="ts-meta">Card Title · Bricolage Grotesque 700 · 28–34px</div>
+              <div style="font-family:var(--font-display); font-size:24px; font-weight:700; letter-spacing:-0.02em">Harga tetap disepakati di awal</div>
+            </div>
+            <div class="ts-row">
+              <div class="ts-meta">Body / UI · Plus Jakarta Sans 500–600 · 21–24px</div>
+              <div style="font-size:18px; color:var(--ink-2); line-height:1.45">Diskusi langsung dengan saya (Jihat), progres terbuka lewat link preview.</div>
+            </div>
+            <div class="ts-row">
+              <div class="ts-meta">Kicker / Domain · Plus Jakarta Sans 600–700 · 16–20px</div>
+              <div style="font-size:15px; font-weight:700; letter-spacing:0.1em; color:var(--muted)">BEDAH KONVERSI · WWW.DIGIMONG.ID</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

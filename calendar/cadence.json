@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "brand": "digimong.id",
+  "timezone": "Asia/Jakarta",
+  "weeklyFrequency": 4,
+  "pillarTargetRatio": {
+    "bukti-kerja": 0.50,
+    "edukasi-ai": 0.30,
+    "penawaran": 0.20
+  },
+  "slots": [
+    {
+      "day": "Monday",
+      "dayId": "Senin",
+      "timeWib": "12:00",
+      "format": "reels",
+      "pillar": "bukti-kerja",
+      "funnel": "TOFU",
+      "contentType": "Myth-Busting / Problem Callout",
+      "platforms": ["instagram", "facebook"]
+    },
+    {
+      "day": "Wednesday",
+      "dayId": "Rabu",
+      "timeWib": "19:00",
+      "format": "carousel",
+      "pillar": "bukti-kerja",
+      "funnel": "MOFU",
+      "contentType": "Website Teardown / Checklist / Before-After",
+      "platforms": ["instagram", "facebook"]
+    },
+    {
+      "day": "Friday",
+      "dayId": "Jumat",
+      "timeWib": "12:00",
+      "format": "reels-or-carousel",
+      "pillar": "edukasi-ai",
+      "funnel": "TOFU-MOFU",
+      "contentType": "Build-in-Public & Demo Otomasi AI (Khusus /produk)",
+      "platforms": ["instagram", "facebook"]
+    },
+    {
+      "day": "Saturday",
+      "dayId": "Sabtu",
+      "timeWib": "10:30",
+      "format": "single-or-short-reels",
+      "pillar": "penawaran",
+      "funnel": "BOFU",
+      "contentType": "Transparansi Paket / FAQ / Simulasi HP",
+      "platforms": ["instagram", "facebook"]
+    }
+  ]
+}

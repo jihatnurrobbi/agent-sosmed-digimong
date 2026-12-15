@@ -1,0 +1,64 @@
+{
+  "title": "Contoh Template Faceless Motion Reels — digimong.id",
+  "outputDir": "../tmp/smoke-reel",
+  "outputFile": "reel.mp4",
+  "coverTimeMs": 700,
+  "scenes": [
+    {
+      "type": "hook",
+      "theme": "selat",
+      "durationSec": 2.6,
+      "badge": "HOOK",
+      "eyebrow": "REALITA WEBSITE BISNIS",
+      "headline": "Website Anda **bekerja**, atau cuma pajangan?",
+      "subheadline": "Dalam 5 detik di HP, calon klien langsung putuskan: percaya atau pergi.",
+      "caption": "Cek 1 hal ini sebelum bikin atau rombak website."
+    },
+    {
+      "type": "before-after",
+      "theme": "kertas",
+      "durationSec": 3.4,
+      "badge": "BEDAH ALUR",
+      "eyebrow": "BEDANYA TERLIHAT JELAS",
+      "headline": "Bukan soal ramai hiasan",
+      "before": {
+        "tag": "PAJANGAN",
+        "title": "Lambat & bikin bingung",
+        "points": ["Pengunjung harus cari sendiri cara pesan"]
+      },
+      "after": {
+        "tag": "BEKERJA",
+        "title": "Runtut sampai chat masuk",
+        "points": ["Tawaran jelas, ringan di HP, CTA siap klik"]
+      },
+      "caption": "Website yang kerja menjawab keraguan calon klien sejak layar pertama."
+    },
+    {
+      "type": "phone-demo",
+      "theme": "selat",
+      "durationSec": 3.2,
+      "badge": "BUKTI NYATA",
+      "headline": "Lihat simulasi **langsung di HP**",
+      "phone": {
+        "url": "www.digimong.id",
+        "badge": "Ringan di HP",
+        "heroTitle": "Website yang **kerja**",
+        "heroSub": "5 paket jelas mulai Rp750 rb, harga tetap sebelum mulai.",
+        "ctaLabel": "Kirim Pesan WhatsApp",
+        "waBubble": "Halo, saya sudah coba demonya dan mau diskusi paket website."
+      },
+      "caption": "Langsung diskusi dengan saya (Jihat), tanpa perantara."
+    },
+    {
+      "type": "cta",
+      "theme": "selat",
+      "durationSec": 2.4,
+      "badge": "COBA DEMO",
+      "eyebrow": "DIGIMONG.ID",
+      "headline": "Website yang **kerja**, bukan cuma pajangan.",
+      "subheadline": "Coba simulasi HP dengan nama usaha Anda sekarang.",
+      "ctaButton": "www.digimong.id",
+      "ctaNote": "Simpan Reels ini · Link demo ada di bio @digimong.id"
+    }
+  ]
+}

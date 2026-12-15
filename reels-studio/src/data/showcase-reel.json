@@ -1,0 +1,142 @@
+{
+  "title": "Editorial Master Reference Reel — digimong.id",
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+8%",
+  "fps": 30,
+  "bgmSrc": "sfx/bgm-soft.mp3",
+  "bgmVolume": 0.17,
+  "scenes": [
+    {
+      "id": "s1-peta",
+      "theme": "kertas",
+      "kind": "radial-hub",
+      "kicker": "ARSITEKTUR LAYANAN",
+      "headline": "Peta website yang **bekerja** untuk bisnis Anda.",
+      "voiceover": "Ini peta website yang benar-benar kerja untuk bisnis Anda.",
+      "durationInFrames": 115,
+      "radial": {
+        "centerLabel": "digimong.id",
+        "subtitle": "5 Paket + Rawat",
+        "nodes": [
+          { "label": "Landing Page", "icon": "zap" },
+          { "label": "Siap Iklan", "icon": "chart" },
+          { "label": "Company Profile", "icon": "globe" },
+          { "label": "Toko Online", "icon": "shopping" },
+          { "label": "Web App", "icon": "layers" },
+          { "label": "Perawatan", "icon": "wrench" }
+        ]
+      }
+    },
+    {
+      "id": "s2-paket",
+      "theme": "kertas",
+      "kind": "slot-grid",
+      "kicker": "STRUKTUR PAKET",
+      "headline": "Disusun dari tujuan bisnis, harga **transparan** di awal.",
+      "voiceover": "Semua disusun dari tujuan bisnis, dengan harga transparan sejak awal.",
+      "durationInFrames": 130,
+      "slotGrid": {
+        "headerLeft": "PILIH SESUAI TARGET",
+        "headerRight": "Harga tetap sebelum mulai",
+        "items": [
+          { "label": "Landing Page", "sub": "Mulai Rp750 rb", "icon": "zap" },
+          { "label": "Siap Iklan", "sub": "Mulai Rp1,25 jt", "icon": "globe" },
+          { "label": "Company Profile", "sub": "Mulai Rp2 jt", "icon": "building" },
+          { "label": "Toko Online", "sub": "Mulai Rp3 jt", "icon": "shopping" },
+          { "label": "Web App Khusus", "sub": "Diskusi dulu", "icon": "cpu", "accent": "#f4b400" },
+          { "label": "Perawatan", "sub": "Rp150 rb / bln", "icon": "shield" }
+        ]
+      }
+    },
+    {
+      "id": "s3-bedah",
+      "theme": "kertas",
+      "kind": "saas-card",
+      "kicker": "PERBANDINGAN",
+      "headline": "Bedanya pajangan dan website yang **menghasilkan**.",
+      "voiceover": "Ini bedanya website yang cuma jadi pajangan dengan website yang menghasilkan.",
+      "durationInFrames": 125,
+      "saasCard": {
+        "moduleTitle": "Bedah Konversi",
+        "moduleMeta": "Tampilan HP",
+        "tabs": ["Kecepatan", "Alur Pesan", "Tombol CTA"],
+        "activeTabTimeline": [0, 1, 2],
+        "variant": "before-after",
+        "beforeAfter": {
+          "beforeTag": "WEBSITE PAJANGAN",
+          "beforeTitle": "Calon klien pergi dalam 5 detik",
+          "beforePoints": [
+            "Berat dibuka di HP dan alur membingungkan",
+            "Tidak ada jalur jelas untuk tanya atau pesan"
+          ],
+          "afterTag": "WEBSITE YANG KERJA",
+          "afterTitle": "Runtut dari kenal sampai chat masuk",
+          "afterPoints": [
+            "Ringan di HP, tawaran jelas di layar pertama",
+            "Setiap klik tombol langsung mengarah ke WhatsApp"
+          ]
+        }
+      }
+    },
+    {
+      "id": "s4-revisi",
+      "theme": "kertas",
+      "kind": "saas-card",
+      "kicker": "ALUR KERJA",
+      "headline": "Progres terbuka, langsung **tanpa perantara** admin.",
+      "voiceover": "Progresnya terbuka lewat link preview, dan langsung diskusi dengan saya tanpa perantara admin.",
+      "durationInFrames": 135,
+      "saasCard": {
+        "moduleTitle": "Pratinjau & Revisi",
+        "moduleMeta": "Maks. 2x revisi",
+        "tabs": ["Bedah Tujuan", "Harga Tetap", "Preview", "Tayang"],
+        "activeTabTimeline": [0, 1, 2, 3],
+        "variant": "cursor-approve",
+        "approval": {
+          "cardTitle": "Link Preview Progres",
+          "cardText": "Cek langsung di HP Anda, masukan dibahas langsung bersama saya (Jihat).",
+          "targetLabel": "Anda",
+          "buttonLabel": "Setujui & Tayang",
+          "approvedLabel": "Siap Tayang"
+        }
+      }
+    },
+    {
+      "id": "s5-demo",
+      "theme": "kertas",
+      "kind": "phone-showcase",
+      "kicker": "BUKTI LANGSUNG",
+      "headline": "Lihat sendiri **simulasi HP** sebelum mulai.",
+      "voiceover": "Anda bahkan bisa coba simulasi tampilannya di HP dengan nama usaha sendiri sebelum mulai.",
+      "durationInFrames": 120,
+      "phone": {
+        "url": "www.digimong.id",
+        "badge": "Simulasi Interaktif",
+        "heroTitle": "Website yang kerja, bukan cuma pajangan.",
+        "heroSub": "Ketik nama bisnis Anda dan lihat langsung simulasi alurnya di HP.",
+        "ctaLabel": "Diskusi Paket via WhatsApp",
+        "waHeader": "WhatsApp Masuk · Baru saja",
+        "waMessage": "Halo Jihat, saya sudah coba simulasi HP dan mau diskusi paket Landing page siap iklan."
+      }
+    },
+    {
+      "id": "s6-cta",
+      "theme": "selat",
+      "kind": "cta-card",
+      "kicker": "LANGKAH BERIKUTNYA",
+      "headline": "Coba demonya sekarang di **digimong.id**.",
+      "voiceover": "Coba demonya sekarang di digimong titik i d, linknya ada di bio.",
+      "durationInFrames": 110,
+      "cta": {
+        "cardTitle": "digimong.id",
+        "bullets": [
+          "Simulasi HP interaktif dengan nama bisnis Anda",
+          "Harga tetap disepakati sebelum mulai (DP 50%)",
+          "Melayani 100% online seluruh Indonesia"
+        ],
+        "buttonText": "Buka www.digimong.id",
+        "subNote": "Link simulasi tersedia di bio @digimong.id"
+      }
+    }
+  ]
+}

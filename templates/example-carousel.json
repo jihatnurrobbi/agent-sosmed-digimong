@@ -1,0 +1,67 @@
+{
+  "title": "Contoh Template Carousel — digimong.id",
+  "format": "portrait",
+  "outputDir": "../tmp/smoke-carousel",
+  "slides": [
+    {
+      "type": "cover",
+      "theme": "selat",
+      "eyebrow": "BEDAH WEBSITE",
+      "headline": "Punya website, tapi **nol chat masuk**?",
+      "subheadline": "Masalahnya jarang di desain. Biasanya di alur 5 detik pertama saat dibuka di HP."
+    },
+    {
+      "type": "before-after",
+      "theme": "kertas",
+      "eyebrow": "PERBANDINGAN NYATA",
+      "headline": "Website pajangan vs **website yang kerja**",
+      "before": {
+        "tag": "WEBSITE PAJANGAN",
+        "title": "Calon klien bingung harus klik apa",
+        "points": [
+          "Loading berat di HP & teks penuh jargon",
+          "Harga tidak jelas, tombol WA tersembunyi",
+          "Berhenti di tampilan tanpa alur konversi"
+        ]
+      },
+      "after": {
+        "tag": "WEBSITE YANG KERJA",
+        "title": "Runtut dari buka di HP sampai pesan",
+        "points": [
+          "Ringan di ponsel, tawaran langsung jelas",
+          "Struktur pesan menjawab keraguan klien",
+          "Tombol WhatsApp & alur order langsung siap"
+        ]
+      }
+    },
+    {
+      "type": "phone-demo",
+      "theme": "kertas",
+      "eyebrow": "SIMULASI DI HP",
+      "headline": "Biar calon klien **lihat hasilnya** sebelum chat",
+      "subheadline": "Di digimong.id, pengunjung bisa langsung coba simulasi website dengan nama usahanya sendiri.",
+      "bullets": [
+        "Langsung diskusi bersama saya (Jihat), tanpa admin perantara",
+        "Harga tetap disepakati di awal sebelum mulai",
+        "Preview progres terbuka + revisi hingga 2x"
+      ],
+      "phone": {
+        "url": "www.digimong.id",
+        "badge": "Cepat di HP",
+        "heroTitle": "Website yang **kerja**, bukan cuma pajangan.",
+        "heroSub": "Dari landing page Rp750 rb hingga web app khusus.",
+        "ctaLabel": "Diskusi Paket via WhatsApp",
+        "waBubble": "Halo Jihat, saya mau diskusi paket Landing page siap iklan untuk bisnis saya."
+      }
+    },
+    {
+      "type": "cta",
+      "theme": "selat",
+      "eyebrow": "LANGKAH BERIKUTNYA",
+      "headline": "Mau cek cocoknya paket yang mana untuk **bisnis Anda**?",
+      "subheadline": "Coba simulasi HP gratis dulu — kalau cocok, kita bedah tujuan bisnisnya bersama.",
+      "ctaButton": "Buka www.digimong.id",
+      "ctaNote": "Batam, Kepulauan Riau · Melayani 100% online seluruh Indonesia"
+    }
+  ]
+}
