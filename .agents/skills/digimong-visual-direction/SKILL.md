@@ -14,7 +14,7 @@ Use this skill whenever planning, copywriting, art-directing, generating, compos
 ## 1. Mandatory Pre-Production Review Gate (`DEC-028`)
 
 - **DEFAULT RULE:** NEVER call `image_gen` or generate final visuals before the founder reviews and approves:
-  1. `brief.md` (angle, funnel stage, dynamic slide count justification)
+  1. `brief.md` (angle, funnel stage, **2–3 high-tension hot/curiosity hook options `H1`–`H5` per `DEC-033`**, dynamic slide count justification)
   2. Exact slide-by-slide copy (verified against Anti-Crowding Budget)
   3. Pinterest-grade Visual Metaphor concept per slide
   4. Text color preset (`Preset 1–4`) & CTA Mode (`Mode A: A1/A2` vs `Mode B: Integrated Pill`)

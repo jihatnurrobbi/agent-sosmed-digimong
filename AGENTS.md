@@ -27,8 +27,8 @@ npm run memory:boot
 | Peran | File SOP | Rekomendasi Provider / Model | Output Utama |
 | :--- | :--- | :--- | :--- |
 | **Social Media Lead (Orchestrator)** | `AGENTS.md` | Antigravity (Gemini 4) / Claude Opus 5.5 | Terima brief founder, **tahan di Review Gate #1**, delegasi tugas, preview & minta approval, update global memory |
-| **Trend & Audience Researcher** | `agents/researcher.md` | Antigravity (Gemini 4) + Web Search | Laporan riset tren, angle konten, kompetitor, keyword IG SEO & hashtag di `research/` |
-| **Strategist & Copywriter** | `agents/copywriter.md` | Claude Sonnet 5.5 / Opus 5.5 | `brief.md`, hitungan slide ideal, konsep Pinterest Visual Metaphor, pilihan Mode CTA (`A1`/`A2`/`B`), `copy.json` IG & FB terpisah, slide copy & script Reels |
+| **Trend & Audience Researcher** | `agents/researcher.md` | Antigravity (Gemini 4) + Web Search | Laporan riset tren & friksi panas nyata (`DEC-033`), 2–3 opsi Hook hot/penasaran per ide, kompetitor, keyword IG SEO & hashtag di `research/` |
+| **Strategist & Copywriter** | `agents/copywriter.md` | Claude Sonnet 5.5 / Opus 5.5 | `brief.md` (2–3 opsi Hook hot/penasaran `H1`–`H5`, poin isi kena `DEC-033`, hitungan slide utuh, Pinterest Visual Metaphor, Mode CTA `A1`/`A2`/`B`), `copy.json` IG & FB terpisah, slide copy & script Reels |
 | **Visual & Reels Producer** | `agents/visual-reels-producer.md` | **Adaptive Hybrid:** Codex native `image_gen.imagegen` (art/foto metafora) + `tools/brand-frame.mjs` (logo resmi `L1` & CTA presisi) + Remotion Reels | Slide Feed/Carousel `1080×1350` PNG & Faceless Motion Reels `1080×1920` MP4 |
 | **QA & Brand Guardian** | `agents/qa-guardian.md` | Claude Haiku 5.5 / OpenCode *(hemat token)* | Validasi checklist guardrails brand, anti-crowding, logo resmi `digimong.id`, CTA WA `0878-9407-2115`, typo, rasio, safe-zone Reels → `qa-report.md` |
 | **Publisher & Analyst** | `agents/publisher.md` | **Metricool MCP** (`https://ai.metricool.com/mcp`) *(utama)* / Meta Graph API adapter | Jadwalkan ke IG `@digimong.id` & FB Page, simpan log & tarik insights mingguan |

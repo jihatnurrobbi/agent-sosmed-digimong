@@ -11,6 +11,12 @@
 ## Aturan Emas Penulisan `digimong.id`
 - Nama brand selalu **`digimong.id`** (huruf kecil). Nomor WA resmi format visual: **`0878-9407-2115`** (`6287894072115`), jam respons **`08.00–22.00 WIB`**, web **`www.digimong.id`**.
 - Gaya: praktisi langsung, tajam di hook, jujur & transparan di harga/proses — **DILARANG mencantumkan nama pribadi founder maupun nama kota di bio/caption/script sosmed (`DEC-019`)**; tampil hangat atas nama `digimong.id`.
+- **High-Tension Hook & Relatable Script Punch (`DEC-033` — WAJIB!):**
+  - **Anti-Datar & Anti-Makalah:** Jujur (`DEC-015`) ≠ membosankan! Setiap Hook Slide 01 / 3 detik pertama Reels **WAJIB mengundang atensi, *hot*/menggigit, super *relate*, dan membangun *Curiosity Gap*** menggunakan salah satu dari 5 rumus **`H1`–`H5`** di `brand/script-playbook.md` (*Hot Take*, *Pain-Shock Relatable*, *Open-Loop Curiosity*, *Direct Contrast*, *Real Risk Trigger*).
+  - **Sediakan 2–3 Opsi Hook Panas di `brief.md`:** Tampilkan 2–3 variasi Hook terkuat di tahap `brief_review` agar founder bisa memilih yang paling nendang.
+  - **Curiosity Bridge (Slide 01 → Slide 02):** Pastikan Hook membuka rasa penasaran/tensi yang langsung dijawab dengan tamparan fakta di Slide 02 — jangan biarkan Slide 01 berdiri datar tanpa dorongan geser!
+  - **Poin Isi Wajib Kena (Zero Nasihat Buku Teks):** Setiap slide isi (`02`..`N-1`) atau beat Reels wajib berisi **sebab konkret, konflik nyata, kontras tajam, atau langkah spesifik** — DILARANG frasa normatif klise (*"buat tampilan menarik"*, *"tingkatkan kepercayaan pelanggan"*).
+  - **Wajib Lolos 4-Point Gut-Check:** (1) Panas & bikin penasaran <1 dtk? (2) Relate *"ini usaha saya banget"*? (3) Tiap poin isi ngena & konkret? (4) 100% faktual bebas clickbait bohong (`DEC-015`)?
 - **Anti-AI-Cliché:** Dilarang membuka dengan *"Di era digital saat ini..."*, *"Tahukah Anda?"*, *"Yuk simak!"*, *"Mari kita bahas bersama..."*. Langsung mulai dari realita tajam, konflik nyata, atau observasi spesifik.
 - **Pemisahan Narasi AI:**
   - Pilar **Jasa Website**: 0% jargon tech stack / 0% jualan AI. Fokus pada konversi, kecepatan buka di HP, kredibilitas, & leads.
@@ -32,7 +38,7 @@
 4. **Pinterest-Grade Visual Metaphor:** Rancang **1 objek/adegan metafora tunggal yang cerdas & bermakna** per slide konten (bukan properti ramai bertumpuk, bukan klise HP/laptop terus-menerus).
 
 ## Output Wajib per Konten (`content/YYYY-MM-DD-<slug>/`)
-1. **`brief.md`**: pilar, jenis konten (dari 6 matriks `script-playbook.md`), tahap funnel (`TOFU`/`MOFU`/`BOFU`), tipe hook (3-in-1), formula copywriting (`PAS`/`BAB`/`AIDA`/`HSO`/`4P`/`Myth-Truth`), **hitungan jumlah slide & rasionalisasi pacing**, **konsep Pinterest Visual Metaphor per slide**, preset warna teks (`Preset 1–4`), **pilihan Mode Produksi (`full-imagegen` vs `adaptive-hybrid`) + Sistem Font `T2 · Hybrid Cover+Calm`** (`DEC-032`: Cover ≤4 kata = `Barlow Condensed 800` ALL-CAPS lega; Slide Isi & CTA = `Bricolage Grotesque ExtraBold` Sentence Case + `Plus Jakarta Sans`), **pilihan Mode CTA (`A1`/`A2`/`B`)**, & kebutuhan footage/aset visual.
+1. **`brief.md`**: pilar, jenis konten (dari 6 matriks `script-playbook.md`), tahap funnel (`TOFU`/`MOFU`/`BOFU`), **2–3 opsi Hook Hot & Penasaran (`H1`–`H5` — `DEC-033`) + pilihan utama**, formula copywriting (`PAS`/`BAB`/`AIDA`/`HSO`/`4P`/`Myth-Truth`), **hitungan jumlah slide & alur poin isi yang kena**, **konsep Pinterest Visual Metaphor per slide**, preset warna teks (`Preset 1–4`), **pilihan Mode Produksi (`full-imagegen` vs `adaptive-hybrid`) + Sistem Font `T2 · Hybrid Cover+Calm`** (`DEC-032`), **pilihan Mode CTA (`A1`/`A2`/`B`)**, & kebutuhan footage/aset visual.
 2. **`copy.json`**:
    ```json
    {

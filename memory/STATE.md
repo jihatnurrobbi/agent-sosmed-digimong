@@ -1,11 +1,12 @@
 # Global State — digimong.id Social Media Team
 
-> **Last Updated:** 2026-12-15 17:14 WIB
+> **Last Updated:** 2026-12-15 17:29 WIB
 > **Updated By:** lead-orchestrator
 > **Active Phase:** Phase 1 Pre-Production 100% COMPLETE — Ready for Live IG Rebrand & Batch 1 / 3 Pinned Posts Production
 
 ## 1. Fokus Saat Ini
-- **Upgrade Sistem Kerja & Visual Direction v4 (`DEC-028` – `DEC-032`):**
+- **Upgrade Sistem Kerja, Riset/Script & Visual Direction v4 (`DEC-028` – `DEC-033`):**
+  - **High-Tension Hook & Relatable Script Punch (`DEC-033`):** Riset & script wajib menggali friksi hangat nyata pebisnis, memakai Hook yang **hot, mengundang atensi, & memicu *Curiosity Gap*** (5 rumus `H1`–`H5` di `brand/script-playbook.md`, sajikan 2–3 opsi Hook di `brief.md`), serta poin isi yang tajam/konkret (0% judul datar/makalah, tetap 100% faktual bebas clickbait bohong `DEC-015`).
   - **Pre-Production Review Gate (`DEC-028` · DEFAULT WAJIB):** Setiap konten berhenti di tahap `brief_review` (`brief.md`, jumlah slide ideal, copy ultra-hemat per slide, konsep Visual Metaphor, preset warna, mode produksi `Full AI ImageGen` / `Adaptive Hybrid`, mode CTA, & `copy.json`) untuk direview founder **sebelum** generate gambar/video, kecuali ada perintah eksplisit *"langsung sampai selesai semua"*.
   - **Ultra-Minimalist Visual Copy Standard (`DEC-031` · Lintas Feed, Carousel, CTA, Story, & Reels):** ZERO filler & ZERO over-explaining di visual — slide konten ideal ≤12 kata (default Headline saja + 1 Visual Metaphor), slide CTA `A1`/`A2` HANYA 4 elemen bersih (Logo `digimong.id`, 1 Headline 4–6 kata, WA `0878-9407-2115`, `www.digimong.id`; tanpa eyebrow, tanpa paragraf sub-teks, tanpa jam buka, tanpa link kedua — semua detail masuk ke Caption!).
   - **Dual Production Modes & Typography System `T2 · Hybrid Cover+Calm` (`DEC-032`):** Dukung **Mode 1 `Full AI ImageGen`** (100% Codex `image_gen.imagegen` dengan acuan `brand/feed-v4-references/` & `brand/logo-pack/`) DAN **Mode 2 `Adaptive Hybrid`** (`image_gen` + `tools/brand-frame.mjs`, tetap anti-kaku). **Standar Font `T2` (berbasis riset NN/g):** Slide 01 Cover Hook (≤4 kata) = **`Barlow Condensed 800` ALL-CAPS lega** (stop-scroll instan, hindari *Anton* sempit); Slide Isi (`02`..`N-1`) & CTA (`A1`/`A2`) = **`Bricolage Grotesque ExtraBold` Sentence Case + `Plus Jakarta Sans`** rata kiri (+10–15% lebih nyaman dibaca); Logo `digimong.id` tetap `Bricolage Grotesque 800` + titik Kunyit.

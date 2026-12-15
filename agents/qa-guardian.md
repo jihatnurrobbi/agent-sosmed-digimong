@@ -8,9 +8,10 @@
 3. Semua file di `content/<slug>/` (`brief.md`, `copy.json`, `carousel.json` / `reel.json`, daftar & visual file `assets/`)
 
 ## Checklist Audit Wajib (PASS / FAIL)
-1. **Identitas & Penulisan Brand:**
+1. **Identitas, Penulisan Brand & Daya Pukul Hook/Isi (`DEC-033`):**
    - Semua penulisan brand persis `digimong.id` (huruf kecil).
    - Sudut pandang `"saya"` & `"Anda"`, hangat dan lugas tanpa gaya agency besar atau bahasa AI klise.
+   - **Audit Hook & Poin Isi (`DEC-033`):** Cek apakah Hook Slide 01 / 3 detik pertama Reels benar-benar **mengundang atensi, *hot*/tajam, *relate*, & menimbulkan *Curiosity Gap*** (bukan judul artikel/makalah yang datar!) dan apakah setiap poin isi terasa **kena & konkret** (bukan nasihat umum klise). Jika Hook datar/membosankan → tandai **`REVISE`**!
 2. **Pemisahan Narasi AI (CRITICAL — `DEC-003`):**
    - Jika `pillar` adalah `bukti-kerja` atau `penawaran` jasa web → pastikan **ZERO** jargon framework/tech stack dan **ZERO** embel-embel "pakai AI".
    - Jika `pillar` adalah `edukasi-ai` → pastikan CTA mengarah ke E-Course AI / Produk Digital (DOKU).

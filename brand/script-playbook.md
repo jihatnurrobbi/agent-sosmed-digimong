@@ -17,15 +17,23 @@ Di algoritma Instagram & Facebook Reels 2025–2026, 3 sinyal ranking terkuat ad
 | **4. PAYOFF / BUKTI** | `24–30 dtk` | Tunjukkan hasil konkret atau simulasi nyatanya | Tutup *open loop* dari Hook (mis. tampilkan tampilan HP rapi + bubble chat WA masuk, atau hasil otomasi nyata). |
 | **5. CTA (1 Aksi Jelas)** | `30–36 dtk` | Arahkan 1 tindakan spesifik sesuai tahap funnel | **Pilih 1 CTA saja**, jangan menumpuk "like, komen, share, save, klik bio" sekaligus! |
 
-### A. 5 Tipe Hook Siap Pakai untuk `digimong.id`
+### A. 5 Rumus Hook "Hot, Relate & Bikin Penasaran" (`DEC-033` — Anti-Datar & Anti-Clickbait Palsu)
 
-| Tipe Hook | Kapan Dipakai | Contoh Pilar Jasa Website *(0% bahas AI)* | Contoh Pilar E-Course AI *(Khusus `/produk`)* |
+> **Prinsip Emas (`DEC-033`):** **Jujur (`DEC-015`) ≠ Datar/Sopan/Membosankan!** Jangan pernah menulis hook seperti judul artikel/makalah (*"Pentingnya Website untuk Bisnis"*). Setiap hook wajib punya **tensinya sendiri** — menyentil realita pahit yang super *relate*, berani/panas (*hot*), dan meninggalkan **Curiosity Gap** agar orang **terpaksa berhenti scroll & geser ke Slide 02 / lanjut menonton**!
+
+| Kode & Rumus Hook | Psikologi Pemicu | Contoh Hook Pendek Cover (`≤4 kata` untuk `T2`) / Verbal 3 Detik (Jasa Web · 0% AI) | Contoh Pilar E-Course AI *(Khusus `/produk`)* |
 | :--- | :--- | :--- | :--- |
-| **1. Problem Callout** *(Pain langsung)* | TOFU / Bedah masalah | *"Iklan sudah jalan jutaan, tapi pengunjung keluar sebelum sempat baca penawaran Anda."* | *"Tiap malam masih rekap orderan satu-satu di Google Sheets sampai lewat jam 10?"* |
-| **2. Contrast / Before–After** *(Visual kuat)* | TOFU & MOFU / Teardown | *"Dua bisnis jualan produk yang sama. Yang satu cuma jadi pajangan, yang satu rutin terima chat WA."* | *"Dulu butuh 2 jam buat laporan harian. Setelah pasang alur otomatis ini, selesai 3 menit."* |
-| **3. Contrarian / Myth-Bust** *(Pemicu komentar)* | TOFU / Edukasi B2B | *"Punya website mahal percuma kalau dibuka dari HP masih bikin calon klien bingung."* | *"Belajar AI buat kerja tidak harus jago coding dari nol."* |
-| **4. Teardown / Audit** *(Authority)* | MOFU / Bukti kerja | *"Saya bedah kenapa landing page jasa ini kehilangan calon klien di 3 detik pertama."* | *"Ini cara saya menyambungkan Google Sheets jadi web app kecil tanpa sewa software bulanan."* |
-| **5. Outcome-First** *(Penawaran / Demo)* | BOFU / Demo | *"Ini bentuk halaman siap iklan yang langsung menuntun pengunjung klik tombol WhatsApp."* | *"Lihat hasil mini web app pencatat stok yang bisa Anda rakit sendiri sore ini."* |
+| **H1 · Hot Take / Sentilan Berani** *(Contrarian)* | Mengganggu asumsi umum → orang spontan penasaran *"Hah, serius?"* | • Cover: **`JANGAN BIKIN WEBSITE DULU.`** *(S2: Kalau alur jualannya sendiri masih bikin bingung.)*<br>• Cover: **`IKLAN ANDA TIDAK SALAH.`** *(S2: Halamannya yang mengusir pembeli.)* | • **`STOP REKAP MANUAL.`** *(S2: Google Sheets bisa kerja sendiri.)* |
+| **H2 · Pain-Shock Relatable** *(Tamparan Realita)* | Menyentuh luka harian persis seperti yang sedang dialami → *"Ini bisnis saya banget!"* | • Cover: **`CHAT RAMAI. CLOSING TIPIS.`**<br>• Cover: **`DI-GHOSTING HABIS TANYA HARGA?`**<br>• Verbal: *"Admin balas puluhan chat tiap hari, tapi hampir semua hilang setelah dengar harga."* | • **`JAM 10 MALAM MASIH REKAP?`** |
+| **H3 · Open-Loop Curiosity Gap** *(Penasaran Akut)* | Membuka celah info yang cuma terjawab jika geser/nonton sampai tuntas | • Cover: **`1 ALASAN KLIEN BATAL CHAT.`**<br>• Cover: **`YANG DICEK SEBELUM TRANSFER.`**<br>• Cover: **`BOCOR DI 3 DETIK PERTAMA.`** | • **`1 TRIK GOOGLE SHEETS INI.`** *(ubah tabel jadi web app kecil)* |
+| **H4 · Direct Contrast** *(Benturan Ekstrem)* | Dua realita kontras berdampingan langsung memancing perbandingan | • Cover: **`PRODUK SAMA. HARGA BEDA 2X.`** *(persepsi brand)*<br>• Cover: **`LAHAN SEWA VS RUMAH SENDIRI.`** | • **`2 JAM JADI 3 MENIT.`** *(demo nyata alur kerja)* |
+| **H5 · Real Risk / Fear Trigger** *(Risiko Nyata)* | Mengangkat ancaman operasional riil yang sering diremehkan pebisnis | • Cover: **`KALAU IG DIBATASI BESOK?`**<br>• Cover: **`AKUN PALSU TIRU BRAND ANDA.`**<br>• Cover: **`NOMOR WA ADMIN DIBLOKIR?`** | • **`STOK SELISIH TIAP BULAN?`** |
+
+#### Uji Kena Wajib (*4-Point Gut-Check* — Sebelum Brief Diserahkan ke Founder)
+1. **Uji Panas & Atensi (<1 Detik):** Apakah Hook bikin jempol berhenti & muncul pertanyaan di kepala penonton (*"Kenapa?" / "Kok bisa?" / "Yang mana?"*)? Jika terdengar seperti judul buku/artikel normatif → **TULIS ULANG!**
+2. **Uji Relate Nyata:** Apakah pemilik usaha/admin langsung merasa *"Aduh, ini kejadian banget di usaha saya"*?
+3. **Uji Kena di Poin Isi (*Zero Nasihat Klise*):** Setiap slide isi (`02`..`N-1`) atau beat Reels wajib berisi **sebab konkret, kontras nyata, atau langkah tajam** — DILARANG isi klise seperti *"buat tampilan menarik"*, *"tingkatkan kualitas layanan"*, atau *"bangun kepercayaan"*.
+4. **Uji Fakta (`DEC-015`):** Tetap 100% jujur & faktual — **panas di realita & sudut pandang, BUKAN bohong di janji** (tetap 0% *"auto closing"*, *"omzet meledak"*, atau angka fiktif).
 
 ### B. 6 Formula Persuasi & Storytelling DI DALAM Script (Isi dari `HOOK – ISI – CTA`)
 
