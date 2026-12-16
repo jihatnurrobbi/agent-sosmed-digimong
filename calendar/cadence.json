@@ -1,11 +1,18 @@
 {
-  "version": 1,
-  "brand": "digimong.id",
+  "version": 2,
   "timezone": "Asia/Jakarta",
+  "brand": "digimong.id",
   "weeklyFrequency": 4,
+  "reelsPaused": true,
+  "reelsPauseReason": "Reels ditunda sementara hingga founder menetapkan aturan dan konsep style design Reels (DEC-041). Fokus 100% Feed Single & Feed Carousel 4:5.",
+  "batchingMode": "mini-batch-2x-weekly",
+  "cronSchedule": {
+    "insightsCron": "Sunday 19:30 WIB",
+    "researchPipelineCron": "Monday & Thursday 09:00 WIB (2 konten per batch, WIP limit aktif)"
+  },
   "pillarTargetRatio": {
     "bukti-kerja": 0.50,
-    "edukasi-ai": 0.30,
+    "edukasi-ai-dan-insight-ig": 0.30,
     "penawaran": 0.20
   },
   "slots": [
@@ -13,40 +20,48 @@
       "day": "Monday",
       "dayId": "Senin",
       "timeWib": "12:00",
-      "format": "reels",
+      "batch": "Batch 1 (Senin 09:00)",
+      "format": "carousel",
+      "recommendedVisualStyle": "M1 atau M2",
       "pillar": "bukti-kerja",
       "funnel": "TOFU",
-      "contentType": "Myth-Busting / Problem Callout",
+      "contentType": "Opini Tajam / Problem Callout / Myth-Busting",
       "platforms": ["instagram", "facebook"]
     },
     {
       "day": "Wednesday",
       "dayId": "Rabu",
       "timeWib": "19:00",
+      "batch": "Batch 1 (Senin 09:00)",
       "format": "carousel",
+      "recommendedVisualStyle": "M2 (Metaphor Cover + Topical Inner)",
       "pillar": "bukti-kerja",
       "funnel": "MOFU",
-      "contentType": "Website Teardown / Checklist / Before-After",
+      "contentType": "Bedah Kasus / Mekanisme Nyata / Checklist / Before-After",
       "platforms": ["instagram", "facebook"]
     },
     {
       "day": "Friday",
       "dayId": "Jumat",
       "timeWib": "12:00",
-      "format": "reels-or-carousel",
-      "pillar": "edukasi-ai",
+      "batch": "Batch 2 (Kamis 09:00)",
+      "format": "single-or-carousel",
+      "recommendedVisualStyle": "Single Editorial atau M1",
+      "pillar": "edukasi-ai-dan-insight-ig",
       "funnel": "TOFU-MOFU",
-      "contentType": "Build-in-Public & Demo Otomasi AI (Khusus /produk)",
+      "contentType": "Insight Bebas Instagram-Native (DEC-039) / Psikologi Pembeli / AI & Digital Praktis",
       "platforms": ["instagram", "facebook"]
     },
     {
       "day": "Saturday",
       "dayId": "Sabtu",
       "timeWib": "10:30",
-      "format": "single-or-short-reels",
+      "batch": "Batch 2 (Kamis 09:00)",
+      "format": "single-or-carousel",
+      "recommendedVisualStyle": "Single Editorial atau M2",
       "pillar": "penawaran",
       "funnel": "BOFU",
-      "contentType": "Transparansi Paket / FAQ / Simulasi HP",
+      "contentType": "Transparansi Proses / FAQ / Pembanding Keputusan",
       "platforms": ["instagram", "facebook"]
     }
   ]

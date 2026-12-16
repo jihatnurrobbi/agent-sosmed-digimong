@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "maxMessages": 15,
+  "messages": [
+    {
+      "id": "tg-1797434928667-eab888",
+      "timestampWib": "2026-12-16 22:28 WIB",
+      "role": "founder",
+      "sourceType": "text",
+      "content": "halo"
+    },
+    {
+      "id": "reply-tg-1797434928667-eab888",
+      "timestampWib": "2026-12-16 22:33 WIB",
+      "role": "agent",
+      "sourceType": "telegram_reply",
+      "content": "Konfirmasi koneksi 2-arah Telegram ke Agent T3 Code digimong.id aktif + ringkasan status (0 antrean QC, 2 Carousel terjadwal di Metricool, fokus Feed Single & Carousel 4:5, cron berikutnya Kamis 09:00 WIB) + ajakan memilih perintah berikutnya."
+    },
+    {
+      "id": "tg-1797435385598-7d0507",
+      "timestampWib": "2026-12-16 22:36 WIB",
+      "role": "founder",
+      "sourceType": "text",
+      "content": "halo"
+    },
+    {
+      "id": "reply-tg-1797435385598-7d0507",
+      "timestampWib": "2026-12-16 22:38 WIB",
+      "role": "agent",
+      "sourceType": "telegram_reply",
+      "content": "Konfirmasi pesan 22:36 WIB diterima dan koneksi 2-arah aktif, ringkasan status malam ini (0 antrean QC, 2 Carousel terjadwal Metricool, fokus Feed Single & Carousel 4:5, cron berikutnya Kamis 09:00 WIB), serta opsi lanjut riset/backlog atau tunggu cron."
+    }
+  ]
+}

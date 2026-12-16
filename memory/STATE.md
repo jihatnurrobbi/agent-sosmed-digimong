@@ -1,11 +1,12 @@
 # Global State — digimong.id Social Media Team
 
-> **Last Updated:** 2026-12-16 21:23 WIB
-> **Updated By:** publisher
-> **Active Phase:** Phase 1 Pre-Production 100% COMPLETE — Ready for Live IG Rebrand & Batch 1 / 3 Pinned Posts Production
+> **Last Updated:** 2026-12-16 22:37 WIB
+> **Updated By:** telegram-2way-handler
+> **Active Phase:** Automated Cron Pipeline LIVE (`DEC-041`) — 4x/Minggu Khusus Feed Single & Carousel + Controlled Self-Improvement Loop
 
 ## 1. Fokus Saat Ini
-- **Upgrade Sistem Kerja, Riset/Script & Visual Direction v4 (`DEC-028` – `DEC-040`):**
+- **Upgrade Sistem Kerja, Riset/Script, Visual Direction v4 & Cron Pipeline (`DEC-028` – `DEC-041`):**
+  - **Automated Cron Pipeline 2x/Minggu Mini-Batch, Reels Pause, WIP Limit & Controlled Self-Improvement (`DEC-041`):** 2 scheduled task aktif di T3 Code lokal PC Windows: (1) **Senin & Kamis 09:00 WIB** (*Mini-Batch Riset Feed/Carousel*, 2 konten/batch, WIP limit aktif, 3 Gerbang QC founder, Reels pause sementara di `calendar/cadence.json`), dan (2) **Minggu 19:30 WIB** (*Weekly Metricool Insights & Algorithm Learning*). Self-improvement terkendali 2 lapisan (*Approved Taste Bank* + *Algorithm Insights* di `memory/CONTENT-MEMORY.md`).
   - **Anti-Template Creative Layout Freedom (`DEC-040`):** Dilarang menyamakan cetakan layout antar postingan (mis. selalu HP di tengah bawah + kartu 2 baris). Kunci hanya 4 DNA brand (warna `Selat`/`Kertas`/`Kunyit`, Tipografi `T2`, Logo `L1`, kualitas editorial bersih), sedangkan komposisi visual wajib terus berevolusi, kreatif, dan bespoke sesuai topik (jangan kirim slide isi post lama sebagai cetakan layout!).
   - **Instagram-First Research & Ideation Freedom (`DEC-039` · Anti-Kaku):** Saat diminta riset atau cari ide konten Instagram, agent **TIDAK WAJIB mengikuti atau membatasi topik pada isi web `www.digimong.id`**! Eksplorasi ide bebas & luas sesuai kebutuhan Instagram (tren bisnis, marketing, psikologi konsumen, opini tajam, edukasi digital/web/AI umum, cerita lapangan). Hubungkan ke layanan/fakta web `digimong.id` (`brand/proof-bank.md`) **HANYA jika memang berhubungan secara natural**. `proof-bank.md` & daftar layanan di `brand-bible.md` adalah kamus cek fakta saat menyebut penawaran `digimong.id`, bukan kandang pembatas ide!
   - **Zero Em-Dash (`—`), Clean Caption & Researched Hashtags (`DEC-038`):** Dilarang memakai simbol `—` di seluruh copy/caption/slide; di caption IG/FB **jangan taruh harga, jangan taruh jam buka (`08.00–22.00 WIB`), & tidak perlu sebut simulasi HP di `www.digimong.id`**; hashtag wajib diriset dulu sesuai topik & target audiens Indonesia; selalu tampilkan caption & hashtag saat review.
@@ -40,6 +41,8 @@
 | Autonomous Footage & Photo Sourcing | **READY** | `tools/fetch-media.mjs` (`npm run media:fetch`): Openverse + Wikimedia CC0/CC-BY + FFmpeg H.264 30fps normalizer (`DEC-013`) |
 | External & Brand Agent Skills (13 Skills) | **READY** | Terpasang di `.agents/skills/` & `.claude/skills/` (termasuk skill baru **`digimong-visual-direction`** v4) |
 | Metricool MCP Auto-Scheduler & Insights | **LIVE & VERIFIED** | `mcp-remote` → `https://ai.metricool.com/mcp` aktif (13 tool), brand `digimong.id` (`blogId 7055685`), IG `@digimong.id` + FB Page `1501899106345266`, `Asia/Jakarta` (`DEC-027`) |
+| Automated Cron Pipeline & Self-Improvement | **LIVE (`DEC-041`)** | 2 task aktif di T3 Code (`freshSession: true`): **Senin & Kamis 09:00 WIB** (Mini-Batch Riset Feed/Carousel 4:5, Reels pause, WIP limit) & **Minggu 19:30 WIB** (Metricool Insights & Algorithm Learning). |
+| Telegram Bot Control Center (`@digimong_sosmed_bot`) | **LIVE 2-ARAH (LEVEL 2.5)** | `tools/notify-telegram.mjs` (ping + tombol inline + album PNG) + `tools/telegram-bridge.mjs` aktif permanen via Windows Startup (`digimong-telegram-bridge.vbs`, tanpa jendela hitam). Tersambung penuh ke `T3_WEBHOOK_URL` di `.env` (ter-ignore Git): instant `/status`/`/queue`/`/ideas`/`/ping`, auto-save foto ke `brand/real-proof/`, tombol klik QC, & chat 2-arah ke Agent T3 Code (0 biaya API token AI). |
 
 ## 3. Next Recommended Actions
 1. Founder memasang Avatar, Bio v3, 3 Link Bio, 8 Slide Story Highlight + 4 Cover Highlight dari `C:\Sosmed Digimong\brand\digimong-ig-rebrand-kit-v3.zip` ke `@digimong.id`.

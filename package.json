@@ -18,6 +18,8 @@
     "sfx:generate": "node tools/generate-sfx.mjs",
     "media:fetch": "node tools/fetch-media.mjs",
     "qa:check": "node tools/qa-check.mjs",
+    "notify:tg": "node tools/notify-telegram.mjs",
+    "tg:bridge": "node tools/telegram-bridge.mjs",
     "publish:pack": "node tools/publish.mjs pack",
     "publish:meta": "node tools/publish.mjs meta"
   },

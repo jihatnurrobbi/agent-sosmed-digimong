@@ -51,5 +51,21 @@
 | `takut-transfer-duluan-hasil-zonk` | Penawaran Langsung & Transparansi (BOFU) | Carousel 5 slide (4:5) | TAKUT TRANSFER. HASILNYA ZONK? (Transparansi DP 50%, preview link, & revisi 2x) | `idea` (`research/2026-12-15-riset-ide-konten-jasa-website-indonesia.md`) |
 | `bikin-sendiri-vs-pakai-jasa-hitung-waktu` | Penawaran Langsung & Transparansi (MOFU→BOFU) | Carousel 5 slide (4:5) | HEMAT 750 RIBU. HABIS 2 MINGGU. (Dilema owner ngulik sendiri vs serahkan ke jasa) | `idea` (`research/2026-12-15-riset-ide-konten-jasa-website-indonesia.md`) |
 
-## 3. Winning Patterns & Lessons Learned
-- *(Akan diisi otomatis oleh Publisher/Analyst setelah data Insights IG & FB mulai terkumpul dari Metricool / Meta Graph API.)*
+## 3. Self-Improvement Bank (`DEC-041` · Taste + Algorithm Learning)
+
+### 3.1 Approved Taste Bank (Pola yang Sudah Terbukti Sesuai Standar Founder)
+- **Hook & Cover (`T2`):** Hook kontras angka/kondisi nyata 2-4 kata yang langsung menyengat (`HEMAT 500RB. BONCOS 5JT.`, `CHAT RAMAI. CLOSING TIPIS.`), tipografi `Barlow Condensed 800` ALL-CAPS lega + 1 visual metafora objek fisik tajam di Cover (`Slide 01`).
+- **Struktur Carousel Favorit:** 5 slide alur utuh (`Hook Cover -> Akar Masalah -> Mekanisme/Solusi -> Dampak/Payoff -> Dedicated CTA A1/A2 Ultra-Clean`), menggunakan **Style `M2` (Metaphor Cover + Topical Inner)** saat membahas mekanisme/bedah kasus nyata.
+- **Takaran & Gaya Copy (`DEC-036`, `DEC-038`):** Slide isi padat mengalir `14-22 kata` (maks. 2 baris `Plus Jakarta Sans`), bahasa obrolan praktisi Indonesia yang natural tidak kaku, poin tajam non-basic, 0% em-dash (`—`), caption bersih tanpa angka harga/jam buka/simulasi HP, hashtag 3-5 tag teriset sesuai audiens.
+- **Kreativitas Visual (`DEC-040`):** Setiap postingan wajib punya komposisi bespoke baru (misal *flat-lay* taktil, komposisi editorial asimetris, perspektif ruang) dengan hanya mengunci 4 DNA brand (warna `Selat`/`Kertas`/`Kunyit`, tipografi `T2`, logo `L1`, whitespace >=35%).
+
+### 3.2 Avoid Patterns (Pola yang Ditolak Founder · Wajib Dihindari)
+- Daur ulang / copy-paste cetakan layout dari postingan sebelumnya (misal selalu HP tengah bawah + kartu 2 baris).
+- Tanda baca em-dash (`—`) di slide, caption, maupun first comment.
+- Mencantumkan harga paket, jam buka (`08.00-22.00 WIB`), atau kalimat *"simulasi tampilan HP di www.digimong.id"* di caption umum.
+- Memaksa seluruh topik riset IG terpaku pada daftar layanan web `www.digimong.id` (`DEC-039`).
+- Font sempit dempet seperti `Anton`, teks berjejal (>22 kata/slide), atau elemen tambahan di Slide CTA di luar 4 elemen wajib.
+- Mengusulkan format **Reels** sebelum founder mencabut jeda sementara (`reelsPaused: true` di `calendar/cadence.json`).
+
+### 3.3 Algorithm Insights (Diisi Otomatis Cron Minggu 19:30 WIB via Metricool MCP)
+- *(Menunggu siklus pertama Cron Minggu 19:30 WIB setelah 2 post perdana tanggal 16-17 Des 2026 tayang di IG `@digimong.id` & FB Page.)*
