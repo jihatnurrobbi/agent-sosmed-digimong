@@ -114,9 +114,11 @@ function main() {
       if (num > 1 && s.kicker) {
         warnings.push(`Slide ${String(num).padStart(2, '0')} memakai kicker atas — hapus kicker agar visual ultra-lega (DEC-031).`);
       }
-      const words = `${s.kicker || ''} ${s.headline || ''} ${s.subline || ''}`.trim().split(/\s+/).filter(Boolean).length;
-      if (words > 12) {
-        warnings.push(`Slide ${String(num).padStart(2, '0')} terlalu ramai (${words} kata) — standar Ultra-Minimalist DEC-031 ideal ≤12 kata di visual (pindah sisanya ke Caption).`);
+      const words = `${s.kicker || ''} ${s.headline || ''} ${s.subline || ''} ${s.body || ''}`.trim().split(/\s+/).filter(Boolean).length;
+      if (num === 1 && words > 10) {
+        warnings.push(`Slide 01 (Cover) terlalu ramai (${words} kata) — standar Cover DEC-031/032 ideal ≤4 kata (maks. 8–10 kata).`);
+      } else if (num > 1 && words > 24) {
+        warnings.push(`Slide ${String(num).padStart(2, '0')} terlalu panjang (${words} kata) — standar Slide Isi DEC-036 ideal 14–22 kata (maks. 2 baris mengalir, tetap ≥35% whitespace).`);
       }
     });
   }

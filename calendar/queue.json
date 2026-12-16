@@ -75,6 +75,15 @@
       "status": "approved",
       "scheduledAt": null,
       "assetsDir": "content/2026-12-15-admin-sibuk-chat-closing-tipis/assets"
+    },
+    {
+      "slug": "2026-12-15-jasa-web-murah-vs-iklan-boncos",
+      "title": "Hemat 500rb. Boncos 5jt. (Feed Carousel 5 Slide Style M2 T2)",
+      "platform": "instagram+facebook",
+      "format": "carousel",
+      "status": "approved",
+      "scheduledAt": null,
+      "assetsDir": "content/2026-12-15-jasa-web-murah-vs-iklan-boncos/assets"
     }
   ]
 }

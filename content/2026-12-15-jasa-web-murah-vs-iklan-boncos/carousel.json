@@ -1,0 +1,67 @@
+{
+  "slug": "2026-12-15-jasa-web-murah-vs-iklan-boncos",
+  "aspectRatio": "4:5",
+  "styleSystem": "Editorial Minimalist v4.3 — Style M2 (Metaphor Cover + Topical Inner · DEC-029 to DEC-037)",
+  "visualStyle": "M2-metaphor-cover-topical-inner",
+  "productionMode": "full-imagegen",
+  "fontSystem": {
+    "system": "T2 Hybrid Cover+Calm (DEC-032)",
+    "coverDisplay": "Barlow Condensed ExtraBold (800) ALL-CAPS (open tracking)",
+    "display": "Bricolage Grotesque ExtraBold (800) Sentence Case",
+    "secondary": "Plus Jakarta Sans"
+  },
+  "logoLayout": "L1 (top-left official wordmark digimong.id with Kunyit dot, no redundant URL on content slides)",
+  "ctaMode": "dedicated-A1",
+  "slideCount": 5,
+  "slides": [
+    {
+      "slide": 1,
+      "role": "hook",
+      "filename": "assets/slide-01.png",
+      "theme": "Selat Dark Moody (#0d2b30)",
+      "textPreset": "Preset 1 Two-Tone Editorial (Putih #f5f6f3 + Kunyit #f4b400)",
+      "headline": "HEMAT 500RB.\nBONCOS 5JT.",
+      "visualMetaphor": "Satu ember logam hitam matte minimalis di atas meja batu gelap Selat (#0d2b30) dengan satu retakan sempit di bagian bawah yang meneteskan aliran kecil koin kuningan (#f4b400) berjatuhan ke permukaan batu. Cahaya studio hangat miring, ruang atas ≥38% gelap tenang untuk Logo L1 dan Headline Barlow Condensed ExtraBold ALL-CAPS lega (T2)."
+    },
+    {
+      "slide": 2,
+      "role": "agitate",
+      "filename": "assets/slide-02.png",
+      "theme": "Kertas Bright Studio (#f5f6f3)",
+      "textPreset": "Preset 4 All-Selat Headline (#0d2b30)",
+      "headline": "Klik iklan ramai,\ntapi palsu.",
+      "body": "Layar HP masih putih muter, orang keburu kabur—saldo iklan tetap kepotong.",
+      "visualMetaphor": "[Style M2 Topical Inner] Mockup smartphone minimalis di atas meja studio terang Kertas (#f5f6f3) dengan bayangan jendela diagonal lembut: layar HP menampilkan halaman browser putih kosong yang masih macet loading (progress bar tipis ~25% + ikon spinner) dengan satu chip melayang tegas berwarna Selat (#0d2b30) bertuliskan 'Saldo terpotong'. Ruang atas lega ≥38% polos untuk Logo L1, Headline, dan body 2 baris."
+    },
+    {
+      "slide": 3,
+      "role": "root-cause",
+      "filename": "assets/slide-03.png",
+      "theme": "Selat Dark Moody (#0d2b30)",
+      "textPreset": "Preset 1 Two-Tone Editorial (Kunyit #f4b400 + Putih #f5f6f3)",
+      "headline": "Algoritma iklan\nikut jadi buta.",
+      "body": "Tanpa pelacak klik, iklan terus cari orang iseng klik—bukan yang niat chat.",
+      "visualMetaphor": "[Style M2 Topical Inner] Kartu diagram alur UI editorial minimalis (#143a40 dengan garis hairline halus, zero neon/AI slop) di bagian bawah kanvas gelap Selat (#0d2b30) membandingkan 2 jalur horizontal bersih: atas (ikon silang merah bata) 'Klik iseng' -> garis putus-putus -> '?' ('Tanpa pelacak'); bawah (sorotan Kunyit #f4b400) 'Prospek niat' -> panah tegas -> 'Chat WA'. Ruang atas lega ≥38%."
+    },
+    {
+      "slide": 4,
+      "role": "solution-payoff",
+      "filename": "assets/slide-04.png",
+      "theme": "Kertas Bright Studio (#f5f6f3)",
+      "textPreset": "Preset 1 Two-Tone Editorial (Selat #0d2b30 + Kunyit #d89600)",
+      "headline": "Bikin halamannya\nikut kerja.",
+      "body": "Enteng di HP, alur jualan jelas, plus Pixel & GA4 buat baca prospek serius.",
+      "visualMetaphor": "[Style M2 Topical Inner] Mockup smartphone minimalis di atas meja studio terang Kertas (#f5f6f3) dengan cahaya matahari pagi lembut, menampilkan zoom-in halaman landing page bersih berlabel 'Contoh Simulasi' dengan blok layout rapi dan satu tombol Kunyit mencolok 'Chat WhatsApp ->', didampingi dua pill mikro Selat bersih melayang di samping: 'Meta Pixel Aktif' dan 'GA4 Terpasang'. Ruang atas lega ≥38%."
+    },
+    {
+      "slide": 5,
+      "role": "cta",
+      "filename": "assets/slide-05.png",
+      "ctaStyle": "A1",
+      "theme": "Selat Dark Studio (#0d2b30)",
+      "headline": "Iklan jalan, halamannya sudah siap?",
+      "whatsapp": "0878-9407-2115",
+      "web": "www.digimong.id"
+    }
+  ]
+}

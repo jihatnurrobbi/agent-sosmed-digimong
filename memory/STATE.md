@@ -1,11 +1,13 @@
 # Global State — digimong.id Social Media Team
 
-> **Last Updated:** 2026-12-15 17:35 WIB
+> **Last Updated:** 2026-12-16 15:29 WIB
 > **Updated By:** lead-orchestrator
 > **Active Phase:** Phase 1 Pre-Production 100% COMPLETE — Ready for Live IG Rebrand & Batch 1 / 3 Pinned Posts Production
 
 ## 1. Fokus Saat Ini
-- **Upgrade Sistem Kerja, Riset/Script & Visual Direction v4 (`DEC-028` – `DEC-034`):**
+- **Upgrade Sistem Kerja, Riset/Script & Visual Direction v4 (`DEC-028` – `DEC-037`):**
+  - **Mandatory Format & Visual Style Check (`DEC-035` + `DEC-037` · GATE #0):** Jika founder memilih topik/ide konten tanpa menyebutkan format (*Feed Single*, *Carousel*, *Reels*, *Story*) — dan khusus Carousel tanpa menyebut style visual (**`M1 · Full Metaphor`** vs **`M2 · Metaphor Cover + Topical Inner`**) — **WAJIB tanya singkat 1 kali di awal** (disertai rekomendasi) sebelum menyusun `brief.md` / draft naskah.
+  - **Balanced Flowing Content Slides & Anti-Basic Standard (`DEC-036`):** Slide 01 Cover (≤4 kata `T2`) & Slide CTA (`A1`/`A2`, 4 elemen) tetap ultra-minimalist; **Slide Isi (`02`..`N-1`) takaran pas `14–22 kata` (maks. 2 baris mengalir, tetap ≥35% whitespace)** dengan **bahasa Indonesia natural tidak kaku** dan **poin isi berbobot/non-basic**.
   - **High-Tension Hook, Creative Copy & Anti-AI-Generic (`DEC-033`, `DEC-034`):** Riset & script wajib menggali friksi hangat nyata pebisnis, memakai Hook yang **hot, mengundang atensi, & memicu *Curiosity Gap*** (5 rumus `H1`–`H5` di `brand/script-playbook.md`, sajikan 2–3 opsi Hook di `brief.md`), serta copy **kreatif bergaya obrolan praktisi (*Show, Don't Tell*, analogi konkret, variasi ritme) & 0% AI generic** (radar deteksi otomatis diperluas di `tools/qa-check.mjs`, tetap 100% faktual `DEC-015`).
   - **Pre-Production Review Gate (`DEC-028` · DEFAULT WAJIB):** Setiap konten berhenti di tahap `brief_review` (`brief.md`, jumlah slide ideal, copy ultra-hemat per slide, konsep Visual Metaphor, preset warna, mode produksi `Full AI ImageGen` / `Adaptive Hybrid`, mode CTA, & `copy.json`) untuk direview founder **sebelum** generate gambar/video, kecuali ada perintah eksplisit *"langsung sampai selesai semua"*.
   - **Ultra-Minimalist Visual Copy Standard (`DEC-031` · Lintas Feed, Carousel, CTA, Story, & Reels):** ZERO filler & ZERO over-explaining di visual — slide konten ideal ≤12 kata (default Headline saja + 1 Visual Metaphor), slide CTA `A1`/`A2` HANYA 4 elemen bersih (Logo `digimong.id`, 1 Headline 4–6 kata, WA `0878-9407-2115`, `www.digimong.id`; tanpa eyebrow, tanpa paragraf sub-teks, tanpa jam buka, tanpa link kedua — semua detail masuk ke Caption!).
@@ -51,3 +53,6 @@
 - 15 Des 2026 | Chat ramai v4.1, 5 PNG siap review founder. Margin logo slide terang sedikit berbeda. Belum dijadwalkan.
 
 - 2026-12-15 | Chat ramai. Closing tipis. Cover T2 Full ImageGen selesai, QA visual 1080x1350 lulus. Slide 02-05 tetap. Menunggu jadwal founder.
+- 2026-12-16 | Hemat 500rb. Boncos 5jt. (5-slide Carousel Style M2 DEC-037 + T2 + DEC-036 Full AI ImageGen via Codex; arsip M1 di assets/archive-m1/) APPROVED oleh founder. Semua 1080x1350 lolos QA visual & qa-check.mjs [PASS]. Siap dijadwalkan via Metricool.
+
+- 2026-12-16 | jasa-web-murah-vs-iklan-boncos | Gate 1 disetujui di percakapan induk. Lima PNG 1080x1350 siap review akhir founder. Belum dijadwalkan.

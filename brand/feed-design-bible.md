@@ -33,7 +33,7 @@ Masalah terbesar desain sosmed yang terasa "ramai/penuh" adalah menumpuk terlalu
 | Jenis Slide | Elemen Teks yang Diizinkan | Batas Kata | DILARANG KERAS |
 | :--- | :--- | :--- | :--- |
 | **Slide 01 (Cover / Hook)** | **Default terbaik:** **1 Headline raksasa (`2–5 kata`) SAJA** + 1 Visual Metaphor.<br>*(Opsional: Kicker super singkat `2 kata` di atas Headline, TANPA subline — ATAU 1 micro-line `≤6 kata` di bawah Headline, TANPA kicker).* | Total **≤8 kata** di visual | Menumpuk Kicker + Headline + Subline; kalimat penjelas panjang; badge/label filler! |
-| **Slide Isi (`02`..`N-1`)** | **1 Headline pendek (`2–4 kata`)** + opsional **maks. 1 baris super singkat (`≤8 kata`)** HANYA bila headline belum cukup jelas. | Total **≤12 kata** di visual | Kicker/eyebrow di atas headline, paragraf >1 baris, bullet bertumpuk, disclaimer! |
+| **Slide Isi (`02`..`N-1`)** *(Updated `DEC-036`)* | **1 Headline tajam (`3–5 kata`)** + **body mengalir `10–16 kata` (maks. 2 baris `Plus Jakarta Sans`)** dengan bahasa Indonesia natural tidak kaku & poin non-basic (*insider insight*, bukan nasihat permukaan). | Total **14–22 kata** di visual (tetap ≥35% whitespace) | Kicker/eyebrow di atas headline, teks >2 baris panjang, bahasa telegram kaku, poin klise/terlalu basic, badge/disclaimer! |
 | **Slide CTA Khusus (`A1`/`A2`)** | **HANYA 4 elemen bersih total (≥55% negative space):**<br>1. Logo `digimong.id` (kiri atas)<br>2. **1 Headline ajakan singkat (`4–6 kata`)**<br>3. **1 Kontak WhatsApp `0878-9407-2115`**<br>4. **`www.digimong.id`** (kaki bawah) | Headline **≤7 kata** saja | **ZERO** eyebrow/kicker (*"DISKUSI AWAL GRATIS"*), **ZERO** paragraf sub-teks (*"tanpa kewajiban..."*), **ZERO** jam operasional (*"08.00–22.00 WIB"*), **ZERO** link kedua (*"Simulasi HP →"*)! |
 
 ### B. Negative Space (Whitespace) & Pacing Dinamis
@@ -46,7 +46,12 @@ Masalah terbesar desain sosmed yang terasa "ramai/penuh" adalah menumpuk terlalu
 
 ---
 
-## 2. Pinterest-Grade Visual Metaphor & Anti-AI-Slop (`DEC-024` + `DEC-029`)
+## 2. Dual Visual Styles (`M1` vs `M2`), Pinterest Metaphor & Anti-AI-Slop (`DEC-024`, `DEC-029`, `DEC-037`)
+
+Setiap Carousel Feed wajib memilih salah satu dari **2 Style Visual Resmi** (ditanyakan bersama format di Gate #0):
+- **`Style M1 · Full Metaphor`:** Slide 01 (Cover) DAN seluruh Slide Isi (`02`..`N-1`) memakai **Single-Object Pinterest Conceptual Metaphor** (benda fisik bermakna). Ideal untuk TOFU emosional, opini tajam, & *myth-busting*.
+- **`Style M2 · Metaphor Cover + Topical Inner`:** **Hanya Slide 01 (Cover)** yang memakai **Pinterest Conceptual Metaphor** (agar grid IG tetap seragam & *stop-scroll* tinggi), sedangkan **Slide Isi (`02`..`N-1`)** memakai **aset visual yang langsung sesuai topik** — seperti mockup layar HP *zoom-in* bersih (1 fokus saja, bukan screenshot desktop kecil/semut), perbandingan *Before–After*, diagram alur/checklist minimalis, kartu metrik/notifikasi, atau foto editorial situasi nyata. Ideal untuk MOFU/BOFU, bedah website, iklan, transparansi paket, & demo.
+- **Pagar Konsistensi Wajib (`M1` & `M2`):** DNA warna (`Selat`/`Kertas`/`Kunyit`), Tipografi `T2` (`Bricolage Grotesque` + `Plus Jakarta Sans`), Logo `L1`, ritme gelap–terang selang-seling, takaran `DEC-036` (`14–22 kata`), ruang napas `≥35%`, 0% AI slop, dan 100% faktual (`DEC-015`, mockup tanpa klien riil wajib jujur sebagai ilustrasi/simulasi) **berlaku ketat di kedua style**.
 
 Setiap slide konten harus terasa seperti **poster editorial majalah / kurasi desain Pinterest kelas atas**, bukan poster promosi UMKM biasa dan **0% AI slop**:
 

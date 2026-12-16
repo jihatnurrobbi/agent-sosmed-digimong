@@ -28,9 +28,9 @@ Use this skill whenever planning, copywriting, art-directing, generating, compos
 
 **GOLDEN RULE:** If a piece of text or info can live in the **Caption**, **DELETE IT from the visual!** Never over-explain on graphics.
 
-1. **Strict Visual Restraint (ZERO Filler, ≥35–55% Negative Space)**:
-   - **Slide 01 (Cover / Hook):** **Preferred default: 1 Giant Display Headline (`2–5 words`) ONLY + 1 Visual Metaphor** (total ≤8 words). Optionally add either a 2-word kicker OR 1 ultra-short line (`≤6 words`) ONLY if needed — **NEVER both!**
-   - **Content Slides (`02`..`N-1`):** **ZERO top kicker/eyebrow.** Use **1 Short Headline (`2–4 words`)** + optional max 1 ultra-short line (`≤8 words`) ONLY when headline alone isn't self-evident (total **≤12 words**). Move all supporting details to Caption!
+1. **Strict Visual Restraint on Cover/CTA + Flowing Non-Basic Content Slides (`DEC-031` + `DEC-036`)**:
+   - **Slide 01 (Cover / Hook):** **Preferred default: 1 Giant Display Headline (`2–4 words` for `T2` ALL-CAPS) ONLY + 1 Visual Metaphor** (total ≤8 words). Optionally add either a 2-word kicker OR 1 ultra-short line (`≤6 words`) ONLY if needed — **NEVER both!**
+   - **Content Slides (`02`..`N-1` — Updated `DEC-036`):** **ZERO top kicker/eyebrow.** Use **1 Sharp Headline (`3–5 words`)** + **concise flowing Indonesian body copy (`10–16 words`, max 2 readable lines, total ~14–22 words, keeping ≥35% breathing whitespace)** — never telegraphic/basic, yet never overcrowded. Deliver **non-basic, real-world insider insights**; move pricing/package details to Caption.
    - **Dedicated CTA Slide (`A1` / `A2`) — STRICTLY 4 ELEMENTS ONLY (≥55% negative space):**
      1. Official `digimong.id` logo (top-left)
      2. **1 Short Action Headline (`4–6 words`, 2 lines)**
@@ -48,7 +48,12 @@ Use this skill whenever planning, copywriting, art-directing, generating, compos
 
 ---
 
-## 3. Pinterest-Grade Visual Metaphor & Anti-AI-Slop
+## 3. Dual Visual Styles (`M1` vs `M2` — `DEC-037`), Pinterest Metaphor & Anti-AI-Slop
+
+Ask/confirm at Gate #0 (`DEC-035` + `DEC-037`) which Carousel Visual Style fits the topic:
+- **`M1 · Full Metaphor`:** Slide 01 (Cover) AND all inner content slides (`02`..`N-1`) use **Single-Object Pinterest Conceptual Metaphor**. Best for emotional TOFU, sharp opinions, and myth-busting.
+- **`M2 · Metaphor Cover + Topical Inner`:** **ONLY Slide 01 (Cover)** uses a **Pinterest Conceptual Metaphor** (keeping the IG profile grid unified and high thumb-stop), while **inner slides (`02`..`N-1`)** use **literal, topic-matched visual assets** (clean zoomed-in mobile UI mockups with 1 clear focal point — NEVER cramped tiny desktop screenshots, Before–After UI comparisons, minimal flow diagrams, metric/notification cards, or real-world editorial scenes). Best for MOFU/BOFU, website teardowns, ads, transparent pricing/workflows, and demos.
+- **Strict Consistency Across Both Styles:** Lock brand palette (`Selat`/`Kertas`/`Kunyit`), Typography `T2`, Logo `L1`, Dark↔Light alternation, `DEC-036` copy budget (`14–22 words`), `≥35%` whitespace, ZERO AI slop, and 100% factual honesty (`DEC-015`).
 
 Treat every content slide like a **curated editorial magazine cover or Pinterest conceptual design poster**:
 

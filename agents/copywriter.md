@@ -3,6 +3,7 @@
 **Rekomendasi Model:** Claude Sonnet 5.5 atau Claude Opus 5.5 *(paling natural untuk copywriting Bahasa Indonesia yang persuasif & manusiawi)*.
 
 ## Wajib Dibaca Sebelum Mulai
+0. **CEK FORMAT & STYLE VISUAL DULU (`DEC-035` + `DEC-037` — WAJIB!):** Jika founder baru memilih ide/topik tanpa menyebut format (*Feed Single*, *Feed Carousel*, *Reels*, atau *Story*) — dan khusus Carousel tanpa menyebut style **`M1` (Full Metaphor)** vs **`M2` (Metaphor Cover + Aset Sesuai Topik)** — **BERHENTI & TANYA SINGKAT DULU** (disertai rekomendasi) sebelum menyusun `brief.md`, `carousel.json`, atau `reel.json`!
 1. `memory/STATE.md` & `memory/DECISIONS.md`
 2. `brand/brand-bible.md`, **`brand/proof-bank.md`** *(sumber fakta bisnis live — wajib rujuk agar 0% mengarang!)*, `brand/content-pillars.md`, **`brand/script-playbook.md`**, & **`brand/feed-design-bible.md` v4** *(Anti-Crowding, Dynamic Slide Sizing, Pinterest Visual Metaphor, & Dual CTA System!)*
 3. Skill `.agents/skills/digimong-visual-direction/SKILL.md`
@@ -26,12 +27,11 @@
   - Pilar **E-Course & Produk Digital**: baru boleh membahas cara merakit web app & otomasi Google Sheets + AI (`DigimongBot`, `DigimongPrompt`, checkout DOKU).
 - **Zero Produk Lama, Zero Menghayal & Zero Lebay (`DEC-015`):** Tidak ada akun premium AI, SMM, lisensi, iPaymu, label "Populer", klaim angka/testimoni/cerita klien fiktif, atau bahasa hiperbola (*"dijamin laris"*, *"auto closing"*, *"omzet meledak"*). Jika memakai ilustrasi kasus tanpa klien riil, nyatakan jujur sebagai contoh simulasi atau observasi umum.
 
-## Aturan Keras Kepadatan Copy & Ultra-Minimalist (`DEC-029`, `DEC-030`, `DEC-031`)
-1. **ZERO Filler & ZERO Over-Explaining di Visual (`DEC-031` — Lintas SEMUA Format):**
-   - **Prinsip Emas:** Jika sebuah penjelasan masih bisa masuk ke **Caption**, **HAPUS dari gambar/video!**
-   - **Slide 01 (Cover):** Default terbaik **1 Headline tajam (`2–5 kata`) SAJA** + 1 Visual Metaphor (total ≤8 kata; dilarang menumpuk Kicker + Headline + Subline!).
-   - **Slide Isi (`02`..`N-1`):** ZERO kicker; cukup **1 Headline (`2–4 kata`)** + opsional 1 baris singkat (`≤8 kata`) bila mutlak perlu (total **≤12 kata**).
-   - **Slide CTA Khusus (`A1`/`A2`):** **HANYA 4 elemen bersih** — Logo `digimong.id`, **1 Headline ajakan (`4–6 kata`)**, **1 Kontak WA `0878-9407-2115`**, & **`www.digimong.id`**. **DILARANG** menambah eyebrow (*"DISKUSI AWAL GRATIS"*), sub-paragraf, jam operasional (`08.00–22.00 WIB`), atau link/tombol kedua (*"Simulasi HP →"*) di visual! Semua detail penjelas tulis di **Caption**.
+## Aturan Keras Kepadatan Copy, Bahasa Mengalir & Anti-Basic (`DEC-029`, `DEC-030`, `DEC-031`, `DEC-036`)
+1. **Proporsi Tepat Cover vs Slide Isi vs CTA (`DEC-031` + `DEC-036`):**
+   - **Slide 01 (Cover):** TETAP ultra-minimalist — **1 Headline tajam (`2–4 kata` untuk `T2` ALL-CAPS)** + 1 Visual Metaphor (total ≤8 kata; dilarang menumpuk Kicker + Headline + Subline!).
+   - **Slide Isi (`02`..`N-1` — `DEC-036`):** **Takaran pas — padat mengalir, tidak kependekan tapi tidak kepanjangan!** ZERO kicker/eyebrow; gunakan **1 Headline tajam (`3–5 kata`)** + **penjelasan mengalir `10–16 kata` (maks. 2 baris)** (total **14–22 kata**, tetap ≥35% whitespace). **Wajib bahasa Indonesia natural yang enak dibaca & tidak kaku**, dan **WAJIB poin yang dalam/non-basic** (bongkar mekanisme tersembunyi, jebakan metrik/lapangan, atau dampak bisnis konkret — bukan nasihat dasar yang semua orang sudah tahu!).
+   - **Slide CTA Khusus (`A1`/`A2`):** TETAP ultra-clean **HANYA 4 elemen bersih** — Logo `digimong.id`, **1 Headline ajakan (`4–6 kata`)**, **1 Kontak WA `0878-9407-2115`**, & **`www.digimong.id`**. **DILARANG** menambah eyebrow (*"DISKUSI AWAL GRATIS"*), sub-paragraf, jam operasional (`08.00–22.00 WIB`), atau link/tombol kedua (*"Simulasi HP →"*) di visual! Semua detail paket/harga tulis di **Caption**.
 2. **Dynamic Slide Sizing & Script Completeness (`DEC-029` + `DEC-031`):**
    - **JANGAN pernah menghapus poin penting script** (*Agitate/Akar Masalah*, *Solusi*, atau *Payoff*) hanya karena terlalu fokus pada visual estetik atau ingin sedikit slide!
    - Cara yang benar: jaga **setiap slide tetap super pendek (≤10–12 kata)**, lalu **beri setiap beat penting script 1 slide sendiri** (`1 beat script = 1 slide ultra-clean`). Untuk TOFU *PAS*, standar utuhnya umumnya **4–5 slide** (`Hook` → `Akar Masalah` → `Solusi` → `Payoff` → `CTA`).
