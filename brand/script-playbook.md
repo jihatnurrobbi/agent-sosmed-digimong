@@ -89,9 +89,9 @@ Carousel adalah mesin **Consideration, Authority, & Saves** (audiens aktif mengg
 
 ---
 
-## 4. Matriks 6 Jenis Konten Utama `digimong.id`
+## 4. Matriks 6 Jenis Konten Referensi `digimong.id` *(Bukan Batasan Kaku — `DEC-039`)*
 
-Semua ide konten dipetakan ke 6 jenis konten berikut agar feed hidup, tidak jualan melulu, dan tetap mendorong konversi nyata:
+> **Catatan Kebebasan Topik IG (`DEC-039`):** Enam jenis konten di bawah ini adalah **contoh format awal yang terbukti kuat**, **BUKAN satu-satunya topik yang boleh dibuat!** Saat riset atau mencari ide untuk Instagram, agent bebas mengangkat topik yang lebih luas di luar isi web `www.digimong.id` (tren bisnis, psikologi konsumen, marketing, opini tajam, observasi desain/UX, budaya kerja, tren teknologi/AI umum) dan hanya mengaitkannya ke `digimong.id` jika memang nyambung secara natural.
 
 | # | Jenis Konten | Pilar Resmi | Funnel | Format Utama | Contoh Konkret `digimong.id` |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -114,7 +114,7 @@ Semua ide konten dipetakan ke 6 jenis konten berikut agar feed hidup, tidak jual
 
 1. **ZERO Menghayal / ZERO Mengarang Klien atau Angka (`HARD TRUTH`):**
    - **Dilarang keras** mengarang cerita klien palsu (*"Kemarin klien saya closing ratusan juta..."*, *"Setelah 2 minggu omzet naik 300%..."*, *"Sudah dipercaya 100+ perusahaan"*).
-   - Semua contoh, angka, fitur, paket, atau pengalaman **harus 100% sesuai fakta bisnis nyata `digimong.id`** (dari `brand/brand-bible.md` & `brand/proof-bank.md`).
+   - Semua angka, fitur, paket, atau pengalaman **yang mengatasnamakan `digimong.id`** harus 100% sesuai fakta bisnis nyata (`brand/brand-bible.md` & `brand/proof-bank.md`). Untuk topik riset/edukasi/opini Instagram yang lebih luas di luar layanan `digimong.id` (`DEC-039`), tetap berbasis fakta/observasi nyata tanpa mengarang cerita klien palsu.
    - Jika memakai ilustrasi situasi atau contoh bedah tampilan tanpa data klien riil, **sebutkan secara jujur sebagai contoh simulasi / observasi umum** — bukan pura-pura studi kasus klien.
 2. **ZERO Bahasa Lebay / Hiperbola / Overclaim:**
    - **Dilarang** janji berlebihan: *"dijamin laris"*, *"auto closing"*, *"omzet meledak"*, *"banjir orderan"*, *"cuan melimpah"*, *"revolusioner"*, *"rahasia bikin kaya"*.
@@ -129,4 +129,4 @@ Semua ide konten dipetakan ke 6 jenis konten berikut agar feed hidup, tidak jual
    - **Dilarang simbol em-dash (`—` — `DEC-038`):** Jangan pakai tanda pisah panjang `—` di slide, script, maupun caption karena terasa seperti tulisan AI; pecah jadi dua kalimat pendek dengan titik atau sambung dengan koma yang natural.
    - **Dilarang penutup & engagement bait norak:** *"Jadi, tunggu apa lagi?"*, *"Segera hubungi kami sekarang juga!"*, *"Yuk mulai transformasi hari ini!"*, *"Setuju? Komen di bawah!"*, *"Baca lagi!"*. Akhiri tenang, percaya diri, dan setara.
 5. **Jaga sudut pandang `"saya"` & `"Anda"`** — suara praktisi yang mengerjakan langsung (**0% nama pribadi founder & 0% nama kota `DEC-019`**).
-6. **Guardrail Mutlak:** Pilar Jasa Website = **0% bahas AI & 0% jargon tech stack**; Pilar E-Course AI = khusus mengarah ke `/produk` (DOKU); **0% produk lama & 0% klaim angka fiktif**.
+6. **Guardrail Mutlak:** Saat konten memang membahas/menawarkan Jasa Website = **0% bahas AI & 0% jargon tech stack (`DEC-003`)**; konten edukasi/tren AI umum bebas dibuat untuk IG (`DEC-039`) dan bila menyentuh produk `digimong.id` arahkan ke `/produk` (DOKU); **0% produk lama & 0% klaim angka fiktif**.

@@ -1,12 +1,18 @@
 # Content Pillars & Platform Playbook — digimong.id
 
-## 1. Tiga Pilar Konten Resmi (Fokus Fase 0–3 Bulan)
+> **PRINSIP FLEKSIBILITAS INSTAGRAM (`DEC-039` — ANTI-KAKU):**
+> Tiga pilar di bawah ini adalah **kompas keseimbangan jangka panjang**, **BUKAN kandang kaku untuk riset & pencarian ide konten Instagram!**
+> - Saat founder meminta riset tren atau ide konten IG, agent **bebas** mengeksplorasi topik yang lebih luas dan tidak terikat isi web `www.digimong.id` (misalnya tren bisnis, perilaku konsumen, marketing, branding, psikologi jualan, tren desain/UX, produktivitas, tren digital/AI umum, opini tajam, atau cerita relatable pebisnis).
+> - Hubungkan konten ke layanan/produk di web `digimong.id` **HANYA jika memang nyambung secara natural**. Konten murni edukasi, opini, insight, atau hiburan cerdas untuk pertumbuhan akun IG sangat dianjurkan berdiri bebas tanpa dipaksa jualan.
 
-| Pilar | Porsi Ideal | Tujuan Funnel | Contoh Topik & Format | Guardrail Khusus |
+## 1. Tiga Pilar Konten Referensi (+ Jalur Bebas Instagram)
+
+| Pilar | Porsi Kompas | Tujuan Funnel | Contoh Topik & Format | Guardrail Khusus |
 | :--- | :--- | :--- | :--- | :--- |
-| **1. Bukti Kerja & Bedah Website** | **50%** | Trust & Awareness (Soft-sell) | Bedah website pajangan vs website yang kerja di HP; simulasi demo HP per industri (logistik, kuliner, fashion, jasa teknis, B2B); *build-in-public* progres proyek; *before/after* alur klik ke WhatsApp | **Bebas jargon teknis & dilarang bahas AI** |
-| **2. Edukasi AI & Otomasi Kerja** | **30%** | Lead Magnet & Penjualan E-Course/Produk Digital | Cuplikan merakit web app / otomasi Google Sheets + AI; alur kerja DigimongBot & DigimongPrompt; masalah operasional manual vs sistem otomatis | **Khusus mengarah ke E-Course AI & Produk Digital (`/produk`, checkout DOKU)** |
-| **3. Penawaran Langsung & Transparansi** | **20%** | Konversi (Chat WA / Kunjungi `digimong.id`) | Penjelasan 5 paket & harga transparan (prioritas: *Landing page* Rp750 rb & *Siap iklan* Rp1,25 jt); alur kerja 4 tahap (DP 50%, preview link, revisi 2x); FAQ keraguan calon klien | **Tanpa label "Populer", tanpa klaim angka kosong** |
+| **0. Bebas / Tren, Opini & Insight IG (`DEC-039`)** | **Fleksibel sesuai momentum** | Reach, Saves, Shares, & Relatability Audiens | Tren bisnis digital, psikologi pembeli, kesalahan marketing umum, kebiasaan user di HP, opini tajam industri, studi observasi brand, produktivitas & tren teknologi/AI umum — **tidak wajib nyambung ke web `digimong.id`** | Tetap faktual (`DEC-015`), bebas AI generic (`DEC-034`), & jaga privasi founder (`DEC-019`) |
+| **1. Bukti Kerja & Bedah Website** | **~50%** *(untuk konten terkait jasa)* | Trust & Awareness (Soft-sell) | Bedah website pajangan vs website yang kerja di HP; perbandingan alur klik ke WhatsApp; observasi pengalaman belanja/pencarian di HP; *build-in-public* | **Bebas jargon teknis & dilarang jualan "pakai AI" (`DEC-003`)** |
+| **2. Edukasi AI & Otomasi Kerja** | **~30%** *(bila relevan)* | Awareness / Lead Magnet / E-Course | Edukasi otomasi kerja & AI praktis, cuplikan merakit web app / Google Sheets + AI, masalah operasional manual vs sistem otomatis *(hubungkan ke `/produk` hanya jika relevan)* | Jangan dicampur dengan narasi jualan jasa website |
+| **3. Penawaran Langsung & Transparansi** | **~20%** *(saat butuh konversi)* | Konversi (Chat WA / Kunjungi `digimong.id`) | Penjelasan alur kerja transparan, jawab keraguan calon klien, edukasi memilih layanan, & info penawaran bila relevan | **Tanpa label "Populer", tanpa klaim angka kosong, rujuk `proof-bank.md` bila sebut fakta `digimong.id`** |
 
 ## 2. Adaptasi Format: Instagram vs Facebook Page
 
@@ -19,7 +25,8 @@
   - Paragraf pendek, mudah di-scan, sudut pandang `"saya"` & `"Anda"`.
   - **Instagram SEO:** Sisipkan 2–4 kata kunci alami di caption & alt-text (misal: *jasa pembuatan website, landing page siap iklan, website company profile, belajar web app AI*).
   - **Hashtag:** Cukup **3–5 hashtag ultra-relevan** per post (campuran brand `#digimongid` + niche + topik spesifik — bukan spam 20–30 hashtag).
-  - **CTA:** Arahkan ke *save/share*, coba simulasi HP di `digimong.id` (link di bio), atau kirim DM/WA.
+  - **CTA:** Sesuaikan natural dengan topik (untuk konten bebas/edukasi/opini cukup *save/share/diskusi*; hanya arahkan ke DM/WA `0878-9407-2115` atau `www.digimong.id` bila topiknya memang berhubungan).
+  - **Caption Bersih (`DEC-038`):** Tanpa simbol em-dash (`—`), tanpa harga paket (kecuali diminta), tanpa jam buka, dan tidak perlu menyebut simulasi HP.
 
 ### Facebook Page (`digimong.id`)
 - **Gaya Caption FB (Jangan Copy-Paste Mentah dari IG!):**

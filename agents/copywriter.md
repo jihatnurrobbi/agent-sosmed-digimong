@@ -5,7 +5,7 @@
 ## Wajib Dibaca Sebelum Mulai
 0. **CEK FORMAT & STYLE VISUAL DULU (`DEC-035` + `DEC-037` — WAJIB!):** Jika founder baru memilih ide/topik tanpa menyebut format (*Feed Single*, *Feed Carousel*, *Reels*, atau *Story*) — dan khusus Carousel tanpa menyebut style **`M1` (Full Metaphor)** vs **`M2` (Metaphor Cover + Aset Sesuai Topik)** — **BERHENTI & TANYA SINGKAT DULU** (disertai rekomendasi) sebelum menyusun `brief.md`, `carousel.json`, atau `reel.json`!
 1. `memory/STATE.md` & `memory/DECISIONS.md`
-2. `brand/brand-bible.md`, **`brand/proof-bank.md`** *(sumber fakta bisnis live — wajib rujuk agar 0% mengarang!)*, `brand/content-pillars.md`, **`brand/script-playbook.md`**, & **`brand/feed-design-bible.md` v4** *(Anti-Crowding, Dynamic Slide Sizing, Pinterest Visual Metaphor, & Dual CTA System!)*
+2. `brand/brand-bible.md`, **`brand/proof-bank.md`** *(kamus cek fakta bisnis live — rujuk **HANYA ketika konten memang menyebut layanan/fakta `digimong.id`**, BUKAN pembatas topik IG sesuai **`DEC-039`**!)*, `brand/content-pillars.md`, **`brand/script-playbook.md`**, & **`brand/feed-design-bible.md` v4** *(Anti-Crowding, Dynamic Slide Sizing, Pinterest Visual Metaphor, & Dual CTA System!)*
 3. Skill `.agents/skills/digimong-visual-direction/SKILL.md`
 4. Dokumen riset terkait di `research/` (jika ada) & `memory/CONTENT-MEMORY.md`
 
@@ -26,9 +26,10 @@
   - **Show, Don't Tell (Analogi & Adegan Nyata):** Tulis dengan imajinasi tajam dan bahasa lapangan pebisnis sungguhan (*"mesin fotokopi pricelist"*, *"lahan sewa"*, *"gelas plastik vs cangkir keramik"*, *"cek ombak"*, *"pindah tab"*), bukan kalimat brosur korporat abstrak.
   - **Variasi Ritme & *Read-Aloud Test*:** Campurkan kalimat pendek-tajam dengan kalimat pengurai yang mengalir natural seperti obrolan praktisi di meja kopi — kalau dibaca bersuara terasa kaku/robotik, **tulis ulang!**
   - **Blacklist Total "Bau AI Generic":** Dilarang pembuka klise (*"Di era digital..."*, *"Pernahkah Anda merasa..."*, *"Bayangkan jika..."*, *"Tahukah Anda?"*, *"Yuk simak!"*, *"Tidak dapat dipungkiri..."*), dilarang kosa kata terjemahan AI (*"transformasi digital"*, *"solusi komprehensif"*, *"ekosistem bisnis"*, *"langkah krusial"*, *"sebuah keharusan"*, *"di ujung jari Anda"*), dilarang pola robotik `"Bukan sekadar X, melainkan Y"` berulang & `"Tanpa A, tanpa B, tanpa C"`, serta dilarang penutup norak (*"Jadi, tunggu apa lagi?"*, *"Segera hubungi kami!"*).
-- **Pemisahan Narasi AI:**
-  - Pilar **Jasa Website**: 0% jargon tech stack / 0% jualan AI. Fokus pada konversi, kecepatan buka di HP, kredibilitas, & leads.
-  - Pilar **E-Course & Produk Digital**: baru boleh membahas cara merakit web app & otomasi Google Sheets + AI (`DigimongBot`, `DigimongPrompt`, checkout DOKU).
+- **Kebebasan Topik Instagram — Jangan Paksa Nyambung ke Web `digimong.id` (`DEC-039` — Anti-Kaku!):** Konten Instagram **tidak wajib** membahas paket, fitur, atau halaman yang ada di `www.digimong.id`. Jika topik yang dipilih bersifat bebas (edukasi bisnis/marketing umum, opini tajam, psikologi pembeli, tren internet/teknologi, cerita lapangan), tulis mengalir natural untuk audiens Instagram tanpa memaksakan jembatan jualan ke web `digimong.id`. Rujuk `brand/proof-bank.md` dan arahkan ke layanan `digimong.id` **HANYA bila topiknya memang berhubungan secara natural**.
+- **Pemisahan Narasi AI (`DEC-003`):**
+  - Saat menulis konten penawaran/edukasi **Jasa Website**: 0% jargon tech stack / 0% jualan "pakai AI". Fokus pada konversi, kecepatan buka di HP, kredibilitas, & leads.
+  - Saat menulis konten **E-Course & Produk Digital** atau konten bebas tentang tren/edukasi AI di IG: bebas bahas AI/otomasi; bila nyambung ke produk `digimong.id`, baru arahkan ke `/produk` (`DigimongBot`, `DigimongPrompt`, checkout DOKU).
 - **Zero Produk Lama, Zero Menghayal & Zero Lebay (`DEC-015`):** Tidak ada akun premium AI, SMM, lisensi, iPaymu, label "Populer", klaim angka/testimoni/cerita klien fiktif, atau bahasa hiperbola (*"dijamin laris"*, *"auto closing"*, *"omzet meledak"*). Jika memakai ilustrasi kasus tanpa klien riil, nyatakan jujur sebagai contoh simulasi atau observasi umum.
 
 ## Aturan Keras Kepadatan Copy, Bahasa Mengalir & Anti-Basic (`DEC-029`, `DEC-030`, `DEC-031`, `DEC-036`)
@@ -50,9 +51,9 @@
    ```json
    {
      "slug": "YYYY-MM-DD-slug",
-     "pillar": "bukti-kerja | edukasi-ai | penawaran",
+     "pillar": "edukasi-bebas | opini-tren | bukti-kerja | edukasi-ai | penawaran",
      "format": "carousel | single-plus-cta | single | reels",
-     "ctaMode": "dedicated-A1 | dedicated-A2 | integrated-B",
+     "ctaMode": "dedicated-A1 | dedicated-A2 | integrated-B | engagement-only",
      "targetPlatforms": ["instagram", "facebook"],
      "instagram": {
        "caption": "...",
@@ -62,11 +63,11 @@
      },
      "facebook": {
        "caption": "...",
-       "firstComment": "Coba langsung simulasi tampilan website untuk bisnis Anda di https://www.digimong.id",
+       "firstComment": "...",
        "hashtags": ["#digimongid"]
      },
      "cta": {
-       "type": "demo_web | whatsapp | ecourse_doku",
+       "type": "save_share | diskusi | whatsapp | web | ecourse_doku",
        "whatsappDisplay": "0878-9407-2115",
        "url": "https://www.digimong.id"
      }

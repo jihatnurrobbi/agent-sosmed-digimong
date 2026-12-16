@@ -1,8 +1,10 @@
 # Proof Bank & Fakta Bisnis Nyata — `digimong.id`
 
-> **Status:** Single Source of Truth Factual Reference (`DEC-015` — Zero Menghayal, Zero Lebay)
+> **Status:** Fact-Checking Reference untuk Fakta Bisnis `digimong.id` (`DEC-015` — Zero Menghayal, Zero Lebay)
 > **Sumber Verifikasi:** Halaman live `https://www.digimong.id/`, `/produk`, `/produk/bangun-web-app-otomasi-hitungan-menit-tanpa-harus-jago-coding`, `/faq` (diambil 2026-12-12) + `docs/Rencana-Bisnis-digimong_id-by-JNR-Update-2026.pdf`.
-> **Aturan Keras:** Semua angka, harga, fitur, studi kasus, dan janji dalam script/caption **WAJIB mengacu pada fakta di file ini** atau data baru yang diberikan langsung oleh founder. Dilarang keras mengarang cerita klien, testimoni, atau metrik tambahan.
+> **Aturan Keras (`DEC-015` + `DEC-039`):**
+> - **Kapan File Ini Dipakai:** File ini adalah **kamus verifikasi fakta HANYA ketika sebuah konten memang menyebut angka, harga, paket, fitur, portofolio, atau janji milik `digimong.id`** (dilarang mengarang klien/testimoni/metrik fiktif).
+> - **BUKAN Pembatas Riset & Ide Konten IG (`DEC-039`):** Saat founder meminta riset tren atau cari ide konten Instagram, agent **TIDAK WAJIB** membatasi topik hanya pada layanan, paket, FAQ, atau contoh di file ini! Eksplorasi ide Instagram bersifat bebas dan luas; hubungkan ke fakta di file ini **hanya jika topiknya memang berhubungan secara natural**.
 
 ---
 

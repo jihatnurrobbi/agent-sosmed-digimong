@@ -147,9 +147,10 @@ function main() {
     }
   }
 
-  // 3. AI narrative separation check for Jasa Website pillars
+  // 3. AI narrative separation check ONLY for Jasa Website pillars (DEC-003 + DEC-039)
   const pillar = copy?.pillar || '';
-  if (pillar && pillar !== 'edukasi-ai') {
+  const isJasaWebPillar = pillar === 'bukti-kerja' || pillar === 'penawaran';
+  if (isJasaWebPillar) {
     for (const pattern of JASA_WEB_FORBIDDEN_JARGON) {
       if (pattern.test(allText)) {
         errors.push(`Pemisahan narasi dilanggar (pilar "${pillar}"): ditemukan jargon teknis/AI (${pattern}).`);

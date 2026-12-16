@@ -1,11 +1,12 @@
 # Global State — digimong.id Social Media Team
 
-> **Last Updated:** 2026-12-16 15:54 WIB
-> **Updated By:** publisher
+> **Last Updated:** 2026-12-16 16:26 WIB
+> **Updated By:** lead-orchestrator
 > **Active Phase:** Phase 1 Pre-Production 100% COMPLETE — Ready for Live IG Rebrand & Batch 1 / 3 Pinned Posts Production
 
 ## 1. Fokus Saat Ini
-- **Upgrade Sistem Kerja, Riset/Script & Visual Direction v4 (`DEC-028` – `DEC-038`):**
+- **Upgrade Sistem Kerja, Riset/Script & Visual Direction v4 (`DEC-028` – `DEC-039`):**
+  - **Instagram-First Research & Ideation Freedom (`DEC-039` · Anti-Kaku):** Saat diminta riset atau cari ide konten Instagram, agent **TIDAK WAJIB mengikuti atau membatasi topik pada isi web `www.digimong.id`**! Eksplorasi ide bebas & luas sesuai kebutuhan Instagram (tren bisnis, marketing, psikologi konsumen, opini tajam, edukasi digital/web/AI umum, cerita lapangan). Hubungkan ke layanan/fakta web `digimong.id` (`brand/proof-bank.md`) **HANYA jika memang berhubungan secara natural**. `proof-bank.md` & daftar layanan di `brand-bible.md` adalah kamus cek fakta saat menyebut penawaran `digimong.id`, bukan kandang pembatas ide!
   - **Zero Em-Dash (`—`), Clean Caption & Researched Hashtags (`DEC-038`):** Dilarang memakai simbol `—` di seluruh copy/caption/slide; di caption IG/FB **jangan taruh harga, jangan taruh jam buka (`08.00–22.00 WIB`), & tidak perlu sebut simulasi HP di `www.digimong.id`**; hashtag wajib diriset dulu sesuai topik & target audiens Indonesia; selalu tampilkan caption & hashtag saat review.
   - **Mandatory Format & Visual Style Check (`DEC-035` + `DEC-037` · GATE #0):** Jika founder memilih topik/ide konten tanpa menyebutkan format (*Feed Single*, *Carousel*, *Reels*, *Story*) — dan khusus Carousel tanpa menyebut style visual (**`M1 · Full Metaphor`** vs **`M2 · Metaphor Cover + Topical Inner`**) — **WAJIB tanya singkat 1 kali di awal** (disertai rekomendasi) sebelum menyusun `brief.md` / draft naskah.
   - **Balanced Flowing Content Slides & Anti-Basic Standard (`DEC-036`):** Slide 01 Cover (≤4 kata `T2`) & Slide CTA (`A1`/`A2`, 4 elemen) tetap ultra-minimalist; **Slide Isi (`02`..`N-1`) takaran pas `14–22 kata` (maks. 2 baris mengalir, tetap ≥35% whitespace)** dengan **bahasa Indonesia natural tidak kaku** dan **poin isi berbobot/non-basic**.

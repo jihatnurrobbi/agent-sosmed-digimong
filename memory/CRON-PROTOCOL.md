@@ -8,7 +8,7 @@ Setiap cron run selalu dimulai dalam kondisi "ingatan kosong" (fresh session). K
 2. **Boot Memory:** Jalankan `npm run memory:boot` lalu baca `memory/STATE.md`, `memory/DECISIONS.md`, dan `calendar/queue.json`.
 3. **Execute Job Sesuai Tipe Cron:**
    - **Tipe A — Weekly Research Cron** *(misal: setiap Senin 08:00 WIB)*:
-     - Lakukan riset tren industri & kompetitor (`agents/researcher.md`), cek `memory/CONTENT-MEMORY.md` agar anti-duplikat.
+     - Lakukan riset tren industri, topik bebas Instagram-native (`DEC-039` — tidak wajib terpaku isi web `www.digimong.id`; hubungkan ke `digimong.id` hanya bila nyambung natural), & kompetitor (`agents/researcher.md`), cek `memory/CONTENT-MEMORY.md` agar anti-duplikat.
      - Simpan laporan ke `research/YYYY-MM-DD-weekly-research.md` dan tambah usulan ke `memory/CONTENT-MEMORY.md` (status: `proposed`).
      - Update `memory/STATE.md` bagian "Menunggu Approval Founder".
    - **Tipe B — Scheduled Publisher Cron** *(misal: tiap 30 menit atau jam tayang tetap)*:

@@ -1,7 +1,8 @@
 # Brand Bible — digimong.id (by JNR)
 
 > Sumber utama: `docs/Rencana-Bisnis-digimong_id-by-JNR-Update-2026.pdf` & design tokens live `www.digimong.id` (Desember 2026).
-> File ini wajib dibaca oleh **semua AI agent** sebelum melakukan riset, copywriting, desain, pembuatan Reels, atau QA.
+> File ini wajib dibaca oleh **semua AI agent** untuk menjaga identitas, tone, warna, dan guardrails brand.
+> **PENTING — Ruang Lingkup (`DEC-039` Anti-Kaku):** Detail layanan, paket, dan isi website `www.digimong.id` di file ini berfungsi sebagai **acuan fakta HANYA ketika konten memang membahas atau menyinggung layanan/produk `digimong.id`**. Saat founder meminta **riset tren atau mencari ide konten Instagram**, agent **TIDAK WAJIB** terpaku pada isi web `digimong.id` — bebas mengeksplorasi topik yang lebih luas & relevan untuk Instagram, dan hanya menghubungkannya ke `digimong.id` jika memang nyambung secara natural!
 
 ## 1. Identitas Inti
 - **Nama Brand:** `digimong.id` *(selalu huruf kecil, jangan ditulis `DIGIMONG` atau `Digimong.ID`)*.
@@ -65,12 +66,12 @@
 
 ## 6. Guardrails Keras (WAJIB Lolos QA Sebelum Publish)
 1. **PEMISAHAN NARASI AI (SANGAT PENTING):**
-   - Di konten **Jasa Website / Web App Custom**: **DILARANG** menjual atau menonjolkan "pakai AI", nama framework/tech stack (Next.js, React, Tailwind, dll.), atau jargon teknis. Fokus 100% ke hasil bisnis (prospek masuk, konversi, kecepatan buka di HP, kredibilitas).
-   - Narasi **cara pakai AI & otomasi** hanya boleh muncul di konten **Pilar E-Course AI & Produk Digital**.
+   - Di konten yang membahas/menawarkan **Jasa Website / Web App Custom**: **DILARANG** menjual atau menonjolkan "pakai AI", nama framework/tech stack (Next.js, React, Tailwind, dll.), atau jargon teknis. Fokus 100% ke hasil bisnis (prospek masuk, konversi, kecepatan buka di HP, kredibilitas).
+   - Narasi **cara pakai AI & otomasi** boleh hadir bebas di konten edukasi/tren AI Instagram (`DEC-039`) maupun **Pilar E-Course AI & Produk Digital** (bila mempromosikan kelas/produk digital `digimong.id`).
 2. **ZERO PRODUK LAMA:** Dilarang menyebut akun premium AI, jual lisensi, SMM, "Saldo Akun Digimong", atau iPaymu.
 3. **ZERO KLAIM KOSONG:** Dilarang mengarang angka ("50+ proyek", "100+ klien puas", testimoni fiktif). Testimoni hanya boleh ditampilkan jika terverifikasi dengan nama lengkap + jabatan/nama usaha nyata.
 4. **ZERO LABEL "POPULER"** pada daftar paket layanan.
-5. **PRIORITAS FASE 0–3 BULAN:** Fokus menyelaraskan pesan `"Website yang kerja, bukan cuma pajangan."`, mendorong paket **Landing page / Siap iklan** & **E-Course AI**, serta konten bukti kerja / bedah website spesifik per industri (jasa, B2B, kuliner, fashion, logistik).
+5. **FLEKSIBILITAS IDE INSTAGRAM (`DEC-039`):** Fokus bisnis di atas adalah kompas arah komersial jangka panjang, **BUKAN batasan kaku saat riset & cari ide konten Instagram**. Ide konten Instagram boleh bebas dan luas mengikuti tren/kebutuhan audiens, lalu dihubungkan ke layanan `digimong.id` hanya jika memang nyambung secara natural.
 
 ## 7. Kompetitor Acuan (Untuk Riset Agent)
 - **GoSocial (`gosocial.co.id`):** Adopsi standar testimoni terverifikasi & kejelasan struktur layanan; **jangan tiru** gaya agency besar.
