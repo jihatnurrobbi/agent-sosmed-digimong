@@ -1,12 +1,29 @@
 {
   "slug": "2026-12-15-admin-sibuk-chat-closing-tipis",
-  "status": "approved",
+  "status": "scheduled",
   "format": "carousel",
+  "visualStyle": "M2-bespoke-anti-template",
   "slideCount": 5,
   "ctaMode": "dedicated-A1",
   "productionMode": "full-imagegen",
-  "updatedAt": "2026-12-15T17:13:00+07:00",
-  "updatedBy": "lead-orchestrator",
+  "scheduledAt": "2026-12-17T17:00:00+07:00",
+  "timezone": "Asia/Jakarta",
+  "provider": "metricool",
+  "metricool": {
+    "blogId": "7055685",
+    "instagram": {
+      "postId": 471241458,
+      "uuid": "-4301090546820365879",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7055685&openWithPostUuid=-4301090546820365879"
+    },
+    "facebook": {
+      "postId": 471241528,
+      "uuid": "-7399104186976546942",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7055685&openWithPostUuid=-7399104186976546942"
+    }
+  },
+  "updatedAt": "2026-12-16T21:24:00+07:00",
+  "updatedBy": "publisher",
   "approvedByFounder": true,
-  "notes": "APPROVED oleh founder (5-Slide Complete PAS TOFU v4.1 Full AI ImageGen, 1080x1350 semua, Typography T2: Slide 01 Barlow Condensed 800 ALL-CAPS + Slide 02-05 Bricolage Grotesque Sentence Case, lolos QA visual & qa-check.mjs). Tersimpan juga sebagai acuan resmi brand/feed-v4-references/. Siap dijadwalkan via Metricool."
+  "notes": "APPROVED founder & dijadwalkan otomatis (autoPublish: true) via Metricool MCP untuk Kamis 2026-12-17 pukul 17:00 WIB di IG @digimong.id (ID 471241458) & FB Page digimong.id (ID 471241528). Versi Bespoke Anti-Template DEC-040 + Style M2 + DEC-036 + DEC-038."
 }

@@ -1,20 +1,25 @@
-# QA & Brand Guardian Report (v4.1 — 5-Slide Complete PAS TOFU) — `2026-12-15-admin-sibuk-chat-closing-tipis`
+# QA Guardian Report (v4.4 Bespoke Anti-Template · `DEC-040`) - `2026-12-15-admin-sibuk-chat-closing-tipis`
 
-- **Status Akhir:** **`PASS (Siap Review Founder)`**
-- **Tanggal Audit:** 2026-12-15 17:13 WIB
-- **Mode Produksi:** `Full AI ImageGen` (Codex `image_gen.imagegen` dengan referensi logo, spesimen `Barlow Condensed 800`, & gaya studio resmi)
-- **Automated Check (`npm run qa:check`):** **PASS — 0 errors, 0 warnings**
+- **Tanggal QA:** 2026-12-16
+- **Format & Style:** Instagram & Facebook Feed Carousel 5 Slide (`1080×1350`, 4:5 · Full AI ImageGen Codex · **`Style M2` + `DEC-040` Bespoke Creative Composition**)
+- **Status QA:** **PASS - SIAP REVIEW FINAL FOUNDER (`in_review`)** *(Arsip `M1` lama di `assets/archive-m1/`; belum dijadwalkan/dipublikasikan sampai approval founder - `DEC-009`)*
 
-## Hasil Audit Checklist Wajib
-1. **Identitas & Penulisan Brand:** PASS — seluruh penulisan `digimong.id` huruf kecil, sudut pandang `"saya"` & `"Anda"` di IG & FB, ZERO nama pribadi founder & ZERO nama kota (`DEC-019`).
-2. **Pemisahan Narasi AI (`DEC-003`):** PASS — 0% jargon tech stack & 0% bahas AI (Pilar Bukti Kerja Jasa Website).
-3. **Zero Produk Lama, Menghayal & Lebay (`DEC-015`):** PASS — 0% klaim angka fiktif, 0% testimoni palsu, 0% bahasa hiperbola.
-4. **Typography System `T2 · Hybrid Cover+Calm` (`DEC-032`):** PASS — Slide 01 memakai **`Barlow Condensed ExtraBold (800)` ALL-CAPS** terbuka & lega (bukan *Anton* sempit), sedangkan Slide `02`–`05` seragam penuh memakai **`Bricolage Grotesque ExtraBold`** Sentence Case + **`Plus Jakarta Sans`** rata kiri.
-5. **Keutuhan Script PAS + Ultra-Minimalist (`DEC-029`, `DEC-031`):**
-   - **Slide 01 (`1080×1350`, Selat Dark · Hook `T2`):** PASS — Logo `digimong.id` (`L1`, titik Kunyit), `01`, `CHAT RAMAI. CLOSING TIPIS.` (4 kata ALL-CAPS `Barlow Condensed 800`), timbangan neraca kuningan amplop berat vs 1 koin emas, ruang napas >40%. Also tersimpan sebagai benchmark utama `brand/feed-v4-references/slide-01-hook-scale-dark.png`.
-   - **Slide 02 (`1080×1350`, Kertas Light · Agitate):** PASS — Logo `digimong.id` (`L1`, titik Kunyit), `02`, `Admin ulang harga puluhan kali.` / `Mayoritas cuma cek ombak.` (9 kata), stempel kayu-kuningan + barisan kartu putih kosong identik, zero teks acak di kartu.
-   - **Slide 03 (`1080×1350`, Selat Dark · Solution):** PASS — Logo `digimong.id` (`L1`, titik Kunyit), `03`, `Saring dulu sebelum chat.` / `Taruh detail & harga di website.` (10 kata), saringan kuningan + cangkir teh bercahaya emas jernih di meja batu gelap Selat.
-   - **Slide 04 (`1080×1350`, Kertas Light · Payoff):** PASS — Logo `digimong.id` (`L1`, titik Kunyit), `04`, `Yang chat WA sudah paham.` / `Obrolan fokus ke transaksi.` (9 kata), cangkir teh emas bening tanpa saringan + 1 koin emas Kunyit polos di meja terang Kertas.
-   - **Slide 05 (`1080×1350`, Selat Dark · Dedicated CTA `A1`):** PASS — HANYA 4 elemen bersih (`digimong.id` + `05`, `Mau alur chat bisnis lebih rapi?`, Pill Kunyit WA `0878-9407-2115 →`, `www.digimong.id`), ruang napas >55%, 0% eyebrow/sub-paragraf/jam buka/link kedua.
-6. **Caption IG & FB Terpisah:** PASS — caption FB berbeda dari IG, 4 hashtag relevan di IG, alt-text & keyword SEO lengkap, semua detail penjelas (diskusi gratis, jam respons `08.00–22.00 WIB`, simulasi HP) tersimpan rapi di Caption.
-7. **Safety Gate #2 (`DEC-009`):** Status **`in_review`** — belum dijadwalkan atau dipublikasikan sebelum `approved` eksplisit dari founder.
+---
+
+## 1. Pemeriksaan Teknis & Dimensi Aset
+| Slide | File | Komposisi Bespoke (`DEC-040` · 0% Kloning Template) | Dimensi | Ukuran | Hasil |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **01** | `assets/slide-01.png` | Cover Metaphor (`T2` ALL-CAPS · Timbangan amplop vs koin) | `1080×1350 px` | `2483.8 KB` | PASS (Tetap) |
+| **02** | `assets/slide-02.png` | Overhead Tactile Flat-Lay (Slip `Harga?`/`Pricelist?`/`Berapa kak?`/`Info harga?` menimbun kartu Kunyit `Siap Order`) | `1080×1350 px` | `2465.4 KB` | PASS |
+| **03** | `assets/slide-03.png` | Asymmetric 3D Perspective Split (Kartu feed pudar kiri vs lembar halaman 3D `Paket`/`Detail`/`Harga` + `Lanjut WA ->` kanan) | `1080×1350 px` | `2296.8 KB` | PASS |
+| **04** | `assets/slide-04.png` | Quiet Morning Desk (Kartu pesan melayang `Contoh Simulasi` + pill `Siap Transaksi` + tepi cangkir kopi keramik) | `1080×1350 px` | `2218.7 KB` | PASS |
+| **05** | `assets/slide-05.png` | Dedicated CTA `A1` Ultra-Clean 4 Elemen | `1080×1350 px` | `2155.2 KB` | PASS (Tetap) |
+
+---
+
+## 2. Checklist Visual, Tipografi & Guardrails (`DEC-002` - `DEC-040`)
+- [x] **Anti-Template Creative Freedom (`DEC-040`):** 0% cetakan template HP/kartu 2 baris dari post sebelumnya; setiap slide punya sudut kamera, tekstur, dan struktur visual bespoke yang unik namun tetap 100% menyatu dalam DNA brand `digimong.id`.
+- [x] **Typography `T2` & Takaran `DEC-036`:** Cover 4 kata ALL-CAPS lega; Slide `02`-`04` tepat 19-20 kata mengalir (2 baris, non-basic, >=35% whitespace).
+- [x] **Logo `L1` & Ejaan 100% Akurat:** `digimong.id` huruf kecil + titik Kunyit di pojok kiri atas seluruh 5 slide; nomor `01`-`05` rapi; zero typo & zero teks acak di semua slip/label/kartu.
+- [x] **DEC-038 Clean Copy & Researched Hashtags:** Zero simbol em-dash (`—`) di 5 slide dan caption IG/FB; zero harga/jam buka/simulasi HP di caption; 5 hashtag IG teriset & 3 hashtag FB teriset.
+- [x] **Automated Validator (`npm run qa:check`):** `[PASS]` - 0 errors, 0 warnings.

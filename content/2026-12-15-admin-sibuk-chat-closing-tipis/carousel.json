@@ -1,7 +1,8 @@
 {
   "slug": "2026-12-15-admin-sibuk-chat-closing-tipis",
   "aspectRatio": "4:5",
-  "styleSystem": "Editorial Minimalist v4.1 (5-Slide Complete PAS TOFU · DEC-029 to DEC-032)",
+  "styleSystem": "Editorial Minimalist v4.4 - Bespoke Creative Style M2 (Anti-Template DEC-040 · DEC-029 to DEC-040)",
+  "visualStyle": "M2-bespoke-anti-template",
   "productionMode": "full-imagegen",
   "fontSystem": {
     "system": "T2 Hybrid Cover+Calm (DEC-032)",
@@ -20,7 +21,7 @@
       "theme": "Selat Dark Moody (#0d2b30)",
       "textPreset": "Preset 2A Pure White Headline",
       "headline": "CHAT RAMAI.\nCLOSING TIPIS.",
-      "visualMetaphor": "Satu timbangan neraca logam kuningan minimalis di atas meja batu gelap Selat (#0d2b30): piringan kiri berat turun penuh tumpukan amplop pesan kosong, piringan kanan terangkat tinggi hanya satu koin emas Kunyit. Headline memakai Barlow Condensed ExtraBold (800) ALL-CAPS dengan tracking lega (T2)."
+      "visualMetaphor": "[KEEP EXISTING FINAL] Timbangan neraca logam kuningan minimalis di atas batu gelap Selat: tumpukan amplop kosong vs 1 koin emas Kunyit."
     },
     {
       "slide": 2,
@@ -28,9 +29,9 @@
       "filename": "assets/slide-02.png",
       "theme": "Kertas Bright Studio (#f5f6f3)",
       "textPreset": "Preset 4 All-Selat Headline (#0d2b30)",
-      "headline": "Admin ulang harga\npuluhan kali.",
-      "subline": "Mayoritas cuma cek ombak.",
-      "visualMetaphor": "Satu stempel kuningan dan kayu minimalis di atas meja batu terang Kertas (#f5f6f3) bersanding dengan barisan kartu kertas putih kosong identik yang berjajar rapi ke belakang, diterangi bayangan jendela diagonal lembut. Zero teks di kartu, ruang atas ≥38% terang polos untuk Logo L1 dan Headline."
+      "headline": "Admin berubah jadi\nmesin pricelist.",
+      "body": "Puluhan chat cuma tanya harga lalu hilang. Yang beneran mau beli malah telat dibalas.",
+      "visualMetaphor": "[Bespoke DEC-040 - Overhead Tactile Flat-Lay, ZERO phone mockup] Foto editorial dari sudut atas di meja terang Kertas (#f5f6f3) dengan cahaya matahari miring: tumpukan berserakan slip kertas pesan berwarna krem/putih tipis yang terus mengulang teks 'Harga?', 'Pricelist?', 'Berapa kak?' menimbun satu kartu kuning Kunyit (#f4b400) bertuliskan 'Siap Order' yang nyaris tenggelam di bagian bawah tumpukan."
     },
     {
       "slide": 3,
@@ -38,9 +39,9 @@
       "filename": "assets/slide-03.png",
       "theme": "Selat Dark Moody (#0d2b30)",
       "textPreset": "Preset 1 Two-Tone Editorial (Kunyit #f4b400 + Putih #f5f6f3)",
-      "headline": "Saring dulu\nsebelum chat.",
-      "subline": "Taruh detail & harga di website.",
-      "visualMetaphor": "Satu saringan teh kuningan presisi di atas cangkir kaca bening pada meja batu gelap Selat (#0d2b30) dengan cahaya hangat miring dari kanan atas: ampas daun gelap tertahan rapi di atas saringan, cairan teh amber bening bercahaya keemasan di dalam gelas. Ruang atas ≥38% gelap tenang untuk Logo L1 dan Headline."
+      "headline": "Biar halaman yang\nmenyaring duluan.",
+      "body": "Orang malas baca info tercecer di feed. Satu halaman rapi langsung jawab detail sebelum chat.",
+      "visualMetaphor": "[Bespoke DEC-040 - Asymmetric Perspective Split, ZERO 2-row comparison card] Komposisi perspektif editorial asimetris di latar gelap Selat (#0d2b30): di sisi kiri-bawah tampak beberapa kartu kotak feed kecil pudar tersebar miring berantakan, sementara di sisi kanan-bawah berdiri tegak satu lembar halaman web bersih terang (#f5f6f3) bersudut perspektif 3D lembut tersusun rapi dengan label jelas 'Paket', 'Detail', 'Harga' dan tombol Kunyit 'Lanjut WA ->' di bawah cahaya hangat miring."
     },
     {
       "slide": 4,
@@ -48,9 +49,9 @@
       "filename": "assets/slide-04.png",
       "theme": "Kertas Bright Studio (#f5f6f3)",
       "textPreset": "Preset 1 Two-Tone Editorial (Selat #0d2b30 + Kunyit #d89600)",
-      "headline": "Yang chat WA\nsudah paham.",
-      "subline": "Obrolan fokus ke transaksi.",
-      "visualMetaphor": "Penutup metafora yang tenang: satu cangkir kaca berisi teh emas bening jernih (tanpa ampas dan tanpa saringan lagi) bersanding rapi dengan satu koin emas Kunyit di atas meja batu terang Kertas (#f5f6f3) bermandikan cahaya matahari pagi diagonal lembut. Ruang atas ≥38% terang lega."
+      "headline": "Chat berkurang,\nclosing lebih tenang.",
+      "body": "Yang masuk WA sudah cocok paket dan harga. Admin fokus bantu transaksi, bukan copy-paste.",
+      "visualMetaphor": "[Bespoke DEC-040 - Quiet Desk Floating Card + Ceramic Coffee Accent, ZERO phone frame] Komposisi tenang di atas permukaan batu terang Kertas (#f5f6f3) dengan sinar pagi diagonal: satu kartu pesan minimalis super bersih berbayangan alami (berlabel kecil 'Contoh Simulasi') melayang lembut dengan pesan matang 'Halo, saya sudah baca rincian di web. Mau lanjut pesan paket ini.' plus badge bulat kecil hijau-gelap 'Siap Transaksi', bersanding dengan tepi secangkir kopi keramik hangat setengah terpotong di sudut kanan bawah."
     },
     {
       "slide": 5,

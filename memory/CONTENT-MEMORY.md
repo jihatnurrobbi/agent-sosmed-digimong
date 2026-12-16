@@ -7,6 +7,7 @@
 | Tanggal | Slug | Pilar | Format | Hook Utama | Platform | Status | Performa / Insight |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | 2026-12-16 19:00 WIB | `2026-12-15-jasa-web-murah-vs-iklan-boncos` | Bukti Kerja & Bedah Website (TOFU→MOFU) | Carousel 5 slide (4:5 · Style `M2` · `T2`) | `HEMAT 500RB. BONCOS 5JT.` | IG `@digimong.id` (ID `470784098`) + FB Page (ID `470784135`) | `scheduled` (Metricool `autoPublish`) | Menunggu data Insights 7 hari pasca tayang |
+| 2026-12-17 17:00 WIB | `2026-12-15-admin-sibuk-chat-closing-tipis` | Bukti Kerja & Bedah Website (TOFU) | Carousel 5 slide (4:5 · Bespoke `M2` · `DEC-040`) | `CHAT RAMAI. CLOSING TIPIS.` | IG `@digimong.id` (ID `471241458`) + FB Page (ID `471241528`) | `scheduled` (Metricool `autoPublish`) | Menunggu data Insights 7 hari pasca tayang |
 
 ## 2. Idea Backlog (Siap Dipilih Founder)
 | ID | Pilar | Format Saran | Ide Topik / Angle | Status |
@@ -29,7 +30,7 @@
 | `website-jadi-mesin-kerja-webapp` | Penawaran Langsung & Transparansi | Carousel 6 slide (4:5) | Website sekarang bisa terima bayar otomatis, atur member, sampai kelola operasional. | `idea` (`research/2026-12-15-ide-konten-website-jaman-sekarang.md`) |
 | `kapan-gratis-vs-website-custom` | Penawaran Langsung & Transparansi | Carousel 6 slide (4:5) | Jujur saja: kapan bisnis cukup pakai alat gratis vs kapan butuh website custom. | `idea` (`research/2026-12-15-ide-konten-website-jaman-sekarang.md`) |
 | `google-sheets-jadi-webapp-ai` | Edukasi AI & Otomasi Kerja | Reels (30 dtk) | Ubah Google Sheets jadi web app pencatat operasional sendiri (khusus E-Course `/produk`). | `idea` (`research/2026-12-15-ide-konten-website-jaman-sekarang.md`) |
-| `admin-sibuk-chat-closing-tipis` | Bukti Kerja & Bedah Website (TOFU) | Carousel IG/FB 5 slide (4:5 · Complete PAS v4.1) | Chat ramai. Closing tipis. | `approved` (`content/2026-12-15-admin-sibuk-chat-closing-tipis/`) |
+| `admin-sibuk-chat-closing-tipis` | Bukti Kerja & Bedah Website (TOFU) | Carousel IG/FB 5 slide (4:5 · Bespoke `M2` · `DEC-040`) | Chat ramai. Closing tipis. | `scheduled` (`2026-12-17 17:00 WIB` via Metricool) |
 | `dasbor-iklan-ramai-rekening-sepi` | Bukti Kerja & Bedah Website (TOFU) | Reels 30 dtk | Dasbor iklan kelihatan ramai chat masuk, tapi rekening tetap sepi (masalah CTWA tanpa saringan). | `idea` (`research/2026-12-15-ide-konten-tofu-berbasis-masalah.md`) |
 | `produk-bagus-hilang-di-google` | Bukti Kerja & Bedah Website (TOFU) | Feed Single 4:5 / Reels 25 dtk | Produk sudah bagus bertahun-tahun, tapi di Google bisnis seperti tidak ada. | `idea` (`research/2026-12-15-ide-konten-tofu-berbasis-masalah.md`) |
 | `kirim-katalog-pdf-lewat-wa` | Bukti Kerja & Bedah Website (TOFU) | Carousel 6 slide / Reels 26 dtk | Masih kirim katalog PDF belasan megabyte setiap kali calon klien tanya layanan? | `idea` (`research/2026-12-15-ide-konten-tofu-berbasis-masalah.md`) |

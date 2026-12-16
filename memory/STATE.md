@@ -1,11 +1,12 @@
 # Global State — digimong.id Social Media Team
 
-> **Last Updated:** 2026-12-16 16:26 WIB
-> **Updated By:** lead-orchestrator
+> **Last Updated:** 2026-12-16 21:23 WIB
+> **Updated By:** publisher
 > **Active Phase:** Phase 1 Pre-Production 100% COMPLETE — Ready for Live IG Rebrand & Batch 1 / 3 Pinned Posts Production
 
 ## 1. Fokus Saat Ini
-- **Upgrade Sistem Kerja, Riset/Script & Visual Direction v4 (`DEC-028` – `DEC-039`):**
+- **Upgrade Sistem Kerja, Riset/Script & Visual Direction v4 (`DEC-028` – `DEC-040`):**
+  - **Anti-Template Creative Layout Freedom (`DEC-040`):** Dilarang menyamakan cetakan layout antar postingan (mis. selalu HP di tengah bawah + kartu 2 baris). Kunci hanya 4 DNA brand (warna `Selat`/`Kertas`/`Kunyit`, Tipografi `T2`, Logo `L1`, kualitas editorial bersih), sedangkan komposisi visual wajib terus berevolusi, kreatif, dan bespoke sesuai topik (jangan kirim slide isi post lama sebagai cetakan layout!).
   - **Instagram-First Research & Ideation Freedom (`DEC-039` · Anti-Kaku):** Saat diminta riset atau cari ide konten Instagram, agent **TIDAK WAJIB mengikuti atau membatasi topik pada isi web `www.digimong.id`**! Eksplorasi ide bebas & luas sesuai kebutuhan Instagram (tren bisnis, marketing, psikologi konsumen, opini tajam, edukasi digital/web/AI umum, cerita lapangan). Hubungkan ke layanan/fakta web `digimong.id` (`brand/proof-bank.md`) **HANYA jika memang berhubungan secara natural**. `proof-bank.md` & daftar layanan di `brand-bible.md` adalah kamus cek fakta saat menyebut penawaran `digimong.id`, bukan kandang pembatas ide!
   - **Zero Em-Dash (`—`), Clean Caption & Researched Hashtags (`DEC-038`):** Dilarang memakai simbol `—` di seluruh copy/caption/slide; di caption IG/FB **jangan taruh harga, jangan taruh jam buka (`08.00–22.00 WIB`), & tidak perlu sebut simulasi HP di `www.digimong.id`**; hashtag wajib diriset dulu sesuai topik & target audiens Indonesia; selalu tampilkan caption & hashtag saat review.
   - **Mandatory Format & Visual Style Check (`DEC-035` + `DEC-037` · GATE #0):** Jika founder memilih topik/ide konten tanpa menyebutkan format (*Feed Single*, *Carousel*, *Reels*, *Story*) — dan khusus Carousel tanpa menyebut style visual (**`M1 · Full Metaphor`** vs **`M2 · Metaphor Cover + Topical Inner`**) — **WAJIB tanya singkat 1 kali di awal** (disertai rekomendasi) sebelum menyusun `brief.md` / draft naskah.
@@ -54,7 +55,7 @@
 
 - 15 Des 2026 | Chat ramai v4.1, 5 PNG siap review founder. Margin logo slide terang sedikit berbeda. Belum dijadwalkan.
 
-- 2026-12-15 | Chat ramai. Closing tipis. Cover T2 Full ImageGen selesai, QA visual 1080x1350 lulus. Slide 02-05 tetap. Menunggu jadwal founder.
+- 2026-12-16 | Chat ramai. Closing tipis. (5-slide Carousel Bespoke Anti-Template DEC-040 + Style M2 + DEC-036 + DEC-038; arsip M1 di assets/archive-m1/) APPROVED founder & SCHEDULED via Metricool MCP (autoPublish: true) untuk Kamis 2026-12-17 pukul 17:00 WIB di IG @digimong.id (ID 471241458) & FB Page (ID 471241528).
 - 2026-12-16 | Hemat 500rb. Boncos 5jt. (5-slide Carousel Style M2 DEC-037 + T2 + DEC-036 + DEC-038) SCHEDULED via Metricool MCP (autoPublish: true) untuk Rabu 2026-12-16 pukul 19:00 WIB di IG @digimong.id (ID 470784098) & FB Page (ID 470784135).
 
 - 2026-12-16 | jasa-web-murah-vs-iklan-boncos | Gate 1 disetujui di percakapan induk. Lima PNG 1080x1350 siap review akhir founder. Belum dijadwalkan.
