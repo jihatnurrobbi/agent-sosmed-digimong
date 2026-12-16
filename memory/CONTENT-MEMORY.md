@@ -6,7 +6,7 @@
 ## 1. Published & Scheduled Archive
 | Tanggal | Slug | Pilar | Format | Hook Utama | Platform | Status | Performa / Insight |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| *(Belum ada konten tayang)* | - | - | - | - | - | - | - |
+| 2026-12-16 19:00 WIB | `2026-12-15-jasa-web-murah-vs-iklan-boncos` | Bukti Kerja & Bedah Website (TOFU→MOFU) | Carousel 5 slide (4:5 · Style `M2` · `T2`) | `HEMAT 500RB. BONCOS 5JT.` | IG `@digimong.id` (ID `470784098`) + FB Page (ID `470784135`) | `scheduled` (Metricool `autoPublish`) | Menunggu data Insights 7 hari pasca tayang |
 
 ## 2. Idea Backlog (Siap Dipilih Founder)
 | ID | Pilar | Format Saran | Ide Topik / Angle | Status |
@@ -41,7 +41,7 @@
 | `nomor-wa-diblokir-ganti-admin` | Bukti Kerja & Bedah Website (TOFU) | Feed Single 4:5 / Reels 24 dtk | Nomor WhatsApp bisnis tiba-tiba diblokir atau ganti admin, pelanggan lama cari ke mana? | `idea` (`research/2026-12-15-ide-konten-tofu-berbasis-masalah.md`) |
 | `domain-disandera-vendor-hilang` | Bukti Kerja & Bedah Website (TOFU) | Carousel 5–6 slide (4:5) | VENDOR HILANG. WEBSITE MATI. (Bahaya domain atas nama vendor di jasa web murah) | `idea` (`research/2026-12-15-riset-ide-konten-jasa-website-indonesia.md`) |
 | `kaget-tagihan-tahun-kedua` | Penawaran Langsung & Transparansi (TOFU→MOFU) | Carousel 5–6 slide (4:5) | MURAH AWAL. KAGET TAHUN KEDUA. (Bongkar jebakan gratis domain & biaya perpanjangan) | `idea` (`research/2026-12-15-riset-ide-konten-jasa-website-indonesia.md`) |
-| `jasa-web-murah-vs-iklan-boncos` | Bukti Kerja & Bedah Website (TOFU→MOFU) | Carousel 5 slide (4:5 · Style `M2` · `T2` · `DEC-036`/`037`) | HEMAT 500RB. BONCOS 5JT. (Klik palsu & algoritma iklan buta pada web asal murah) | `approved` (`content/2026-12-15-jasa-web-murah-vs-iklan-boncos/`) |
+| `jasa-web-murah-vs-iklan-boncos` | Bukti Kerja & Bedah Website (TOFU→MOFU) | Carousel 5 slide (4:5 · Style `M2` · `T2` · `DEC-036`/`037`) | HEMAT 500RB. BONCOS 5JT. (Klik palsu & algoritma iklan buta pada web asal murah) | `scheduled` (`2026-12-16 19:00 WIB` via Metricool) |
 | `website-sepi-toko-di-hutan` | Bukti Kerja & Bedah Website (TOFU) | Carousel 5 slide (4:5) | JANGAN BIKIN WEBSITE DULU. (Mitos asal online langsung ramai vs toko di tengah hutan) | `idea` (`research/2026-12-15-riset-ide-konten-jasa-website-indonesia.md`) |
 | `potongan-marketplace-gerus-margin` | Bukti Kerja & Bedah Website (TOFU) | Reels 28–30 dtk | OMZET RAMAI. CAIRNYA TIPIS. (Potongan admin marketplace naik → arahkan repeat order ke web sendiri) | `idea` (`research/2026-12-15-riset-ide-konten-jasa-website-indonesia.md`) |
 | `slogan-puitis-bikin-bingung` | Bukti Kerja & Bedah Website (MOFU) | Carousel 6 slide (4:5) | SLOGAN PUITIS BIKIN KABUR. (Bedah penyakit judul website Indonesia yang bikin bingung di HP) | `idea` (`research/2026-12-15-riset-ide-konten-jasa-website-indonesia.md`) |

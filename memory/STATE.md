@@ -1,7 +1,7 @@
 # Global State — digimong.id Social Media Team
 
-> **Last Updated:** 2026-12-16 15:35 WIB
-> **Updated By:** lead-orchestrator
+> **Last Updated:** 2026-12-16 15:54 WIB
+> **Updated By:** publisher
 > **Active Phase:** Phase 1 Pre-Production 100% COMPLETE — Ready for Live IG Rebrand & Batch 1 / 3 Pinned Posts Production
 
 ## 1. Fokus Saat Ini
@@ -54,6 +54,6 @@
 - 15 Des 2026 | Chat ramai v4.1, 5 PNG siap review founder. Margin logo slide terang sedikit berbeda. Belum dijadwalkan.
 
 - 2026-12-15 | Chat ramai. Closing tipis. Cover T2 Full ImageGen selesai, QA visual 1080x1350 lulus. Slide 02-05 tetap. Menunggu jadwal founder.
-- 2026-12-16 | Hemat 500rb. Boncos 5jt. (5-slide Carousel Style M2 DEC-037 + T2 + DEC-036 Full AI ImageGen via Codex; arsip M1 di assets/archive-m1/) APPROVED oleh founder. Semua 1080x1350 lolos QA visual & qa-check.mjs [PASS]. Siap dijadwalkan via Metricool.
+- 2026-12-16 | Hemat 500rb. Boncos 5jt. (5-slide Carousel Style M2 DEC-037 + T2 + DEC-036 + DEC-038) SCHEDULED via Metricool MCP (autoPublish: true) untuk Rabu 2026-12-16 pukul 19:00 WIB di IG @digimong.id (ID 470784098) & FB Page (ID 470784135).
 
 - 2026-12-16 | jasa-web-murah-vs-iklan-boncos | Gate 1 disetujui di percakapan induk. Lima PNG 1080x1350 siap review akhir founder. Belum dijadwalkan.
