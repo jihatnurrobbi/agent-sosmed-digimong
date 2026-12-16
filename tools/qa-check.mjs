@@ -180,6 +180,38 @@ function main() {
     if (!copy.instagram?.altText) {
       warnings.push('Alt-text Instagram kosong (penting untuk IG SEO).');
     }
+    // 6. DEC-038 Clean Caption & Zero Em-Dash checks
+    const captionFields = [
+      ['instagram.caption', copy.instagram?.caption || ''],
+      ['facebook.caption', copy.facebook?.caption || ''],
+      ['facebook.firstComment', copy.facebook?.firstComment || ''],
+    ];
+    for (const [label, text] of captionFields) {
+      if (text.includes('—')) {
+        errors.push(`Simbol em-dash (—) dilarang di ${label} (DEC-038). Ganti dengan titik atau koma.`);
+      }
+      if (/08[.:]00\s*[–-]\s*22[.:]00|jam\s*(buka|operasional|respons)/i.test(text)) {
+        errors.push(`Jam buka/operasional dilarang dicantumkan di ${label} (DEC-038).`);
+      }
+      if (/simulasi(\s+tampilan)?\s+hp|coba\s+simulasi/i.test(text)) {
+        errors.push(`Penyebutan simulasi HP tidak perlu dicantumkan di ${label} (DEC-038).`);
+      }
+      if (/\bRp\s?\d/i.test(text)) {
+        errors.push(`Harga (Rp...) dilarang dicantumkan di ${label} (DEC-038).`);
+      }
+    }
+  }
+  if (fs.existsSync(carouselPath)) {
+    const carRaw = fs.readFileSync(carouselPath, 'utf8');
+    if (carRaw.includes('—')) {
+      warnings.push('Ditemukan simbol em-dash (—) di carousel.json — hindari untuk konten baru (DEC-038).');
+    }
+  }
+  if (fs.existsSync(reelPath)) {
+    const reelRaw = fs.readFileSync(reelPath, 'utf8');
+    if (reelRaw.includes('—')) {
+      errors.push('Simbol em-dash (—) dilarang di reel.json (DEC-038).');
+    }
   }
 
   console.log(`=== QA Guardrail Check: ${path.basename(contentDir)} ===`);

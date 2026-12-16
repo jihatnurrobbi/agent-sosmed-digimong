@@ -103,7 +103,7 @@ Dipakai **hanya jika founder menginginkan CTA langsung di slide gambar** (tanpa 
 - Di kaki bawah gambar (`bottom: 52px`, `left/right: 68px`), pasang **1 kapsul ramping Selat (`#0d2b30`)** berisi **chip Kunyit (`#f4b400`)** dengan ikon WA + **`0878-9407-2115`** di kiri dan **`www.digimong.id`** rapi di kanan.
 - **Syarat Mutlak Mode B:** Area teks atas WAJIB ultra-singkat (Headline saja atau maks. ≤8 kata) dan area bawah foto bersih agar tidak penuh!
 
-> **Catatan Kontak & Info Tambahan (`DEC-031`):** Di visual HANYA tampilkan nomor **`0878-9407-2115`** dan **`www.digimong.id`**. Info tambahan seperti jam respons (`08.00–22.00 WIB`), *"diskusi awal gratis tanpa kewajiban pesan"*, atau link simulasi HP **ditulis di Caption saja**, bukan di gambar!
+> **Catatan Kontak & Caption (`DEC-031` + `DEC-038`):** Di visual HANYA tampilkan nomor **`0878-9407-2115`** dan **`www.digimong.id`**. Di **Caption** pun tetap bersih: **jangan taruh harga**, **jangan taruh jam buka (`08.00–22.00 WIB`)**, **tidak perlu sebut simulasi HP**, dan **zero simbol em-dash (`—`)**!
 
 ---
 

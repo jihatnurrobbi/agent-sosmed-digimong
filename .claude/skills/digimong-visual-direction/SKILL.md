@@ -80,7 +80,7 @@ Treat every content slide like a **curated editorial magazine cover or Pinterest
   - **No Redundant URL:** Because `digimong.id` IS the domain, do NOT repeat `www.digimong.id` on content slides. Show full `www.digimong.id` on CTA slides/bars.
 
 ### Dual CTA Modes (All Saved & Ultra-Clean — `DEC-030` + `DEC-031`)
-Visual contacts ONLY: WhatsApp **`0878-9407-2115`** & Web **`www.digimong.id`** *(keep hours `08.00–22.00 WIB`, free consultation note, & simulation link in CAPTION — NOT on the image!)*.
+Visual contacts ONLY: WhatsApp **`0878-9407-2115`** & Web **`www.digimong.id`**. Per **`DEC-038`**, keep captions clean too: **NO em-dash (`—`), NO prices, NO operating hours (`08.00–22.00 WIB`), and NO mention of "simulasi HP" in captions!**
 
 - **Mode A — Dedicated CTA Slide (Default — Strictly 4 Elements, ≥55% Negative Space):**
   - **`A1 · Dark Selat Studio Card`** (`brand/templates/cta-A1-dark-reference.png`, use after light Kertas slide): `#0d2b30` studio canvas, `digimong.id` logo top-left, 1 short headline (`4–6 words`), Kunyit `#f4b400` WA pill (`0878-9407-2115 →`), quiet `www.digimong.id` bottom.

@@ -10,7 +10,11 @@
 4. Dokumen riset terkait di `research/` (jika ada) & `memory/CONTENT-MEMORY.md`
 
 ## Aturan Emas Penulisan `digimong.id`
-- Nama brand selalu **`digimong.id`** (huruf kecil). Nomor WA resmi format visual: **`0878-9407-2115`** (`6287894072115`), jam respons **`08.00–22.00 WIB`**, web **`www.digimong.id`**.
+- Nama brand selalu **`digimong.id`** (huruf kecil). Nomor WA resmi format visual/caption: **`0878-9407-2115`** (`6287894072115`), web **`www.digimong.id`**.
+- **Aturan Caption Bersih, ZERO Em-Dash (`—`) & Riset Hashtag (`DEC-038` — WAJIB!):**
+  - **DILARANG memakai simbol em-dash (`—`)** di caption IG/FB, first comment, teks slide, maupun script Reels! Gunakan titik, koma, atau kalimat pendek yang mengalir natural.
+  - **Caption Bersih:** Di caption IG/FB & first comment, **JANGAN taruh harga paket** (kecuali diminta eksplisit oleh founder), **JANGAN taruh jam buka (`08.00–22.00 WIB`)**, dan **TIDAK PERLU sebut "simulasi HP di www.digimong.id"**. Arahkan ringkas ke WhatsApp `0878-9407-2115` atau `www.digimong.id`.
+  - **Wajib Riset Hashtag:** Sebelum menulis hashtag (`copy.json`), riset dulu 3–5 hashtag IG (2–3 di FB) yang paling tepat dengan topik & target audiens Indonesia. Selalu tampilkan teks lengkap caption & hashtag di chat saat sesi review!
 - Gaya: praktisi langsung, tajam di hook, jujur & transparan di harga/proses — **DILARANG mencantumkan nama pribadi founder maupun nama kota di bio/caption/script sosmed (`DEC-019`)**; tampil hangat atas nama `digimong.id`.
 - **High-Tension Hook & Relatable Script Punch (`DEC-033` — WAJIB!):**
   - **Anti-Datar & Anti-Makalah:** Jujur (`DEC-015`) ≠ membosankan! Setiap Hook Slide 01 / 3 detik pertama Reels **WAJIB mengundang atensi, *hot*/menggigit, super *relate*, dan membangun *Curiosity Gap*** menggunakan salah satu dari 5 rumus **`H1`–`H5`** di `brand/script-playbook.md` (*Hot Take*, *Pain-Shock Relatable*, *Open-Loop Curiosity*, *Direct Contrast*, *Real Risk Trigger*).
